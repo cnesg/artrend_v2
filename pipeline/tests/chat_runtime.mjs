@@ -207,7 +207,7 @@ test('multi-turn Gemini generateContent payload is fixed-model, grounded and sec
   const data = await result(await h.handler(request(payload(messages))));
   assert.equal(h.calls.length, 1);
   const { url, init, body } = h.calls[0];
-  assert.equal(url, 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent');
+  assert.equal(url, 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent');
   assert.equal(init.method, 'POST');
   assert.equal(init.redirect, 'error');
   assert.equal(init.cache, 'no-store');
@@ -751,7 +751,7 @@ test('provider 503 and quota 429 degrade once to at most three cited metadata it
     assert.deepEqual(data.sources, evidence(h.calls[0].body).sources.slice(0, 3).map(({ id, title, url }) => ({ id, title, url })));
     assert.match(data.answer, /게시\/메타데이터 날짜: 2026-11-27 \[S1\]/);
     assert.doesNotMatch(data.answer, /영국의 작가|90312500|checked_at|hammer_plus_premium|PRIVATE_/);
-    assert.ok(h.calls.every(call => call.url.endsWith('/gemini-3.5-flash-lite:generateContent')));
+    assert.ok(h.calls.every(call => call.url.endsWith('/gemini-3.1-flash-lite:generateContent')));
     assert.ok(!Object.hasOwn(h.calls[0].body, 'tools'));
   }
 });
@@ -853,7 +853,7 @@ test('provider 429 with no relevant evidence remains a quota error without retri
   assert.match(data.error, /한도/);
   assert.match(data.error, /자동 재시도하지 않습니다/);
   assert.equal(h.calls.length, 1);
-  assert.ok(h.calls.every(call => call.url.endsWith('/gemini-3.5-flash-lite:generateContent')));
+  assert.ok(h.calls.every(call => call.url.endsWith('/gemini-3.1-flash-lite:generateContent')));
 });
 
 test('HTTP and transport failures never expose provider bodies, thrown errors, keys, or logs', async () => {

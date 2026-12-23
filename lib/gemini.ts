@@ -13,7 +13,7 @@ import {
 export { safePublicUrl } from "./chat-knowledge";
 export type { ChatMessage } from "./chat-knowledge";
 
-export const GEMINI_MODEL = "gemini-3.5-flash-lite";
+export const GEMINI_MODEL = "gemini-3.1-flash-lite";
 export const MAX_BODY_BYTES = 24 * 1024;
 export const GEMINI_TIMEOUT_MS = 20_000;
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
