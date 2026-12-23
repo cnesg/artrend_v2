@@ -64,7 +64,7 @@ const HOUSES: [string, RegExp][] = [
   ["Bruun Rasmussen", /브룬|bruun/], ["Piasa", /피아사|piasa/], ["Heffel", /헤펠|heffel/], ["Wright", /라이트옥션|wright/],
   ["Deutscher and Hackett", /도이처|deutscher/],
 ];
-const STOP = new Set(("알려줘 알려 줘 보여줘 보여 찾아줘 찾아 뭐야 뭐 뭐가 뭔가 어때 어떤 어떻게 있어 있나 있는 있었 했어 했나 해줘 좀 요즘 최근 " +
+const STOP = new Set(("알려줘 알려 알려주세요 줘 주세요 보여줘 보여 보여주세요 찾아줘 찾아 찾아주세요 뭐야 뭐 뭐가 뭔가 어때 어떤 어떻게 있어 있나 있는 있었 했어 했나 해줘 좀 요즘 최근 지금 현재 오늘 만한 볼만한 추천 추천해줘 추천해주세요 " +
   "최신 이번 주 이번주 이번달 달 올해 작년 지난 가장 제일 제일로 비싼 높은 최고 순 순서 목록 리스트 정리 관련 대한 대해 얼마나 얼마에 몇 " +
   "작가 작품 그림 the a of in what who which show me list 그리고 및 또는 기록 결과 정보 위주 중 중에 중에서 거래 시장").split(" "));
 const PARTICLE = /(으로|에서|에게|까지|부터|이랑|하고|이야|이에요|은|는|이|가|을|를|의|에|도|와|과|로|랑|야)$/;
@@ -110,7 +110,10 @@ export function parse(raw: string, asof: string): Query {
     else minKrw = n;
   }
   // strip what was understood, keep the rest as names and words
-  for (const [, re] of [...KINDS, ...EDITIONS]) q = q.replace(new RegExp(re.source, "g"), " ");
+  for (const [, re] of KINDS) q = q.replace(new RegExp(re.source, "g"), " ");
+  // Consume particles attached to a recognized region: "서울에서" must not leave
+  // "에서" as a mandatory title keyword. Unknown names remain untouched.
+  for (const [, re] of EDITIONS) q = q.replace(new RegExp(`(?:${re.source})(?:으로|에서|에게|까지|부터|은|는|을|를|의|에|도|와|과|로)?`, "g"), " ");
   q = q.replace(/(20\d\d)\s?년/g, " ");
   const words = q.split(/\s+/).filter((w) => w.length >= 2 && !STOP.has(w) && !STOP.has(w.replace(PARTICLE, "")));
   return { raw, words, kinds, edition, abroad, house, houseRe, sortPrice, sortDate, since, lotSince, year, minKrw, minUsd };

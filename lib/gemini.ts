@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { search, type Doc, type Index } from "./search";
 import { searchPublicNews } from "./chat-web-search";
+import { answerFromExhibitions, exhibitionRequest } from "./chat-exhibitions";
 import {
   answerFromKnowledge, contextQuery, dateScope, isFollowup, isoDate, normalizedName,
   providerMessages, resolveArtists, safePublicUrl, validateKnowledge,
@@ -29,6 +30,7 @@ type Dependencies = {
   fetch?: typeof globalThis.fetch;
   readIndex?: () => Promise<unknown>;
   readKnowledge?: () => Promise<unknown>;
+  readExhibitions?: (asof: string, edition: string) => Promise<unknown>;
   searchNews?: typeof searchPublicNews;
   env?: () => Environment;
   now?: () => number;
@@ -316,6 +318,8 @@ export function createChatHandler(dependencies: Dependencies = {}): (request: Re
   const fetcher = dependencies.fetch ?? globalThis.fetch;
   const readIndex = dependencies.readIndex ?? (async () => JSON.parse(await readFile(path.join(process.cwd(), "data", "search_index.json"), "utf8")));
   const readKnowledge = dependencies.readKnowledge ?? (async () => JSON.parse(await readFile(path.join(process.cwd(), "data", "chat_knowledge.json"), "utf8")));
+  const readExhibitions = dependencies.readExhibitions ?? (async (asof, edition) =>
+    JSON.parse(await readFile(path.join(process.cwd(), "data", asof, `${edition}.json`), "utf8")));
   const searchNews = dependencies.searchNews ?? searchPublicNews;
   const environment = dependencies.env ?? (() => process.env);
   const now = dependencies.now ?? Date.now;
@@ -364,6 +368,17 @@ export function createChatHandler(dependencies: Dependencies = {}): (request: Re
       try { knowledge = validateKnowledge(await readKnowledge()); } catch { /* Optional registry: retain the strict public-metadata path. */ }
       if (request.signal.aborted) throw new ChatFailure(499, "요청이 취소되었습니다.");
       if (knowledge && JSON.stringify(knowledge).includes(apiKey)) throw new ChatFailure(503, "등록 출처 자료를 안전하게 사용할 수 없습니다.");
+      const exhibitionQuery = exhibitionRequest(messages);
+      if (exhibitionQuery) {
+        let exhibitionData: unknown;
+        try { exhibitionData = await readExhibitions(index.asof, exhibitionQuery.edition); } catch { /* Optional dated feed. */ }
+        if (request.signal.aborted) throw new ChatFailure(499, "요청이 취소되었습니다.");
+        const exhibitionAnswer = answerFromExhibitions(exhibitionData, exhibitionQuery, index.asof);
+        if (exhibitionAnswer) {
+          if (JSON.stringify(exhibitionAnswer).includes(apiKey)) throw new ChatFailure(503, "전시 자료를 안전하게 사용할 수 없습니다.");
+          return json(exhibitionAnswer);
+        }
+      }
       const local = answerFromKnowledge(knowledge, messages, index.asof);
       if (local) return json(local);
       const sources = retrieveSources(index, messages, knowledge);

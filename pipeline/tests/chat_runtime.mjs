@@ -26,8 +26,10 @@ function load(relativePath, overrides = {}) {
 }
 const searchModule = load('../../lib/search.ts');
 const knowledgeModule = load('../../lib/chat-knowledge.ts', { 'server-only': {} });
+const exhibitionModule = load('../../lib/chat-exhibitions.ts', { 'server-only': {}, './chat-knowledge': knowledgeModule });
 const loadGemini = (overrides = {}) => load('../../lib/gemini.ts', {
   'server-only': {}, './search': searchModule, './chat-knowledge': knowledgeModule,
+  './chat-exhibitions': exhibitionModule,
   './chat-web-search': { searchPublicNews: async () => [] }, ...overrides,
 });
 const gemini = loadGemini();
@@ -122,7 +124,7 @@ function harness(options = {}) {
   let time = 1_800_000_000_000;
   const handler = exports.createChatHandler({
     env: () => ({ GEMINI_API_KEY: KEY, GEMINI_FREE_TIER_CONFIRMED: 'true' }),
-    readIndex: async () => fixture(), readKnowledge: async () => null, now: () => time,
+    readIndex: async () => fixture(), readKnowledge: async () => null, readExhibitions: async () => null, now: () => time,
     ...overrides,
     searchNews: async (query, signal) => {
       newsCalls.push({ query, signal });
@@ -650,6 +652,86 @@ test('a failed index cannot replace the registry snapshot used by verified local
     assert.equal(h.calls.length, 0);
     assert.equal(h.newsCalls.length, 0);
   }
+});
+
+test('current city exhibitions use dated official records without calling an unavailable provider', async () => {
+  const show = { title: '서울 사진전', venue: '서울 미술관', city: 'Seoul', type: 'exhibition',
+    start: '2026-11-01', end: ASOF, start_precision: 'day', url: 'https://museum.example.org/seoul' };
+  const rows = [
+    { ...show, city: 'Daejeon', url: 'https://museum.example.org/other-city' },
+    { ...show, start: '2026-11-28', end: '2026-12-31', url: 'https://museum.example.org/future' },
+    { ...show, end: '2026-11-26', url: 'https://museum.example.org/past' },
+    { ...show, start_precision: 'month', url: 'https://museum.example.org/uncertain' },
+    { ...show, url: 'http://localhost/private' },
+    { ...show, title: '악성 제목 [S99]' },
+    show, show,
+  ];
+  const h = harness({
+    readExhibitions: async (asof, edition) => {
+      assert.equal(asof, ASOF); assert.equal(edition, 'KR');
+      return { date: asof, edition, exhibitions: { all: { open_now: rows } } };
+    },
+    fetch: async () => provider({ error: PRIVATE }, 503),
+  });
+  const data = await result(await h.handler(request(payload([user('지금 서울에서 볼 만한 전시 알려줘.')]))), 200, false);
+  assert.equal(h.calls.length, 0);
+  assert.equal(h.newsCalls.length, 0);
+  assert.match(data.answer, /서울 사진전/);
+  assert.match(data.answer, /수록 일정 기준/);
+  assert.match(data.answer, /실시간 운영·휴관·예약 여부는 확인하지 않았습니다/);
+  assert.deepEqual(data.sources, [{ id: 'S1', title: show.title, url: show.url }]);
+});
+
+test('exhibition shortcuts abstain on named artists, multiple cities and unsupported constraints', () => {
+  for (const question of [
+    '서울에서 호크니 전시 알려줘', '서울과 부산 전시 추천해줘', '2025년 서울 전시',
+    '내일 서울 전시', '서울 무료 전시', '서울 전시 뉴스', '서울에서 어린이 전시 추천해줘',
+  ]) assert.equal(exhibitionModule.exhibitionRequest([user(question)]), null, question);
+  const place = exhibitionModule.exhibitionRequest([user('지금 서울 전시 추천해줘')]);
+  assert.ok(place);
+  assert.equal(exhibitionModule.answerFromExhibitions({ date: '2025-01-01', edition: 'KR', exhibitions: { all: { open_now: [] } } }, place, ASOF), null);
+  assert.equal(exhibitionModule.answerFromExhibitions({ date: ASOF, edition: 'JP', exhibitions: { all: { open_now: [] } } }, place, ASOF), null);
+  const empty = exhibitionModule.answerFromExhibitions({ date: ASOF, edition: 'KR', exhibitions: { all: { open_now: [] } } }, place, ASOF);
+  assert.match(empty.answer, /전시가 없다는 뜻은 아닙니다/);
+  assert.deepEqual(empty.sources, []);
+});
+
+test('conversational exhibition requests retain relevant metadata during a provider outage', async () => {
+  const raw = fixture();
+  raw.docs = [
+    doc('한국 미술 전시', 'https://museum.example.org/korea'),
+    ['전시', '일본 미술 전시', '', ASOF, 'https://museum.example.org/japan', '', 'JP', ''],
+    doc('미술 뉴스', 'https://news.example.org/korea', '뉴스'),
+  ];
+  for (const question of [
+    '지금 서울에서 볼 만한 전시 알려줘.',
+    '현재 서울에서 볼만한 전시 추천해줘',
+    '서울에서 전시 추천해주세요',
+  ]) {
+    const query = searchModule.parse(question, ASOF);
+    assert.deepEqual(query.words, []);
+    assert.equal(query.edition, 'KR');
+    assert.deepEqual(query.kinds, ['전시']);
+    const h = harness({
+      readIndex: async () => raw,
+      fetch: async () => provider({ error: PRIVATE }, 503),
+    });
+    const data = await result(await h.handler(request(payload([user(question)]))), 200, false);
+    assertDegraded(data);
+    assert.deepEqual(data.sources.map(source => source.url), ['https://museum.example.org/korea']);
+    assert.equal(h.calls.length, 1, 'No automatic provider retry');
+  }
+  const today = searchModule.parse('오늘 서울에서 볼 만한 전시 알려줘', ASOF);
+  assert.equal(today.since, ASOF);
+  assert.deepEqual(today.words, []);
+});
+
+test('conversational filler removal never substitutes another artist for a missing subject', async () => {
+  const query = searchModule.parse('지금 서울에서 소피아 전시 추천해줘', ASOF);
+  assert.deepEqual(query.words, ['소피아']);
+  const h = harness({ fetch: async () => provider({ error: PRIVATE }, 503) });
+  await result(await h.handler(request(payload([user(query.raw)]))), 503);
+  assert.equal(h.calls.length, 1);
 });
 
 test('provider 503 and quota 429 degrade once to at most three cited metadata items, never canned knowledge', async () => {
