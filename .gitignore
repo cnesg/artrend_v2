@@ -18,3 +18,5 @@ pipeline/.venv/
 __pycache__/
 public/shorts/
 public/cardnews/
+.vercel
+.env*
