@@ -3290,6 +3290,372 @@
      "outlet": "medipana.com"
     }
    ]
+  },
+  {
+   "entity_id": "ent_09f81581ba6e3b38",
+   "name": "Mehdi GHADYANLOO",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_d0367e577364c20c",
+     "title": "Paradise Opens Tomorrow",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Perrotin",
+     "venue_basis": "organizer_or_source",
+     "city": "Seoul",
+     "country": "KR",
+     "start": "2026-11-05",
+     "end": "2026-12-24",
+     "start_precision": "day",
+     "artists": [
+      "Mehdi GHADYANLOO"
+     ],
+     "artist_count": 1,
+     "url": "https://www.perrotin.com/en/events/paradise-opens-tomorrow-2026-seoul",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.perrotin.com/en/events/paradise-opens-tomorrow-2026-seoul",
+   "where": "Perrotin",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_d0367e577364c20c",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Perrotin에서 안내한 《Paradise Opens Tomorrow》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Perrotin에서 안내한 《Paradise Opens Tomorrow》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Paradise Opens Tomorrow",
+     "url": "https://www.perrotin.com/en/events/paradise-opens-tomorrow-2026-seoul",
+     "date": "2026-11-05",
+     "venue": "Perrotin"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_4814ffe0bee18dba",
+   "name": "최하늘",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_774b68281540d7f1",
+     "title": "최하늘: 이갈이",
+     "kind": "museum",
+     "type": "exhibition",
+     "venue": "아트선재센터",
+     "venue_basis": "organizer_or_source",
+     "city": "Seoul",
+     "country": "KR",
+     "start": "2026-10-27",
+     "end": "2026-12-27",
+     "start_precision": "day",
+     "artists": [
+      "최하늘"
+     ],
+     "artist_count": 1,
+     "url": "https://artsonje.org/exhibition/%ec%b5%9c%ed%95%98%eb%8a%98-%ec%9d%b4%ea%b0%88%ec%9d%b4-2/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://artsonje.org/exhibition/%ec%b5%9c%ed%95%98%eb%8a%98-%ec%9d%b4%ea%b0%88%ec%9d%b4-2/",
+   "where": "아트선재센터",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_774b68281540d7f1",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "스펙트로신테시스 서울",
+     "venue": "아트선재센터",
+     "url": "https://artsonje.org/exhibition/%ec%8a%a4%ed%8e%99%ed%8a%b8%eb%a1%9c%ec%8b%a0%ed%85%8c%ec%8b%9c%ec%8a%a4-%ec%84%9c%ec%9a%b8/",
+     "image": null
+    }
+   ],
+   "record": "전시 2회 (2026)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "아트선재센터에서 안내한 《최하늘: 이갈이》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "아트선재센터에서 안내한 《최하늘: 이갈이》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "최하늘: 이갈이",
+     "url": "https://artsonje.org/exhibition/%ec%b5%9c%ed%95%98%eb%8a%98-%ec%9d%b4%ea%b0%88%ec%9d%b4-2/",
+     "date": "2026-10-27",
+     "venue": "아트선재센터"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_13987d6a7f7c706d",
+   "name": "고이즈미 메이로",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_942dae9f5585ab92",
+     "title": "고이즈미 메이로: 불, 어느 아카이브",
+     "kind": "museum",
+     "type": "exhibition",
+     "venue": "아트선재센터",
+     "venue_basis": "organizer_or_source",
+     "city": "Seoul",
+     "country": "KR",
+     "start": "2026-10-27",
+     "end": "2026-12-27",
+     "start_precision": "day",
+     "artists": [
+      "고이즈미 메이로"
+     ],
+     "artist_count": 1,
+     "url": "https://artsonje.org/exhibition/%ea%b3%a0%ec%9d%b4%ec%a6%88%eb%af%b8-%eb%a9%94%ec%9d%b4%eb%a1%9c-%eb%b6%88-%ec%96%b4%eb%8a%90-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-2/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://artsonje.org/exhibition/%ea%b3%a0%ec%9d%b4%ec%a6%88%eb%af%b8-%eb%a9%94%ec%9d%b4%eb%a1%9c-%eb%b6%88-%ec%96%b4%eb%8a%90-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-2/",
+   "where": "아트선재센터",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_942dae9f5585ab92",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "아트선재센터에서 안내한 《고이즈미 메이로: 불, 어느 아카이브》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "아트선재센터에서 안내한 《고이즈미 메이로: 불, 어느 아카이브》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "고이즈미 메이로: 불, 어느 아카이브",
+     "url": "https://artsonje.org/exhibition/%ea%b3%a0%ec%9d%b4%ec%a6%88%eb%af%b8-%eb%a9%94%ec%9d%b4%eb%a1%9c-%eb%b6%88-%ec%96%b4%eb%8a%90-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b8%8c-2/",
+     "date": "2026-10-27",
+     "venue": "아트선재센터"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_fa0b1912254c30fa",
+   "name": "Park Minjoon",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_7dfd2ed174cbb41d",
+     "title": "IMAGINATIO",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Gallery Hyundai",
+     "venue_basis": "organizer_or_source",
+     "city": "Seoul",
+     "country": "KR",
+     "start": "2026-11-11",
+     "end": "2026-12-27",
+     "start_precision": "day",
+     "artists": [
+      "Park Minjoon"
+     ],
+     "artist_count": 1,
+     "url": "https://www.galleryhyundai.com/exhibition/view/17",
+     "image": "https://www.galleryhyundai.com/public/2026/10/22/12/3/57/f7179a44-c968-4d55-8f5c-2876b71ce818.resize_large.jpg",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.galleryhyundai.com/exhibition/view/17",
+   "where": "Gallery Hyundai",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_7dfd2ed174cbb41d",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://www.galleryhyundai.com/public/2026/10/22/12/3/57/f7179a44-c968-4d55-8f5c-2876b71ce818.resize_large.jpg",
+   "profile": null,
+   "career": [
+    {
+     "year": "2018",
+     "kind": "전시",
+     "title": "Rapport Circus",
+     "venue": "Gallery Hyundai",
+     "url": "https://www.galleryhyundai.com/exhibition/view/22",
+     "image": "https://www.galleryhyundai.com/public/2026/12/1/17/28/51/f80d34f9-c43f-4c2c-b13a-42d017b54f94.resize_large.jpg"
+    }
+   ],
+   "record": "전시 2회 (2018년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Gallery Hyundai에서 안내한 《IMAGINATIO》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Gallery Hyundai에서 안내한 《IMAGINATIO》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "IMAGINATIO",
+     "url": "https://www.galleryhyundai.com/exhibition/view/17",
+     "date": "2026-11-11",
+     "venue": "Gallery Hyundai"
+    }
+   ]
   }
  ],
  "news_week": [

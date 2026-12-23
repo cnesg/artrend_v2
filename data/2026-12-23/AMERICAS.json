@@ -2170,6 +2170,797 @@
      "outlet": "Observer Arts"
     }
    ]
+  },
+  {
+   "entity_id": "ent_3b7e179c13c7a9ac",
+   "name": "Nick Cave",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_a1dd3f389cb42ca3",
+     "title": "Nick Cave: Mammoth",
+     "kind": "museum",
+     "type": "exhibition",
+     "venue": "Smithsonian American Art Museum",
+     "venue_basis": "organizer_or_source",
+     "city": "Washington",
+     "country": "US",
+     "start": "2026-02-13",
+     "end": "2027-01-03",
+     "start_precision": "day",
+     "artists": [
+      "Nick Cave"
+     ],
+     "artist_count": 1,
+     "url": "https://americanart.si.edu/exhibitions/nick-cave",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://americanart.si.edu/exhibitions/nick-cave",
+   "where": "Smithsonian American Art Museum",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_a1dd3f389cb42ca3",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Smithsonian American Art Museum에서 안내한 《Nick Cave: Mammoth》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Smithsonian American Art Museum에서 안내한 《Nick Cave: Mammoth》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Nick Cave: Mammoth",
+     "url": "https://americanart.si.edu/exhibitions/nick-cave",
+     "date": "2026-02-13",
+     "venue": "Smithsonian American Art Museum"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_cd5c928c184ac8dc",
+   "name": "Kitagawa Utamaro",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_805fed78341c4729",
+     "title": "Mary Cassatt: After Impressionism",
+     "kind": "museum",
+     "type": "exhibition",
+     "venue": "Art Institute of Chicago",
+     "venue_basis": "organizer_or_source",
+     "city": "Chicago",
+     "country": "US",
+     "start": "2026-09-06",
+     "end": "2027-01-03",
+     "start_precision": "day",
+     "artists": [
+      "Kitagawa Utamaro",
+      "Mary Cassatt"
+     ],
+     "artist_count": 2,
+     "url": "https://www.artic.edu/exhibitions/10487/mary-cassatt-after-impressionism",
+     "image": "https://www.artic.edu/iiif/2/c09b8d99-fcd9-2ee1-aa9b-2eb72473b3d5/full/843,/0/default.jpg",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.artic.edu/exhibitions/10487/mary-cassatt-after-impressionism",
+   "where": "Art Institute of Chicago",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_805fed78341c4729",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://www.artic.edu/iiif/2/c09b8d99-fcd9-2ee1-aa9b-2eb72473b3d5/full/843,/0/default.jpg",
+   "profile": "1753–1806",
+   "career": [
+    {
+     "year": "2018",
+     "kind": "전시",
+     "title": "Painting the Floating World",
+     "venue": "Art Institute of Chicago",
+     "url": "https://www.artic.edu/exhibitions/2823/painting-the-floating-world-ukiyo-e-masterpieces-from-the-weston-collection",
+     "image": null
+    },
+    {
+     "year": "2016",
+     "kind": "전시",
+     "title": "Ink on Paper",
+     "venue": "Art Institute of Chicago",
+     "url": "https://www.artic.edu/exhibitions/2724/ink-on-paper-japanese-monochromatic-prints-2016",
+     "image": "https://www.artic.edu/iiif/2/40d1afcf-8c70-7f0c-621a-f4bcb17b2a1b/full/843,/0/default.jpg"
+    }
+   ],
+   "record": "전시 3회 (2016년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Art Institute of Chicago에서 안내한 《Mary Cassatt: After Impressionism》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Art Institute of Chicago에서 안내한 《Mary Cassatt: After Impressionism》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Mary Cassatt: After Impressionism",
+     "url": "https://www.artic.edu/exhibitions/10487/mary-cassatt-after-impressionism",
+     "date": "2026-09-06",
+     "venue": "Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_3a0c158a235f78d1",
+   "name": "Mary Cassatt",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_805fed78341c4729",
+     "title": "Mary Cassatt: After Impressionism",
+     "kind": "museum",
+     "type": "exhibition",
+     "venue": "Art Institute of Chicago",
+     "venue_basis": "organizer_or_source",
+     "city": "Chicago",
+     "country": "US",
+     "start": "2026-09-06",
+     "end": "2027-01-03",
+     "start_precision": "day",
+     "artists": [
+      "Kitagawa Utamaro",
+      "Mary Cassatt"
+     ],
+     "artist_count": 2,
+     "url": "https://www.artic.edu/exhibitions/10487/mary-cassatt-after-impressionism",
+     "image": "https://www.artic.edu/iiif/2/c09b8d99-fcd9-2ee1-aa9b-2eb72473b3d5/full/843,/0/default.jpg",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.artic.edu/exhibitions/10487/mary-cassatt-after-impressionism",
+   "where": "Art Institute of Chicago",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_805fed78341c4729",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://www.artic.edu/iiif/2/c09b8d99-fcd9-2ee1-aa9b-2eb72473b3d5/full/843,/0/default.jpg",
+   "profile": "1844–1926",
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Art Institute of Chicago에서 안내한 《Mary Cassatt: After Impressionism》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Art Institute of Chicago에서 안내한 《Mary Cassatt: After Impressionism》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Mary Cassatt: After Impressionism",
+     "url": "https://www.artic.edu/exhibitions/10487/mary-cassatt-after-impressionism",
+     "date": "2026-09-06",
+     "venue": "Art Institute of Chicago"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_6b953b97382e9679",
+   "name": "Josh Kline",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_a9c04f3ba758e866",
+     "title": "Vancouver Art Gallery, Vancouver, Canada",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Lisson Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": null,
+     "country": "CA",
+     "start": "2026-05-14",
+     "end": "2027-01-10",
+     "start_precision": "day",
+     "artists": [
+      "Josh Kline"
+     ],
+     "artist_count": 1,
+     "url": "https://lisson.com/exhibitions/vancouver-art-gallery-vancouver",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://lisson.com/exhibitions/vancouver-art-gallery-vancouver",
+   "where": "Lisson Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_a9c04f3ba758e866",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Lisson Artists in Venice 2026",
+     "venue": "Lisson Gallery",
+     "url": "https://lisson.com/exhibitions/lisson-artists-in-venice-2026",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP"
+    }
+   ],
+   "record": "전시 2회 (2026)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Lisson Gallery에서 안내한 《Vancouver Art Gallery, Vancouver, Canada》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Lisson Gallery에서 안내한 《Vancouver Art Gallery, Vancouver, Canada》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Vancouver Art Gallery, Vancouver, Canada",
+     "url": "https://lisson.com/exhibitions/vancouver-art-gallery-vancouver",
+     "date": "2026-05-14",
+     "venue": "Lisson Gallery"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_054327c31f6638ac",
+   "name": "Nairy Baghramian",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_68e397278bd047b7",
+     "title": "nameless",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Marian Goodman Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "New York",
+     "country": "US",
+     "start": "2026-11-11",
+     "end": "2027-01-16",
+     "start_precision": "day",
+     "artists": [
+      "Nairy Baghramian"
+     ],
+     "artist_count": 1,
+     "url": "https://www.mariangoodman.com/exhibitions/639-nairy-baghramian-nameless/",
+     "image": "https://www.mariangoodman.com/images/shim.png",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.mariangoodman.com/exhibitions/639-nairy-baghramian-nameless/",
+   "where": "Marian Goodman Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_68e397278bd047b7",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://www.mariangoodman.com/images/shim.png",
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Marian Goodman Gallery에서 안내한 《nameless》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Marian Goodman Gallery에서 안내한 《nameless》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "nameless",
+     "url": "https://www.mariangoodman.com/exhibitions/639-nairy-baghramian-nameless/",
+     "date": "2026-11-11",
+     "venue": "Marian Goodman Gallery"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_a2e970c5155b9562",
+   "name": "Yu Hong",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_7d51fc39109be585",
+     "title": "Field of Asura",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Lisson Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "New York",
+     "country": "US",
+     "start": "2026-11-04",
+     "end": "2027-01-23",
+     "start_precision": "day",
+     "artists": [
+      "Yu Hong"
+     ],
+     "artist_count": 1,
+     "url": "https://lisson.com/exhibitions/yu-hong-lisson-new-york",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://lisson.com/exhibitions/yu-hong-lisson-new-york",
+   "where": "Lisson Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_7d51fc39109be585",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Lisson Artists at Suzhou Museum of Contemporary Ar…",
+     "venue": "Lisson Gallery",
+     "url": "https://lisson.com/exhibitions/lisson-artists-at-the-suzhou-museum-of-contemporary-art",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_5q9be22n6p4el6cd2tmbsd6530/-S3840x-FWEBP"
+    }
+   ],
+   "record": "전시 2회 (2026)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Lisson Gallery에서 안내한 《Field of Asura》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Lisson Gallery에서 안내한 《Field of Asura》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Field of Asura",
+     "url": "https://lisson.com/exhibitions/yu-hong-lisson-new-york",
+     "date": "2026-11-04",
+     "venue": "Lisson Gallery"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_05f7ef483439377b",
+   "name": "Julian Charrière",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_46c0146b30cab0ed",
+     "title": "Focus: Charrière",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Perrotin",
+     "venue_basis": "organizer_or_source",
+     "city": "Los Angeles",
+     "country": "US",
+     "start": "2026-11-13",
+     "end": "2027-01-23",
+     "start_precision": "day",
+     "artists": [
+      "Julian Charrière"
+     ],
+     "artist_count": 1,
+     "url": "https://www.perrotin.com/en/events/focus-charriere-2026-los-angeles",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.perrotin.com/en/events/focus-charriere-2026-los-angeles",
+   "where": "Perrotin",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_46c0146b30cab0ed",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Panorama",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/panorama-marais-2025-paris",
+     "image": null
+    },
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Sound of Water",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/sound-of-water-2025-dubai",
+     "image": null
+    },
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Perrotin Matignon",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/perrotin-matignon-2025-paris-13079",
+     "image": null
+    },
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Midnight Zone",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/midnight-zone-2025-tokyo",
+     "image": null
+    },
+    {
+     "year": "2024",
+     "kind": "전시",
+     "title": "PANORAMA",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/panorama-2024-paris",
+     "image": null
+    },
+    {
+     "year": "2024",
+     "kind": "전시",
+     "title": "Panchronic Gardens",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/panchronic-gardens-2024-paris",
+     "image": null
+    }
+   ],
+   "record": "전시 10회 (2023년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Perrotin에서 안내한 《Focus: Charrière》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Perrotin에서 안내한 《Focus: Charrière》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Focus: Charrière",
+     "url": "https://www.perrotin.com/en/events/focus-charriere-2026-los-angeles",
+     "date": "2026-11-13",
+     "venue": "Perrotin"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_37113d7b4cf3c9ac",
+   "name": "Asuka Anastacia OGAWA",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_5d7bc5fd04e891a4",
+     "title": "Yume",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Perrotin",
+     "venue_basis": "organizer_or_source",
+     "city": "Los Angeles",
+     "country": "US",
+     "start": "2026-11-13",
+     "end": "2027-01-23",
+     "start_precision": "day",
+     "artists": [
+      "Asuka Anastacia OGAWA"
+     ],
+     "artist_count": 1,
+     "url": "https://www.perrotin.com/en/events/yume-2026-los-angeles",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.perrotin.com/en/events/yume-2026-los-angeles",
+   "where": "Perrotin",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_5d7bc5fd04e891a4",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "SUMMERLOVE SENSATION",
+     "venue": "Perrotin",
+     "url": "https://www.perrotin.com/en/events/summerlove-sensation-2026-los-angeles",
+     "image": null
+    }
+   ],
+   "record": "전시 2회 (2026)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Perrotin에서 안내한 《Yume》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Perrotin에서 안내한 《Yume》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Yume",
+     "url": "https://www.perrotin.com/en/events/yume-2026-los-angeles",
+     "date": "2026-11-13",
+     "venue": "Perrotin"
+    }
+   ]
   }
  ],
  "news_week": [
@@ -8492,7 +9283,7 @@
     },
     {
      "id": "evt_68e397278bd047b7",
-     "title": "Nairy Baghramian nameless",
+     "title": "nameless",
      "kind": "gallery",
      "type": "exhibition",
      "venue": "Marian Goodman Gallery",
@@ -8502,10 +9293,12 @@
      "start": "2026-11-11",
      "end": "2027-01-16",
      "start_precision": "day",
-     "artists": [],
-     "artist_count": 0,
+     "artists": [
+      "Nairy Baghramian"
+     ],
+     "artist_count": 1,
      "url": "https://www.mariangoodman.com/exhibitions/639-nairy-baghramian-nameless/",
-     "image": null
+     "image": "https://www.mariangoodman.com/images/shim.png"
     },
     {
      "id": "evt_f490accca69655ac",

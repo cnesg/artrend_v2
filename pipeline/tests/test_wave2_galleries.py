@@ -120,6 +120,154 @@ CROUSEL_EXHIBITIONS = """<html><body class="exhibitions"><section><div class="co
 </div></section></body></html>"""
 
 
+OTA_EXHIBITIONS = """<div class="records_list"><ul>
+<li><a href="/exhibitions/366-some-residues-from-tomorrow-ay-tjoe-christine/"><div class="content">
+<h2>Some Residues from Tomorrow</h2><span class="subtitle">Ay Tjoe Christine</span>
+<span class="date">11 Nov - 31 Dec 2026</span><span class="location">Shanghai</span></div></a></li>
+<li><a href="/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/"><div class="content">
+<h2>Meet Yayoi Kusama on Screen</h2><span class="subtitle">Yayoi Kusama</span>
+<span class="date">19 Dec 2026 - 23 Jan 2027</span><span class="location">Tokyo</span></div></a></li>
+<li><a href="/exhibitions/364-place/"><div class="content"><h2>Place</h2>
+<span class="date">29 Oct - 19 Dec 2026</span><span class="location">Singapore</span>
+<span class="description prose">A group exhibition featuring Chen Wei and Ming Wong.</span></div></a></li>
+<li><a href="/exhibitions/344-zhao-yao/"><div class="content"><h2>Zhao Yao</h2>
+<span class="subtitle">IT'S ORDINARY, BUT...</span><span class="date">18 Oct - 29 Nov 2025</span></div></a></li>
+<li><a href="/exhibitions/constructs/"><div class="content"><h2>Constructs</h2>
+<span class="subtitle">Chen Wei, Hilmi Johandi and Guo-Liang Tan</span>
+<span class="date">20 May - 22 Jul 2023</span><span class="location">Singapore</span></div></a></li>
+</ul></div>"""
+
+MARIAN_GOODMAN_EXHIBITIONS = """<div class="records_grid">
+<div class="item"><div class="area"><a href="/exhibitions/639-nairy-baghramian-nameless/">
+<div class="prelude"><span class="location">New York</span></div>
+<h2><span class="heading_title">Nairy Baghramian</span></h3><div class="subheading">nameless</div></a>
+<div class="bottom">11 November 2026 - 16 January 2027</div></div></div>
+<div class="item"><div class="area"><a href="/exhibitions/surface-streets/">
+<h2><span class="heading_title">Surface Streets</span></h3><div class="subheading">Curated by Russell Ferguson</div></a>
+<div class="bottom">20 June - 8 August 2025</div></div></div>
+<div class="item"><div class="area"><a href="/exhibitions/andrea-fraser/">
+<h2><span class="heading_title">Andrea Fraser</span></h3></a>
+<div class="bottom">23 January - 7 March 2027</div></div></div>
+</div>"""
+
+SPRUETH_EXHIBITIONS = """<main>
+<article class="exhib-tile"><section><div class="exhib-image">
+<a href="/exhibitions/hyun-sook-song-london/"><img src="/song.jpg" /></a></div>
+<div class="exhib-text"><a href="/exhibitions/hyun-sook-song-london/">
+<p><b>Hyun-Sook Song</b><br />November 6, 2026–January 23, 2027</p><p class="location-p">London</p>
+<p>Other exhibitions include <b>John Baldessari</b>.</p></a></div></section></article>
+<article class="exhib-tile"><section><div class="exhib-text"><a href="/exhibitions/oliver-bak-new-york/">
+<p><b>Oliver Bak</b><br /><i>Night Sprouts</i><br />January 15–March 13, 2027</p>
+<p class="location-p">New York</p></a></div></section></article>
+<article class="exhib-tile"><section><div class="exhib-text"><a href="/exhibitions/group-exhibition-berlin/">
+<p><strong>Group exhibition</strong><br />May 1–July 31, 2027</p><p class="location-p">Berlin</p>
+<p>From the archive: <strong>Hyun-Sook Song</strong>.</p></a></div></section></article>
+</main>"""
+
+GALLERY_PARTICIPANT_CASES = [
+    ("wave2_ota_fine_arts", "https://www.otafinearts.com/exhibitions/", OTA_EXHIBITIONS,
+     ["Ay Tjoe Christine", "Yayoi Kusama", "Zhao Yao", "Chen Wei", "Ming Wong", "Hilmi Johandi", "Guo-Liang Tan"]),
+    ("wave2_marian_goodman", "https://www.mariangoodman.com/exhibitions/", MARIAN_GOODMAN_EXHIBITIONS,
+     ["Nairy Baghramian", "Andrea Fraser", "Russell Ferguson"]),
+    ("wave2_sprueth_magers", "https://spruethmagers.com/exhibitions/", SPRUETH_EXHIBITIONS,
+     ["Hyun-Sook Song", "Oliver Bak", "John Baldessari"]),
+]
+
+
+class GalleryParticipantMarkupTests(unittest.TestCase):
+    def test_ota_subtitles_attach_only_exact_roster_names_to_their_own_exhibitions(self):
+        source_id, url, html, names = GALLERY_PARTICIPANT_CASES[0]
+        records = w.parse_exhibition_cards(html, source_id, url, artist_names=names)
+        self.assertEqual([(r["title"], r.get("artists")) for r in records], [
+            ("Some Residues from Tomorrow", ["Ay Tjoe Christine"]),
+            ("Meet Yayoi Kusama on Screen", ["Yayoi Kusama"]),
+            ("Place", None), ("Zhao Yao", None),
+            ("Constructs", ["Chen Wei", "Hilmi Johandi", "Guo-Liang Tan"]),
+        ])
+        self.assertEqual((records[1]["url"], records[1]["start_date"], records[1]["end_date"], records[1]["city"]),
+                         (url + "368-meet-yayoi-kusama-on-screen-yayoi-kusama/", "2026-12-19", "2027-01-23", "Tokyo"))
+
+    def test_marian_goodman_distinguishes_artist_heading_title_and_curator_subheading(self):
+        source_id, url, html, names = GALLERY_PARTICIPANT_CASES[1]
+        records = w.parse_exhibition_cards(html, source_id, url, artist_names=names)
+        self.assertEqual([(r["title"], r.get("artists")) for r in records], [
+            ("nameless", ["Nairy Baghramian"]),
+            ("Surface Streets", None),
+            ("Andrea Fraser", ["Andrea Fraser"]),
+        ])
+        self.assertEqual((records[0]["url"], records[0]["start_date"], records[0]["end_date"], records[0]["city"]),
+                         (url + "639-nairy-baghramian-nameless/", "2026-11-11", "2027-01-16", "New York"))
+
+    def test_sprueth_magers_uses_the_first_information_paragraph_not_bold_body_text(self):
+        source_id, url, html, names = GALLERY_PARTICIPANT_CASES[2]
+        records = w.parse_exhibition_cards(html, source_id, url, artist_names=names)
+        self.assertEqual([(r["title"], r.get("artists")) for r in records], [
+            ("Hyun-Sook Song", ["Hyun-Sook Song"]), ("Night Sprouts", ["Oliver Bak"]),
+            ("Group exhibition", None),
+        ])
+        self.assertEqual((records[0]["url"], records[0]["start_date"], records[0]["end_date"], records[0]["city"]),
+                         (url + "hyun-sook-song-london/", "2026-11-06", "2027-01-23", "London"))
+
+    def test_unrelated_rosters_and_header_navigation_cannot_supply_participants(self):
+        for source_id, url, html, names in GALLERY_PARTICIPANT_CASES:
+            with self.subTest(source=source_id):
+                records = w.parse_exhibition_cards(html, source_id, url, artist_names=["Unrelated Artist"])
+                self.assertTrue(records)
+                self.assertFalse(any(r.get("artists") for r in records))
+            for tag in ("header", "nav", "footer"):
+                with self.subTest(source=source_id, container=tag):
+                    self.assertEqual(w.parse_exhibition_cards(f"<{tag}>{html}</{tag}>", source_id, url,
+                                                             artist_names=names), [])
+
+    def test_a_card_without_its_own_dates_cannot_borrow_its_neighbours_dates_or_artists(self):
+        missing = [
+            ("11 Nov - 31 Dec 2026", "366-some-residues-from-tomorrow-ay-tjoe-christine/", "Ay Tjoe Christine"),
+            ("11 November 2026 - 16 January 2027", "639-nairy-baghramian-nameless/", "Nairy Baghramian"),
+            ("November 6, 2026–January 23, 2027", "hyun-sook-song-london/", "Hyun-Sook Song"),
+        ]
+        for (source_id, url, html, names), (date, slug, name) in zip(GALLERY_PARTICIPANT_CASES, missing):
+            with self.subTest(source=source_id):
+                records = w.parse_exhibition_cards(html.replace(date, ""), source_id, url, artist_names=names)
+                self.assertTrue(records)
+                self.assertNotIn(url + slug, [r["url"] for r in records])
+                self.assertNotIn(name, [name for r in records for name in r.get("artists", [])])
+
+    def test_one_card_with_two_distinct_exhibition_links_is_ambiguous(self):
+        links = ('<a href="/exhibitions/first-show/">First show</a>'
+                 '<a href="/exhibitions/second-show/">Second show</a><p>1 May - 2 June 2026</p>')
+        shapes = [f'<div class="records_list"><ul><li>{links}</li></ul></div>',
+                  f'<div class="records_grid"><div class="item"><div class="area">{links}</div></div></div>',
+                  f'<article class="exhib-tile"><div class="exhib-text">{links}</div></article>']
+        for (source_id, url, _, names), html in zip(GALLERY_PARTICIPANT_CASES, shapes):
+            with self.subTest(source=source_id):
+                self.assertEqual(w.parse_exhibition_cards(html, source_id, url, artist_names=names), [])
+
+    def test_known_artist_substrings_inside_titles_or_prose_are_not_participant_fields(self):
+        source_id, url, html, names = GALLERY_PARTICIPANT_CASES[0]
+        html = html.replace('class="subtitle">Ay Tjoe Christine', 'class="subtitle">A tribute to Ay Tjoe Christine')
+        records = w.parse_exhibition_cards(html, source_id, url, artist_names=names)
+        self.assertFalse(records[0].get("artists"))
+        self.assertFalse(records[2].get("artists"))
+
+    def test_a_partially_matched_list_abstains_instead_of_searching_roster_substrings(self):
+        source_id, url, html, names = GALLERY_PARTICIPANT_CASES[0]
+        html = html.replace('class="subtitle">Ay Tjoe Christine', 'class="subtitle">Yayoi Kusama, Unlisted Artist')
+        records = w.parse_exhibition_cards(html, source_id, url, artist_names=names)
+        self.assertFalse(records[0].get("artists"))
+
+    def test_a_curatorial_card_remains_unlinked_even_when_its_heading_matches_a_roster_name(self):
+        source_id, url, html, names = GALLERY_PARTICIPANT_CASES[1]
+        records = w.parse_exhibition_cards(html.replace("Surface Streets", "Andrea Fraser"), source_id, url,
+                                           artist_names=names)
+        self.assertFalse(records[1].get("artists"))
+
+    def test_an_exact_collective_roster_name_is_not_split_into_individuals(self):
+        source_id, url, html, _ = GALLERY_PARTICIPANT_CASES[1]
+        html = html.replace("Nairy Baghramian", "Gerard &amp; Kelly").replace(">nameless<", ">Bardo<")
+        records = w.parse_exhibition_cards(html, source_id, url, artist_names=["Gerard & Kelly", "Gerard", "Kelly"])
+        self.assertEqual((records[0]["title"], records[0]["artists"]), ("Bardo", ["Gerard & Kelly"]))
+
+
 class PrintedPeriodTests(unittest.TestCase):
     def test_opening_reception_prose_does_not_replace_the_printed_range(self):
         # Observed Ota Fine Arts card shape (2026-10-28): printed range followed by an event paragraph.
@@ -222,6 +370,54 @@ class UqamDetailDateTests(unittest.TestCase):
 
 
 class GalleryEventStorageTests(unittest.TestCase):
+    def test_collection_uses_only_its_official_roster_and_reuses_source_local_artist_identity(self):
+        targets = [("Yayoi Kusama", "Meet Yayoi Kusama on Screen"), ("Nairy Baghramian", "nameless"),
+                   ("Hyun-Sook Song", "Hyun-Sook Song")]
+        for (source_id, url, html, _), (name, title) in zip(GALLERY_PARTICIPANT_CASES, targets):
+            with self.subTest(source=source_id):
+                con = _gallery_con(source_id)
+                self.addCleanup(con.close)
+                other_id = db.ensure_entity(con, entity_type="person", name=name, namespace="another_gallery_artist")
+                spec = w._GALLERIES[source_id]
+                pages = {spec["base"] + route: "<main></main>" for route in spec["current"]}
+                pages[url] = html
+                pages[spec["base"] + spec["roster"]] = (
+                    f'<a href="/artists/explicit/">{name}</a>'
+                    '<a href="/artists/unrelated/">Unrelated Roster Artist</a>')
+                ctx = _FetchContext(con, source_id, pages, "incremental")
+                w.collect(ctx)
+                w.collect(ctx)
+                rows = con.execute(
+                    "SELECT v.title,p.name_as_listed,p.role,p.extraction_method,e.id_namespace,p.entity_id,"
+                    "x.source_id,x.locator FROM event_participants p JOIN events v USING(event_id) "
+                    "JOIN entities e ON e.entity_id=p.entity_id JOIN evidence x ON x.evidence_id=p.evidence_id"
+                ).fetchall()
+                self.assertEqual([tuple(r)[:5] for r in rows],
+                                 [(title, name, "artist", "list_markup", f"{source_id}_artist")])
+                self.assertNotEqual(rows[0][5], other_id)
+                self.assertEqual(tuple(rows[0])[6:], (source_id, f"exhibition listing card: {title}"))
+                self.assertEqual(con.execute("SELECT COUNT(*) FROM entities WHERE canonical_name=?", (name,)).fetchone()[0], 2)
+                self.assertEqual(set(w._source_roster_names(con, source_id)), {name, "Unrelated Roster Artist"})
+                con.execute("UPDATE relationships SET status='candidate' WHERE object_entity_id IN "
+                            "(SELECT entity_id FROM entities WHERE canonical_name='Unrelated Roster Artist')")
+                self.assertEqual(w._source_roster_names(con, source_id), [name])
+                self.assertEqual(con.execute("PRAGMA foreign_key_check").fetchall(), [])
+
+    def test_corroborated_sources_do_not_fall_back_to_name_shaped_titles(self):
+        for source_id, url, _, _ in GALLERY_PARTICIPANT_CASES:
+            with self.subTest(source=source_id):
+                con = _gallery_con(source_id)
+                self.addCleanup(con.close)
+                ctx = _StoreContext(con, source_id)
+                evidence = db.add_evidence(con, source_id=source_id, url=url, fetched_at="2026-12-23T07:00:00+09:00",
+                                           http_status=200, raw_path=None, raw_sha256="0" * 64,
+                                           parser_version=w.PARSER_VERSION)
+                org = db.ensure_entity(con, entity_type="gallery", name=w._GALLERIES[source_id]["name"],
+                                       namespace=f"src:{source_id}", id_value="org", source_id=source_id)
+                w._store_event(ctx, org, {"title": "Invented Artist: An exhibition title", "url": url + "example/",
+                                          "date_text": "1 May - 2 June 2026", "start_date": "2026-05-01"}, evidence)
+                self.assertEqual(con.execute("SELECT COUNT(*) FROM event_participants").fetchone()[0], 0)
+
     def test_listed_artists_are_stored_as_participants(self):
         con = sqlite3.connect(":memory:")
         con.row_factory = sqlite3.Row

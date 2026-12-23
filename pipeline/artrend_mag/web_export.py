@@ -860,30 +860,70 @@ class Exporter:
 
     def artists(self, tr: daily_trend.Trend, ex: dict, week: Optional[List[dict]] = None, d: Optional[dt.date] = None) -> List[dict]:
         """Keep ranked-channel artists first, then explicitly labelled editorial exhibition candidates."""
-        people = [dict(p) for p in getattr(tr, "people", [])]
+        people = [dict(p) for p in getattr(tr, "people", [])[:9]]
         asof = d or tr.d
         seen = {p["name"] for p in people}
-        candidates = [(section, e) for section in ("featured", "opened", "upcoming") for e in ex[section]]
-        for section, e in candidates:
+        seen_ids = {p["entity_id"] for p in people if p.get("entity_id")}
+        events = {ev["event_id"]: ev for ev in tr.events}
+        candidates = [(section, events.get(e.get("id"))) for section in ("featured", "opened", "upcoming") for e in ex[section]]
+        # The exhibition browser's open_now list is paginated; selection uses the full regional event set.
+        candidates += [("open_now", ev) for ev in sorted(tr.events, key=lambda ev: (ev["end_date"] or "", ev["start_date"] or "", ev["event_id"]))]
+        lo, hi = asof - dt.timedelta(days=6), asof + dt.timedelta(days=14)
+        for section, ev in candidates:
             if len(people) >= 9:
                 break
-            if not 0 < len(e["artists"]) <= 2:
+            if not ev or ev["event_type"] not in daily_trend.SHOW_TYPES:
                 continue
-            nm = e["artists"][0]
-            if nm in seen or len(nm) < 2 or re.search(r"sala|room|screen|project|collection", nm, re.I) or re.fullmatch(r"[A-Z]+|[a-z]+", nm):
+            start, end = day(ev["start_date"]), day(ev["end_date"])
+            if (not start or ev.get("start_precision") not in (None, "day")
+                    or ev.get("end_precision") not in (None, "day")
+                    or ev.get("end_date") and (not end or end < start)):
                 continue
-            seen.add(nm)
-            participant_ids = {eid for ev in tr.events if ev["event_id"] == e.get("id")
-                               for eid, name in tr.artists(ev) if eid and name == nm}
-            candidate_id = next(iter(participant_ids)) if len(participant_ids) == 1 else None
-            people.append(dict(entity_id=candidate_id, name=nm, press=0, shows=1, story=f"{e['venue']} 《{daily_trend.short(e['title'], 40)}》",
-                               story_url=e.get("url"), where=e["venue"],
-                               selection=dict(basis="editorial_exhibition", reason="편집 전시 후보", asof=asof.isoformat(),
-                                              section=section, exhibition_id=e.get("id"),
-                                              window=dict(exhibitions=dict(start=(asof - dt.timedelta(days=6)).isoformat(),
-                                                                           end=(asof + dt.timedelta(days=14)).isoformat()),
-                                                          press=dict(start=(asof - dt.timedelta(days=6)).isoformat(), end=asof.isoformat())),
-                                              counts=dict(exhibition_sources=None, press_outlets=None, channels=None))))
+            announced = day(ev.get("announced_date"))
+            if announced and announced > asof:
+                continue
+            if section == "open_now":
+                if not end or not start <= asof <= end:
+                    continue
+                window = dict(start=asof.isoformat(), end=asof.isoformat(), basis="overlap")
+            else:
+                if not lo <= start <= hi or section == "opened" and start > asof or section == "upcoming" and start <= asof:
+                    continue
+                window = dict(start=lo.isoformat(), end=hi.isoformat())
+            participants = list(dict.fromkeys(tr.artists(ev)))
+            if not 0 < len(participants) <= 2 or not ev.get("title"):
+                continue
+            e = self.event_row(ev, tr)
+            if not e.get("url"):
+                continue
+            # A stored participant can itself be a title guess. Editorial expansion
+            # requires a source's explicit artist field, not inferred title fragments.
+            explicit = {(p["entity_id"], p["name_as_listed"])
+                        for p in self.vb.participants.get(ev["event_id"], [])
+                        if p["role"] in ("artist", "exhibitor")
+                        and p.get("extraction_method") in ("structured_field", "list_markup")}
+            for participant_id, nm in participants:
+                if len(people) >= 9:
+                    break
+                if (participant_id, nm) not in explicit:
+                    continue
+                if (not isinstance(nm, str) or nm in seen or len(nm) < 2
+                        or re.search(r"sala|room|screen|project|collection", nm, re.I) or re.fullmatch(r"[A-Z]+|[a-z]+", nm)):
+                    continue
+                participant_ids = {eid for eid, name in participants if eid and name == nm}
+                candidate_id = next(iter(participant_ids)) if len(participant_ids) == 1 else None
+                if candidate_id and candidate_id in seen_ids:
+                    continue
+                seen.add(nm)
+                if candidate_id:
+                    seen_ids.add(candidate_id)
+                people.append(dict(entity_id=candidate_id, name=nm, press=0, shows=1, story=f"{e['venue']} 《{daily_trend.short(e['title'], 40)}》",
+                                   story_url=e.get("url"), where=e["venue"],
+                                   selection=dict(basis="editorial_exhibition", reason="편집 전시 후보", asof=asof.isoformat(),
+                                                  section=section, exhibition_id=e.get("id"),
+                                                  window=dict(exhibitions=dict(window),
+                                                              press=dict(start=lo.isoformat(), end=asof.isoformat())),
+                                                  counts=dict(exhibition_sources=None, press_outlets=None, channels=None))))
         for p in people:
             p.pop("story", None)
             if d is not None:

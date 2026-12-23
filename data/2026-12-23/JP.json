@@ -2754,6 +2754,457 @@
      "venue": "Tomio Koyama Gallery"
     }
    ]
+  },
+  {
+   "entity_id": "ent_18984cce7fbf40bb",
+   "name": "Yayoi Kusama",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_82cfb7df2e10c661",
+     "title": "Meet Yayoi Kusama on Screen",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Ota Fine Arts",
+     "venue_basis": "organizer_or_source",
+     "city": "Tokyo",
+     "country": "JP",
+     "start": "2026-12-19",
+     "end": "2027-01-23",
+     "start_precision": "day",
+     "artists": [
+      "Yayoi Kusama"
+     ],
+     "artist_count": 1,
+     "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
+     "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
+   "where": "Ota Fine Arts",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "featured",
+    "exhibition_id": "evt_82cfb7df2e10c661",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-17",
+      "end": "2027-01-06"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg",
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Black & White",
+     "venue": "Ota Fine Arts",
+     "url": "https://www.otafinearts.com/exhibitions/360-black-white-yayoi-kusama-hiraki-sawa-tsuyoshi-hisakado-nobuaki-takekawa/",
+     "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/360/ykp219-040-image.jpg"
+    },
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Every Day I Pray for Love",
+     "venue": "Ota Fine Arts",
+     "url": "https://www.otafinearts.com/exhibitions/354-every-day-i-pray-for-love-yayoi-kusama/",
+     "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/354/yayoi-kusama-the-universe-as-seen-from-the-stairway-to-heaven-2021-mirror-glass-coloured-glass-lens-sheet-h180-x-80-x-80-cm-series-of-10-detail-.jpg"
+    },
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Figure",
+     "venue": "Ota Fine Arts",
+     "url": "https://www.otafinearts.com/exhibitions/335-figure-maria-farrar-zai-kuning-yayoi-kusama-tang-dixin/",
+     "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/335/tdx0087-image.jpg"
+    },
+    {
+     "year": "2024",
+     "kind": "전시",
+     "title": "Every Day I Pray for Love",
+     "venue": "Ota Fine Arts",
+     "url": "https://www.otafinearts.com/exhibitions/321-every-day-i-pray-for-love-yayoi-kusama/",
+     "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/321/yayoik-1.jpg"
+    },
+    {
+     "year": "2024",
+     "kind": "전시",
+     "title": "Prints",
+     "venue": "Ota Fine Arts",
+     "url": "https://www.otafinearts.com/exhibitions/312-prints-yayoi-kusama/",
+     "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/312/368_-sunset_jpeg_s.jpg"
+    },
+    {
+     "year": "2020",
+     "kind": "전시",
+     "title": "Yayoi Kusama",
+     "venue": "Ota Fine Arts",
+     "url": "https://www.otafinearts.com/exhibitions/47-yayoi-kusama-recent-paintings-yayoi-kusama/",
+     "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/47/07_youth-has-arrived-thumb-900xauto-4336.jpg"
+    }
+   ],
+   "record": "전시 16회 (2014년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Ota Fine Arts에서 안내한 《Meet Yayoi Kusama on Screen》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Ota Fine Arts에서 안내한 《Meet Yayoi Kusama on Screen》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Meet Yayoi Kusama on Screen",
+     "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
+     "date": "2026-12-19",
+     "venue": "Ota Fine Arts"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_5b6a213af5a3820f",
+   "name": "Atsushi Fukui",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_679e0f2177018d04",
+     "title": "moonflower – Hideaki Kawashima & Atsushi Fukui",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Tomio Koyama Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "Tokyo",
+     "country": "JP",
+     "start": "2026-11-21",
+     "end": "2026-12-26",
+     "start_precision": "day",
+     "artists": [
+      "Atsushi Fukui",
+      "Hideaki Kawashima"
+     ],
+     "artist_count": 2,
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/moonflower/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.tomiokoyamagallery.com/en/exhibitions/moonflower/",
+   "where": "Tomio Koyama Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_679e0f2177018d04",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2023",
+     "kind": "전시",
+     "title": "Isle of Quartz",
+     "venue": "Tomio Koyama Gallery",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/fukui2023/",
+     "image": null
+    }
+   ],
+   "record": "전시 2회 (2023년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Tomio Koyama Gallery에서 안내한 《moonflower – Hideaki Kawashima & Atsushi Fukui》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Tomio Koyama Gallery에서 안내한 《moonflower – Hideaki Kawashima & Atsushi Fukui》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "moonflower – Hideaki Kawashima & Atsushi Fukui",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/moonflower/",
+     "date": "2026-11-21",
+     "venue": "Tomio Koyama Gallery"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_b698d7c7b8a0c993",
+   "name": "Hideaki Kawashima",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_679e0f2177018d04",
+     "title": "moonflower – Hideaki Kawashima & Atsushi Fukui",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Tomio Koyama Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "Tokyo",
+     "country": "JP",
+     "start": "2026-11-21",
+     "end": "2026-12-26",
+     "start_precision": "day",
+     "artists": [
+      "Atsushi Fukui",
+      "Hideaki Kawashima"
+     ],
+     "artist_count": 2,
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/moonflower/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.tomiokoyamagallery.com/en/exhibitions/moonflower/",
+   "where": "Tomio Koyama Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_679e0f2177018d04",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Unknown Beings",
+     "venue": "Tomio Koyama Gallery",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/group-show-2026/",
+     "image": null
+    },
+    {
+     "year": "2024",
+     "kind": "전시",
+     "title": "Stream",
+     "venue": "Tomio Koyama Gallery",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/kawashima2024/",
+     "image": null
+    }
+   ],
+   "record": "전시 3회 (2024년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Tomio Koyama Gallery에서 안내한 《moonflower – Hideaki Kawashima & Atsushi Fukui》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Tomio Koyama Gallery에서 안내한 《moonflower – Hideaki Kawashima & Atsushi Fukui》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "moonflower – Hideaki Kawashima & Atsushi Fukui",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/moonflower/",
+     "date": "2026-11-21",
+     "venue": "Tomio Koyama Gallery"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_cea39af19dd7def0",
+   "name": "Kayo Nishinomiya",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_4abe8f90d58e4347",
+     "title": "Dressing Up！",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Tomio Koyama Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "Tokyo",
+     "country": "JP",
+     "start": "2026-12-05",
+     "end": "2026-12-26",
+     "start_precision": "day",
+     "artists": [
+      "Kayo Nishinomiya"
+     ],
+     "artist_count": 1,
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/kayonishinomiya/",
+     "image": null,
+     "status": "전시 중"
+    },
+    {
+     "id": "evt_b7f65f6652e674a0",
+     "title": "Dressing Up！",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Tomio Koyama Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "Tokyo",
+     "country": "JP",
+     "start": "2026-12-05",
+     "end": "2026-12-26",
+     "start_precision": "day",
+     "artists": [
+      "Kayo Nishinomiya"
+     ],
+     "artist_count": 1,
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/%e3%80%8cdressing-up%ef%bc%81%e3%80%8d/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://www.tomiokoyamagallery.com/en/exhibitions/kayonishinomiya/",
+   "where": "Tomio Koyama Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_4abe8f90d58e4347",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Tomio Koyama Gallery에서 안내한 《Dressing Up！》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Tomio Koyama Gallery에서 안내한 《Dressing Up！》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Dressing Up！",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/kayonishinomiya/",
+     "date": "2026-12-05",
+     "venue": "Tomio Koyama Gallery"
+    },
+    {
+     "kind": "exhibition",
+     "title": "Dressing Up！",
+     "url": "https://www.tomiokoyamagallery.com/en/exhibitions/%e3%80%8cdressing-up%ef%bc%81%e3%80%8d/",
+     "date": "2026-12-05",
+     "venue": "Tomio Koyama Gallery"
+    }
+   ]
   }
  ],
  "news_week": [
@@ -12476,11 +12927,13 @@
     "start": "2026-12-19",
     "end": "2027-01-23",
     "start_precision": "day",
-    "artists": [],
-    "artist_count": 0,
+    "artists": [
+     "Yayoi Kusama"
+    ],
+    "artist_count": 1,
     "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
     "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg",
-    "why": ""
+    "why": "갤러리 전시 · 참여 명단 1명"
    }
   ],
   "opened": [
@@ -12496,8 +12949,10 @@
     "start": "2026-12-19",
     "end": "2027-01-23",
     "start_precision": "day",
-    "artists": [],
-    "artist_count": 0,
+    "artists": [
+     "Yayoi Kusama"
+    ],
+    "artist_count": 1,
     "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
     "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg"
    },
@@ -12935,8 +13390,10 @@
      "start": "2026-12-19",
      "end": "2027-01-23",
      "start_precision": "day",
-     "artists": [],
-     "artist_count": 0,
+     "artists": [
+      "Yayoi Kusama"
+     ],
+     "artist_count": 1,
      "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
      "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg"
     },
@@ -13222,8 +13679,10 @@
      "start": "2026-12-19",
      "end": "2027-01-23",
      "start_precision": "day",
-     "artists": [],
-     "artist_count": 0,
+     "artists": [
+      "Yayoi Kusama"
+     ],
+     "artist_count": 1,
      "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
      "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg"
     },
@@ -13394,8 +13853,10 @@
     "start": "2026-12-19",
     "end": "2027-01-23",
     "start_precision": "day",
-    "artists": [],
-    "artist_count": 0,
+    "artists": [
+     "Yayoi Kusama"
+    ],
+    "artist_count": 1,
     "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
     "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg"
    }
@@ -13483,8 +13944,10 @@
      "start": "2026-12-19",
      "end": "2027-01-23",
      "start_precision": "day",
-     "artists": [],
-     "artist_count": 0,
+     "artists": [
+      "Yayoi Kusama"
+     ],
+     "artist_count": 1,
      "url": "https://www.otafinearts.com/exhibitions/368-meet-yayoi-kusama-on-screen-yayoi-kusama/",
      "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-otafinearts/usr/images/exhibitions/main_image_override/368/kusama-s_self-obliteration_1967_4x3-frame-at-5m33s_edited.jpg"
     }

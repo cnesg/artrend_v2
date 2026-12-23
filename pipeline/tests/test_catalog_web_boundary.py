@@ -53,6 +53,9 @@ class CatalogIdentityBoundaryTest(unittest.TestCase):
         return work_id
 
     def trend(self):
+        self.exporter.vb.participants = {}
+        for row in self.con.execute('SELECT * FROM event_participants'):
+            self.exporter.vb.participants.setdefault(row['event_id'], []).append(dict(row))
         def artists(ev):
             return [(r['entity_id'], r['name_as_listed']) for r in self.con.execute(
                 "SELECT * FROM event_participants WHERE event_id=? AND role IN ('artist', 'exhibitor')",

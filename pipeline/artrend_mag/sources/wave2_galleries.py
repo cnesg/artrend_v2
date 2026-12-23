@@ -11,7 +11,9 @@ from bs4 import BeautifulSoup
 from .. import db
 from ._common import classify_subtype, clean_text, parse_date_range, split_title_artist
 
-PARSER_VERSION = "wave2_galleries-2"
+PARSER_VERSION = "wave2_galleries-3"
+
+_ROSTER_CARD_SOURCES = {"wave2_ota_fine_arts", "wave2_marian_goodman", "wave2_sprueth_magers"}
 
 # Route choices come from the saved official pages in work/dev/26-W2Galleries.
 _GALLERIES = {
@@ -232,7 +234,28 @@ def _detail_url(source_id, url):
 
 
 def _event_card(anchor, source_id):
-    for node in [anchor, *anchor.parents]:
+    if anchor.find_parent(["nav", "header", "footer"]):
+        return None
+    max_links = 1
+    if source_id == "wave2_ota_fine_arts":
+        card = anchor.find_parent("li")
+        if card is None or card.find_parent(class_="records_list") is None:
+            return None
+        nodes = [card]
+    elif source_id == "wave2_marian_goodman":
+        card = anchor.find_parent(class_="item")
+        if card is None or card.find_parent(class_="records_grid") is None:
+            return None
+        nodes = [card]
+    elif source_id == "wave2_sprueth_magers":
+        card = anchor.find_parent("article", class_="exhib-tile")
+        if card is None:
+            return None
+        nodes = [card]
+    else:
+        nodes = [anchor, *anchor.parents]
+        max_links = 2
+    for node in nodes:
         if getattr(node, "name", None) not in {"a", "li", "article", "section", "div", "figure"}:
             continue
         if node.find_parent(["nav", "header", "footer"]):
@@ -242,7 +265,7 @@ def _event_card(anchor, source_id):
             continue
         links = {urllib.parse.urljoin("https://example.invalid", a.get("href", "")) for a in node.select("a[href]")
                  if _detail_url(source_id, urllib.parse.urljoin("https://example.invalid", a["href"]))}
-        if len(links) <= 2:
+        if len(links) <= max_links:
             return node
     return None
 
@@ -268,7 +291,32 @@ def _title_from_card(node, anchor):
     return None
 
 
-def _card_artists(node, source_id):
+def _card_artists(node, source_id, artist_names):
+    if source_id == "wave2_ota_fine_arts":
+        fields = node.select(":scope > a > .content > span.subtitle")
+    elif source_id == "wave2_marian_goodman":
+        subtitle = node.select_one(":scope > .area > a .subheading")
+        # This heading also holds group-show titles; a curator/type subheading is not a title/artist pair.
+        if subtitle and re.search(r"\bcurat|\bin focus\b|\b(?:group|solo)\s+(?:exhibition|show)\b",
+                                   subtitle.get_text(" "), re.I):
+            return []
+        fields = node.select(":scope > .area > a h2 > span.heading_title")
+    elif source_id == "wave2_sprueth_magers":
+        fields = node.select(".exhib-text > a > p:first-child > b:first-child, "
+                             ".exhib-text > a > p:first-child > strong:first-child")
+    else:
+        fields = []
+    if fields:
+        if len(fields) != 1:
+            return []
+        line = clean_text(fields[0].get_text(" "))
+        if not line:
+            return []
+        # Fields sometimes contain titles instead. Require complete, exact source-roster names,
+        # never a name-shaped title or a roster-name substring inside exhibition prose.
+        listed = [line] if line in artist_names else [
+            clean_text(name) for name in re.split(r",\s*|\s+\|\s+|\s+and\s+", line)]
+        return list(dict.fromkeys(listed)) if all(name in artist_names for name in listed) else []
     if source_id != "wave2_omr":
         return []
     names = []
@@ -314,9 +362,10 @@ def _visible_images(node, page_url):
     return sorted(urls)
 
 
-def parse_exhibition_cards(html, source_id, page_url):
-    """Read exhibition cards only when the official markup supplies a title and a dated line."""
+def parse_exhibition_cards(html, source_id, page_url, *, artist_names=()):
+    """Read dated cards; corroborate ambiguous participant fields against this source's official roster."""
     page = _soup(html)
+    artist_names = {clean_text(name) for name in artist_names if clean_text(name)}
     found = {}
     for anchor in page.select("a[href]"):
         href = urllib.parse.urljoin(page_url, anchor.get("href", ""))
@@ -330,6 +379,10 @@ def parse_exhibition_cards(html, source_id, page_url):
         if card is None:
             continue
         title = _title_from_card(card, anchor)
+        if source_id == "wave2_marian_goodman":
+            heading = card.select_one(":scope > .area > a h2 > span.heading_title")
+            if heading:
+                title = clean_text(heading.get_text(" "))
         date_text = _date_lines(card)
         if not title or not date_text:
             continue
@@ -338,7 +391,15 @@ def parse_exhibition_cards(html, source_id, page_url):
         record = dict(url=href, page_url=page_url, title=title, date_text=date_text, start_date=start,
                       start_precision=start_precision, end_date=end, end_precision=end_precision,
                       city=city, country_code=country_code)
-        artists = _card_artists(card, source_id)
+        artists = _card_artists(card, source_id, artist_names)
+        if artists and source_id == "wave2_marian_goodman":
+            title_node = card.select_one(":scope > .area > a .subheading")
+            if title_node and clean_text(title_node.get_text(" ")):
+                record["title"] = clean_text(title_node.get_text(" "))
+        elif artists and source_id == "wave2_sprueth_magers":
+            title_node = card.select_one(".exhib-text > a > p:first-child > i")
+            if title_node and clean_text(title_node.get_text(" ")):
+                record["title"] = clean_text(title_node.get_text(" "))
         if source_id == "wave2_crousel" and card.select_one("figcaption h3"):
             # Crousel cards print the artist line in h2 and the exhibition title in h3.
             title = clean_text(card.select_one("figcaption h3").get_text(" ")) or title
@@ -488,8 +549,8 @@ def _store_event(ctx, org, item, evidence_id):
         start_date=item.get("start_date"), start_precision=item.get("start_precision"),
         end_date=item.get("end_date"), end_precision=item.get("end_precision"), date_text=item.get("date_text"),
         url=item["url"], evidence_id=evidence_id)
-    artists = item.get("artists")
-    if not artists:
+    artists = item.get("artists") or []
+    if not artists and ctx.source_id not in _ROSTER_CARD_SOURCES:
         title_artist = split_title_artist(title)
         artists = [title_artist] if title_artist else []
     for artist_name in dict.fromkeys(artists):
@@ -524,14 +585,23 @@ def _undated_detail_links(html, source_id, page_url, base):
     return links
 
 
+def _source_roster_names(con, source_id):
+    return [row[0] for row in con.execute(
+        "SELECT DISTINCT e.canonical_name FROM relationships r JOIN entities e ON e.entity_id=r.object_entity_id "
+        "WHERE r.source_id=? AND r.rel_type='listed_artist' AND e.id_namespace=? "
+        "AND r.status IN ('source_asserted', 'confirmed')",
+        (source_id, f"{source_id}_artist"))]
+
+
 def _collect_listings(ctx, org, spec):
     seen = set()
     rows = 0
     detail_queue = []
+    artist_names = _source_roster_names(ctx.con, ctx.source_id)
     for route in _routes(spec, ctx.mode):
         url = urllib.parse.urljoin(spec["base"] + "/", route)
         resp = ctx.fetch(url)
-        items = parse_exhibition_cards(resp.text, ctx.source_id, resp.url)
+        items = parse_exhibition_cards(resp.text, ctx.source_id, resp.url, artist_names=artist_names)
         if not items and spec.get("detail_date_selector"):
             detail_queue.extend(u for u in _undated_detail_links(resp.text, ctx.source_id, resp.url, spec["base"])
                                 if u not in detail_queue)

@@ -51,12 +51,14 @@ class ArtistVB:
         self.event_evidence = {}
         self.con = SimpleNamespace(execute=lambda *_: [])
 
-    def add_show(self, key, start="2026-11-21", end="2026-12-20", source="g1", artists=("a",)):
-        row = dict(event_id=key, title=f"전시 {key}", source_id=source, event_type="exhibition", edition_region="KR",
+    def add_show(self, key, start="2026-11-21", end="2026-12-20", source="g1", artists=("a",), edition="KR", **fields):
+        row = dict(event_id=key, title=f"전시 {key}", source_id=source, event_type="exhibition", edition_region=edition,
                    start_date=start, end_date=end, start_precision="day", city="Seoul", country_code="KR",
                    organizer_entity_id=None, announced_date=None, url=f"https://museum.test/{key}")
+        row.update(fields)
         self.events[key] = row
-        self.participants[key] = [dict(entity_id=eid, name_as_listed=self.entities[eid]["canonical_name"], role="artist") for eid in artists]
+        self.participants[key] = [dict(entity_id=eid, name_as_listed=self.entities[eid]["canonical_name"],
+                                      role="artist", extraction_method="structured_field") for eid in artists]
         return row
 
     def entity_link(self, eid, name=None):
@@ -85,8 +87,8 @@ def story(eid="a", outlets=("o1",), title="김작가, 빛의 경로 전시", key
     return dict(lead=a, members=[a], names=[(name, eid)], outlets=list(outlets), topic_label="전시")
 
 
-def rank(vb, stories):
-    tr = Trend(vb, "KR", D)
+def rank(vb, stories, edition="KR"):
+    tr = Trend(vb, edition, D)
     with patch("artrend_mag.editorial.load_notes_upto", return_value={"awards": {}}), patch.object(tr, "so_what", return_value=""):
         tr.artists_axis(stories)
     return tr
@@ -461,23 +463,193 @@ class ArtistSelectionTest(unittest.TestCase):
                 tr, out = Trend(vb, "KR", D), exporter(vb)
                 ex = dict(featured=[], opened=[], upcoming=[])
                 ex[section] = [out.event_row(ev, tr)]
+                cards = out.artists(tr, ex, [], D)
+                self.assertEqual([c["entity_id"] for c in cards], ["a", "b"])
+                for card in cards:
+                    self.assertEqual(card["selection"]["basis"], "editorial_exhibition")
+                    self.assertEqual(card["selection"]["section"], section)
+                    self.assertEqual(card["selection"]["counts"], dict(exhibition_sources=None, press_outlets=None, channels=None))
+                    self.assertNotIn("score", card["selection"])
+                    self.assertEqual(card["why"][0], "전시 일정에서 선정")
+                    self.assertIn("참여", card["why"][1])
+                    self.assertIn("작가의 작업을", card["why"][1])
+                    self.assertNotIn("선정", card["why"][1])
+                    self.assertNotIn("보도", card["why"][1])
+                    self.assertNotIn("개인전", card["why"][1])
+                    self.assertNotIn("개인전", card["cats"])
+                    self.assertEqual(card["press"], [])
+                    if section == "upcoming":
+                        self.assertIn("참여할 예정이다", card["why"][1])
+                        self.assertIn("개막을 앞둔 지금", card["why"][1])
+                        self.assertNotIn("전시 중", card["why"][1])
+
+    def test_ongoing_only_evidence_selects_both_artists_in_every_edition(self):
+        names = {"KR": ("김작가", "박작가"), "JP": ("草間彌生", "奈良美智"),
+                 "AMERICAS": ("Sarah Sze", "Julie Mehretu"), "EUROPE": ("Mona Hatoum", "Olafur Eliasson")}
+        for edition, participants in names.items():
+            with self.subTest(edition=edition):
+                vb = ArtistVB()
+                for eid, name in zip(("a", "b"), participants):
+                    vb.entities[eid]["canonical_name"] = name
+                ev = vb.add_show("ongoing", start="2026-06-01", end="2027-03-01", artists=("a", "b"), edition=edition)
+                vb.participants[ev["event_id"]][1]["role"] = "exhibitor"
+                tr, out = rank(vb, [], edition), exporter(vb)
+                self.assertEqual(getattr(tr, "people", []), [])
+                ex = out.exhibitions(tr, D)
+                self.assertTrue(all(not ex[s] for s in ("featured", "opened", "upcoming")))
+                cards = out.artists(tr, ex, [], D)
+                self.assertEqual([c["name"] for c in cards], list(participants))
+                self.assertEqual([c["entity_id"] for c in cards], ["a", "b"])
+                for card in cards:
+                    self.assertEqual(card["selection"]["basis"], "editorial_exhibition")
+                    self.assertEqual(card["selection"]["section"], "open_now")
+                    self.assertEqual(card["selection"]["exhibition_id"], ev["event_id"])
+                    self.assertEqual(card["selection"]["window"]["exhibitions"],
+                                     dict(start=D.isoformat(), end=D.isoformat(), basis="overlap"))
+                    self.assertEqual(card["selection"]["counts"], dict(exhibition_sources=None, press_outlets=None, channels=None))
+                    self.assertNotIn("score", card["selection"])
+                    self.assertEqual([(s["id"], s["start"], s["end"], s["status"]) for s in card["shows"]],
+                                     [(ev["event_id"], "2026-06-01", "2027-03-01", "전시 중")])
+                    self.assertEqual(card["reason_evidence"][0]["date"], "2026-06-01")
+                    self.assertEqual(card["reason_evidence"][0]["url"], ev["url"])
+                    self.assertEqual(card["press"], [])
+                    self.assertIn("참여하고 있다", card["why"][1])
+                    self.assertNotIn("개막을 앞", card["why"][1])
+
+    def test_ongoing_selection_is_not_truncated_by_the_exhibition_browser(self):
+        vb = ArtistVB()
+        for i in range(80):
+            vb.add_show(f"unnamed-{i}", start="2026-06-01", artists=())
+        ev = vb.add_show("named-after-display-cap", start="2026-06-01", end="2027-03-01")
+        tr, out = rank(vb, []), exporter(vb)
+        ex = out.exhibitions(tr, D)
+        self.assertEqual(ex["open_count"], 81)
+        self.assertNotIn(ev["event_id"], [s["id"] for s in ex["all"]["open_now"]])
+        cards = out.artists(tr, ex, [], D)
+        self.assertEqual([c["entity_id"] for c in cards], ["a"])
+        self.assertEqual(cards[0]["selection"]["exhibition_id"], ev["event_id"])
+
+    def test_ranked_precedence_and_editorial_section_order_survive_duplicates(self):
+        vb = ArtistVB()
+        featured = vb.add_show("featured", artists=("a", "b"))
+        opened = vb.add_show("opened", artists=("b",))
+        ongoing = vb.add_show("ongoing", start="2026-06-01", artists=("c",))
+        st = story()
+        tr, out = rank(vb, [st]), exporter(vb)
+        before = copy.deepcopy(tr.people)
+        ex = dict(featured=[out.event_row(featured, tr)], opened=[out.event_row(opened, tr)],
+                  upcoming=[], all=dict(open_now=[out.event_row(ongoing, tr)]))
+        cards = out.artists(tr, ex, [st], D)
+        self.assertEqual([c["entity_id"] for c in cards], ["a", "b", "c"])
+        self.assertEqual(cards[0]["selection"], selection())
+        self.assertEqual(cards[1]["selection"]["section"], "featured")
+        self.assertEqual(cards[2]["selection"]["section"], "open_now")
+        self.assertEqual(tr.people, before)
+
+    def test_nine_person_cap_keeps_ranked_artists_before_either_editorial_participant(self):
+        for ranked_count in (8, 9, 12):
+            with self.subTest(ranked_count=ranked_count):
+                vb = ArtistVB()
+                ev = vb.add_show("two-artists", start="2026-06-01", artists=("a", "b"))
+                tr, out = Trend(vb, "KR", D), exporter(vb)
+                tr.people = [dict(entity_id=f"ranked-{i}", name=f"Ranked Artist {i}", shows=0, press=2,
+                                  selection=selection(0, 2)) for i in range(ranked_count)]
+                cards = out.artists(tr, dict(featured=[], opened=[], upcoming=[]), [], D)
+                expected = [f"ranked-{i}" for i in range(min(ranked_count, 9))]
+                if ranked_count == 8:
+                    expected.append("a")
+                    self.assertEqual(cards[-1]["selection"]["exhibition_id"], ev["event_id"])
+                self.assertEqual([c["entity_id"] for c in cards], expected)
+                self.assertEqual(len(cards), 9)
+                self.assertTrue(all(c["selection"] == selection(0, 2) for c in cards[:min(ranked_count, 9)]))
+
+    def test_editorial_start_and_ongoing_overlap_boundaries(self):
+        cases = [("opened", "2026-11-20", "2026-11-25", "opened", "종료"),
+                 ("upcoming", "2026-12-10", "2027-03-01", "upcoming", "개막 예정"),
+                 ("featured", "2026-06-01", "2026-11-26", "open_now", "전시 중"),
+                 ("open_now", "2026-11-26", "2026-11-26", "open_now", "전시 중")]
+        for section, start, end, expected_section, status in cases:
+            with self.subTest(section=section, start=start, end=end):
+                vb = ArtistVB()
+                ev = vb.add_show("boundary", start=start, end=end)
+                tr, out = Trend(vb, "KR", D), exporter(vb)
+                ex = dict(featured=[], opened=[], upcoming=[])
+                if section != "open_now":
+                    ex[section] = [out.event_row(ev, tr)]
                 card = out.artists(tr, ex, [], D)[0]
-                self.assertEqual(card["selection"]["basis"], "editorial_exhibition")
-                self.assertEqual(card["selection"]["section"], section)
-                self.assertEqual(card["selection"]["counts"], dict(exhibition_sources=None, press_outlets=None, channels=None))
-                self.assertNotIn("score", card["selection"])
-                self.assertEqual(card["why"][0], "전시 일정에서 선정")
-                self.assertIn("참여", card["why"][1])
-                self.assertIn("작가의 작업을", card["why"][1])
-                self.assertNotIn("선정", card["why"][1])
-                self.assertNotIn("보도", card["why"][1])
-                self.assertNotIn("개인전", card["why"][1])
-                self.assertNotIn("개인전", card["cats"])
-                self.assertEqual(card["press"], [])
-                if section == "upcoming":
-                    self.assertIn("참여할 예정이다", card["why"][1])
-                    self.assertIn("개막을 앞둔 지금", card["why"][1])
-                    self.assertNotIn("전시 중", card["why"][1])
+                self.assertEqual(card["selection"]["section"], expected_section)
+                self.assertEqual(card["shows"][0]["status"], status)
+                self.assertEqual(card["reason_evidence"][0]["date"], start)
+
+    def test_ongoing_order_and_identity_deduplication_are_deterministic(self):
+        vb = ArtistVB()
+        vb.add_show("z-later", start="2026-06-01", end="2026-12-02", artists=("b",))
+        first = vb.add_show("a-first", start="2026-06-01", end="2026-12-01")
+        alias = vb.add_show("b-alias", start="2026-06-01", end="2026-12-01")
+        vb.participants[alias["event_id"]][0]["name_as_listed"] = "Kim Artist"
+        tr, out = Trend(vb, "KR", D), exporter(vb)
+        cards = out.artists(tr, dict(featured=[], opened=[], upcoming=[]), [], D)
+        self.assertEqual([c["entity_id"] for c in cards], ["a", "b"])
+        self.assertEqual(cards[0]["selection"]["exhibition_id"], first["event_id"])
+        self.assertEqual(cards[0]["name"], "김작가")
+
+    def test_invalid_first_name_does_not_hide_the_second_named_participant(self):
+        vb = ArtistVB()
+        vb.entities["a"]["canonical_name"] = "Room 1"
+        vb.add_show("two-artists", start="2026-06-01", artists=("a", "b"))
+        tr, out = Trend(vb, "KR", D), exporter(vb)
+        cards = out.artists(tr, dict(featured=[], opened=[], upcoming=[]), [], D)
+        self.assertEqual([c["entity_id"] for c in cards], ["b"])
+
+    def test_ongoing_source_identity_and_evidence_link_are_not_replaced_by_a_namesake(self):
+        vb = ArtistVB()
+        vb.entities["namesake"] = dict(vb.entities["a"])
+        own = vb.add_show("own", start="2026-06-01", end="2026-12-01", url=None)
+        vb.event_evidence[own["event_id"]] = [dict(url="https://museum.test/verified-own")]
+        vb.add_show("namesake", start="2026-06-01", end="2026-12-02", source="g2", artists=("namesake",))
+        tr, out = Trend(vb, "KR", D), exporter(vb)
+        cards = out.artists(tr, dict(featured=[], opened=[], upcoming=[]), [], D)
+        self.assertEqual([c["entity_id"] for c in cards], ["a"])
+        self.assertEqual([s["id"] for s in cards[0]["shows"]], [own["event_id"]])
+        self.assertEqual(cards[0]["reason_evidence"][0]["url"], "https://museum.test/verified-own")
+
+    def test_editorial_candidates_require_valid_dated_regional_participation(self):
+        cases = [dict(start=None), dict(start="2026-13-01"), dict(start_precision="month"),
+                 dict(start="2026-06-01", end=None), dict(end="2026-13-01"), dict(end="2026-11-01"),
+                 dict(end_precision="month"), dict(start="2026-10-01", end="2026-11-25"),
+                 dict(start="2026-11-19", end="2026-11-25"),
+                 dict(start="2026-12-11", end="2027-03-01"), dict(event_type="award"),
+                 dict(artists=("a", "b", "c")), dict(artists=()), dict(url=None), dict(title=None),
+                 dict(edition="JP"), dict(announced_date="2026-11-27")]
+        for fields in cases:
+            with self.subTest(fields=fields):
+                vb = ArtistVB()
+                ev = vb.add_show("invalid", **fields)
+                tr, out = Trend(vb, "KR", D), exporter(vb)
+                row = dict(out.event_row(ev, tr), artists=["김작가"])
+                ex = dict(featured=[row], opened=[row], upcoming=[row], all=dict(open_now=[row]))
+                self.assertEqual(out.artists(tr, ex, [], D), [])
+
+    def test_ongoing_names_require_artist_or_exhibitor_relations_not_title_or_roster(self):
+        for role in ("curator", "organizer", "resident"):
+            with self.subTest(role=role):
+                vb = ArtistVB()
+                ev = vb.add_show("김작가", start="2026-06-01")
+                vb.participants[ev["event_id"]][0]["role"] = role
+                tr, out = Trend(vb, "KR", D), exporter(vb)
+                ex = dict(featured=[], opened=[], upcoming=[], all=dict(open_now=[dict(out.event_row(ev, tr), artists=["김작가"])]))
+                self.assertEqual(out.artists(tr, ex, [], D), [])
+
+    def test_editorial_candidates_reject_title_inference_even_when_stored_as_participants(self):
+        for method in ("title_pattern", "name_match", None):
+            with self.subTest(method=method):
+                vb = ArtistVB()
+                vb.entities["a"]["canonical_name"] = "Exhibitions Frida"
+                ev = vb.add_show("title-fragment", start="2026-06-01", artists=("a", "b"))
+                vb.participants[ev["event_id"]][0].update(extraction_method=method, confidence="high")
+                tr, out = Trend(vb, "KR", D), exporter(vb)
+                cards = out.artists(tr, dict(featured=[], opened=[], upcoming=[]), [], D)
+                self.assertEqual([card["entity_id"] for card in cards], ["b"])
 
     def test_cluster_uses_the_exact_member_naming_this_artist_not_the_unrelated_lead(self):
         vb = ArtistVB()

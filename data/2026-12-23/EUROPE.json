@@ -2525,6 +2525,815 @@
      "outlet": "Thaddaeus Ropac"
     }
    ]
+  },
+  {
+   "entity_id": "ent_fb989d470eb1ab26",
+   "name": "Jordan Casteel",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_2c5b9a646d2840b7",
+     "title": "Jordan Casteel: Winter Sun",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Thaddaeus Ropac",
+     "venue_basis": "organizer_or_source",
+     "city": "Paris Marais",
+     "country": "FR",
+     "start": "2026-10-19",
+     "end": "2026-12-23",
+     "start_precision": "day",
+     "artists": [
+      "Jordan Casteel"
+     ],
+     "artist_count": 1,
+     "url": "https://ropac.net/exhibitions/808-jordan-casteel-winter-sun/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://ropac.net/exhibitions/808-jordan-casteel-winter-sun/",
+   "where": "Thaddaeus Ropac",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_2c5b9a646d2840b7",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Jordan Casteel",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/743-jordan-casteel-a-presentation-of-works/",
+     "image": null
+    }
+   ],
+   "record": "전시 2회 (2025년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Thaddaeus Ropac에서 안내한 《Jordan Casteel: Winter Sun》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Thaddaeus Ropac에서 안내한 《Jordan Casteel: Winter Sun》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Jordan Casteel: Winter Sun",
+     "url": "https://ropac.net/exhibitions/808-jordan-casteel-winter-sun/",
+     "date": "2026-10-19",
+     "venue": "Thaddaeus Ropac"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_bbbd510890784e2d",
+   "name": "David Salle",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_755c78e11031f467",
+     "title": "David Salle: The Venice Paintings",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Thaddaeus Ropac",
+     "venue_basis": "organizer_or_source",
+     "city": "Paris Pantin",
+     "country": "FR",
+     "start": "2026-10-21",
+     "end": "2026-12-23",
+     "start_precision": "day",
+     "artists": [
+      "David Salle"
+     ],
+     "artist_count": 1,
+     "url": "https://ropac.net/exhibitions/813-david-salle-the-venice-paintings/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://ropac.net/exhibitions/813-david-salle-the-venice-paintings/",
+   "where": "Thaddaeus Ropac",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_755c78e11031f467",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "David Salle",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/741-david-salle-some-versions-of-pastoral/",
+     "image": null
+    },
+    {
+     "year": "2023",
+     "kind": "전시",
+     "title": "David Salle",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/647-david-salle-tree-of-life-this-time-with-feeling/",
+     "image": null
+    }
+   ],
+   "record": "전시 3회 (2023년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Thaddaeus Ropac에서 안내한 《David Salle: The Venice Paintings》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Thaddaeus Ropac에서 안내한 《David Salle: The Venice Paintings》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "David Salle: The Venice Paintings",
+     "url": "https://ropac.net/exhibitions/813-david-salle-the-venice-paintings/",
+     "date": "2026-10-21",
+     "venue": "Thaddaeus Ropac"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_2a3794aac8b5cc26",
+   "name": "Marc Brandenburg",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_a81edb9155e3e19a",
+     "title": "Marc Brandenburg: All Hail the Berlinian",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Thaddaeus Ropac",
+     "venue_basis": "organizer_or_source",
+     "city": "Salzburg Villa Kast",
+     "country": "AT",
+     "start": "2026-10-03",
+     "end": "2027-01-16",
+     "start_precision": "day",
+     "artists": [
+      "Marc Brandenburg"
+     ],
+     "artist_count": 1,
+     "url": "https://ropac.net/exhibitions/807-marc-brandenburg-all-hail-the-berlinian/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://ropac.net/exhibitions/807-marc-brandenburg-all-hail-the-berlinian/",
+   "where": "Thaddaeus Ropac",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_a81edb9155e3e19a",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Thaddaeus Ropac에서 안내한 《Marc Brandenburg: All Hail the Berlinian》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Thaddaeus Ropac에서 안내한 《Marc Brandenburg: All Hail the Berlinian》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Marc Brandenburg: All Hail the Berlinian",
+     "url": "https://ropac.net/exhibitions/807-marc-brandenburg-all-hail-the-berlinian/",
+     "date": "2026-10-03",
+     "venue": "Thaddaeus Ropac"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_82b4cc79f3438804",
+   "name": "Martha Jungwirth",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_bd031425ffdedc44",
+     "title": "Martha Jungwirth: Minna's Bedroom",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Thaddaeus Ropac",
+     "venue_basis": "organizer_or_source",
+     "city": "Milan Palazzo Belgioioso",
+     "country": "IT",
+     "start": "2026-11-24",
+     "end": "2027-01-22",
+     "start_precision": "day",
+     "artists": [
+      "Martha Jungwirth"
+     ],
+     "artist_count": 1,
+     "url": "https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/",
+   "where": "Thaddaeus Ropac",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_bd031425ffdedc44",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Martha Jungwirth",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/773-martha-jungwirth-geh-nicht-aus-dem-zimmer/",
+     "image": null
+    },
+    {
+     "year": "2025",
+     "kind": "전시",
+     "title": "Martha Jungwirth",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/742-martha-jungwirth-der-letzte-tag-ist-der-schlimmste/",
+     "image": null
+    },
+    {
+     "year": "2023",
+     "kind": "전시",
+     "title": "Martha Jungwirth",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/663-martha-jungwirth-looking-the-goat-in-the-eye/",
+     "image": null
+    }
+   ],
+   "record": "전시 4회 (2023년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Thaddaeus Ropac에서 안내한 《Martha Jungwirth: Minna's Bedroom》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Thaddaeus Ropac에서 안내한 《Martha Jungwirth: Minna's Bedroom》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Martha Jungwirth: Minna's Bedroom",
+     "url": "https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/",
+     "date": "2026-11-24",
+     "venue": "Thaddaeus Ropac"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_a7f13785b9c0a50e",
+   "name": "Hyun-Sook Song",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_6e4aaf6f684bc757",
+     "title": "Hyun-Sook Song",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Sprüth Magers",
+     "venue_basis": "organizer_or_source",
+     "city": "London",
+     "country": "GB",
+     "start": "2026-11-06",
+     "end": "2027-01-23",
+     "start_precision": "day",
+     "artists": [
+      "Hyun-Sook Song"
+     ],
+     "artist_count": 1,
+     "url": "https://spruethmagers.com/exhibitions/hyun-sook-song-london/",
+     "image": "https://spruethmagers.com/exhibitions/fl_progressive",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://spruethmagers.com/exhibitions/hyun-sook-song-london/",
+   "where": "Sprüth Magers",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_6e4aaf6f684bc757",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://spruethmagers.com/exhibitions/fl_progressive",
+   "profile": null,
+   "career": [],
+   "record": null,
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Sprüth Magers에서 안내한 《Hyun-Sook Song》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Sprüth Magers에서 안내한 《Hyun-Sook Song》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Hyun-Sook Song",
+     "url": "https://spruethmagers.com/exhibitions/hyun-sook-song-london/",
+     "date": "2026-11-06",
+     "venue": "Sprüth Magers"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_9a27a9d2ee6db21c",
+   "name": "Irving Penn",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_b6a72bb8e3edb691",
+     "title": "Irving Penn: L'Essence du portrait",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Thaddaeus Ropac",
+     "venue_basis": "organizer_or_source",
+     "city": "Paris Marais",
+     "country": "FR",
+     "start": "2026-11-07",
+     "end": "2027-01-30",
+     "start_precision": "day",
+     "artists": [
+      "Irving Penn"
+     ],
+     "artist_count": 1,
+     "url": "https://ropac.net/exhibitions/804-irving-penn-l-essence-du-portrait/",
+     "image": null,
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://ropac.net/exhibitions/804-irving-penn-l-essence-du-portrait/",
+   "where": "Thaddaeus Ropac",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_b6a72bb8e3edb691",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": null,
+   "profile": null,
+   "career": [
+    {
+     "year": "2024",
+     "kind": "전시",
+     "title": "Irving Penn",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/709-irving-penn-edge-of-beauty/",
+     "image": null
+    },
+    {
+     "year": "2023",
+     "kind": "전시",
+     "title": "Irving Penn",
+     "venue": "Thaddaeus Ropac",
+     "url": "https://ropac.net/exhibitions/679-irving-penn-the-bath/",
+     "image": null
+    }
+   ],
+   "record": "전시 4회 (2023년부터)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Thaddaeus Ropac에서 안내한 《Irving Penn: L'Essence du portrait》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Thaddaeus Ropac에서 안내한 《Irving Penn: L'Essence du portrait》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Irving Penn: L'Essence du portrait",
+     "url": "https://ropac.net/exhibitions/804-irving-penn-l-essence-du-portrait/",
+     "date": "2026-11-07",
+     "venue": "Thaddaeus Ropac"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_05612d560539767f",
+   "name": "Sean Scully",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_6a99cc56fdb7fa1b",
+     "title": "Château La Coste, Le Puy-Sainte-Réparade, France",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Lisson Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": null,
+     "country": "FR",
+     "start": "2026-08-23",
+     "end": "2027-01-31",
+     "start_precision": "day",
+     "artists": [
+      "Sean Scully"
+     ],
+     "artist_count": 1,
+     "url": "https://lisson.com/exhibitions/chateau-la-coste-le-puy-sainte-reparade-france",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://lisson.com/exhibitions/chateau-la-coste-le-puy-sainte-reparade-france",
+   "where": "Lisson Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_6a99cc56fdb7fa1b",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Lisson Artists at Suzhou Museum of Contemporary Ar…",
+     "venue": "Lisson Gallery",
+     "url": "https://lisson.com/exhibitions/lisson-artists-at-the-suzhou-museum-of-contemporary-art",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_5q9be22n6p4el6cd2tmbsd6530/-S3840x-FWEBP"
+    }
+   ],
+   "record": "전시 2회 (2026)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Lisson Gallery에서 안내한 《Château La Coste, Le Puy-Sainte-Réparade, France》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Lisson Gallery에서 안내한 《Château La Coste, Le Puy-Sainte-Réparade, France》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Château La Coste, Le Puy-Sainte-Réparade, France",
+     "url": "https://lisson.com/exhibitions/chateau-la-coste-le-puy-sainte-reparade-france",
+     "date": "2026-08-23",
+     "venue": "Lisson Gallery"
+    }
+   ]
+  },
+  {
+   "entity_id": "ent_b65fd39df07f7402",
+   "name": "Dana Awartani",
+   "press": [],
+   "shows": [
+    {
+     "id": "evt_aa7f61b3cd2c1151",
+     "title": "Give and be generous with all your hand possesses",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Lisson Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": "London",
+     "country": "GB",
+     "start": "2026-11-20",
+     "end": "2027-02-06",
+     "start_precision": "day",
+     "artists": [
+      "Dana Awartani"
+     ],
+     "artist_count": 1,
+     "url": "https://lisson.com/exhibitions/dana-awartani-lisson-london",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+     "status": "전시 중"
+    },
+    {
+     "id": "evt_bf14d7a577d2b685",
+     "title": "Museum Folkwang, Essen, Germany",
+     "kind": "gallery",
+     "type": "exhibition",
+     "venue": "Lisson Gallery",
+     "venue_basis": "organizer_or_source",
+     "city": null,
+     "country": "DE",
+     "start": "2026-11-06",
+     "end": "2027-02-21",
+     "start_precision": "day",
+     "artists": [
+      "Dana Awartani"
+     ],
+     "artist_count": 1,
+     "url": "https://lisson.com/exhibitions/museum-folkwang-essen-germany",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_4srshm250d2t59fnje39205e68/-S3840x-FWEBP",
+     "status": "전시 중"
+    }
+   ],
+   "story_url": "https://lisson.com/exhibitions/dana-awartani-lisson-london",
+   "where": "Lisson Gallery",
+   "selection": {
+    "basis": "editorial_exhibition",
+    "reason": "편집 전시 후보",
+    "asof": "2026-12-23",
+    "section": "open_now",
+    "exhibition_id": "evt_aa7f61b3cd2c1151",
+    "window": {
+     "exhibitions": {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "basis": "overlap"
+     },
+     "press": {
+      "start": "2026-12-17",
+      "end": "2026-12-23"
+     }
+    },
+    "counts": {
+     "exhibition_sources": null,
+     "press_outlets": null,
+     "channels": null
+    }
+   },
+   "works": [],
+   "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP",
+   "profile": null,
+   "career": [
+    {
+     "year": "2026",
+     "kind": "전시",
+     "title": "Lisson Artists in Venice 2026",
+     "venue": "Lisson Gallery",
+     "url": "https://lisson.com/exhibitions/lisson-artists-in-venice-2026",
+     "image": "https://d7ra36y65tyn0.cloudfront.net/image/553853451406/image_gi5upc5c3h6tv98rqmblmq4451/-S3840x-FWEBP"
+    }
+   ],
+   "record": "전시 3회 (2026)",
+   "residencies": [],
+   "residencies_coverage": {
+    "asof": "2026-12-23",
+    "total": 0,
+    "returned": 0,
+    "limit": 100,
+    "truncated": false,
+    "undated": 0,
+    "scope": "stored_participant_relations_through_asof_including_undated",
+    "order": "start_or_end_desc_undated_last"
+   },
+   "why": [
+    "전시 일정에서 선정",
+    "Lisson Gallery에서 안내한 《Give and be generous with all your hand possesses》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "summary": [
+    "Lisson Gallery에서 안내한 《Give and be generous with all your hand possesses》에 참여하고 있다. 지금 전시에서 작품을 직접 보며 작가의 작업을 살펴볼 때다."
+   ],
+   "cats": [
+    "전시 일정에서 선정"
+   ],
+   "reason_evidence": [
+    {
+     "kind": "exhibition",
+     "title": "Give and be generous with all your hand possesses",
+     "url": "https://lisson.com/exhibitions/dana-awartani-lisson-london",
+     "date": "2026-11-20",
+     "venue": "Lisson Gallery"
+    },
+    {
+     "kind": "exhibition",
+     "title": "Museum Folkwang, Essen, Germany",
+     "url": "https://lisson.com/exhibitions/museum-folkwang-essen-germany",
+     "date": "2026-11-06",
+     "venue": "Lisson Gallery"
+    }
+   ]
   }
  ],
  "news_week": [
@@ -11292,10 +12101,12 @@
      "start": "2026-11-06",
      "end": "2027-01-23",
      "start_precision": "day",
-     "artists": [],
-     "artist_count": 0,
+     "artists": [
+      "Hyun-Sook Song"
+     ],
+     "artist_count": 1,
      "url": "https://spruethmagers.com/exhibitions/hyun-sook-song-london/",
-     "image": null
+     "image": "https://spruethmagers.com/exhibitions/fl_progressive"
     },
     {
      "id": "evt_74d304446f79c097",
