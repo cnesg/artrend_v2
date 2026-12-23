@@ -74,3 +74,13 @@ export function splitLinks(text: string): { text: string; href?: string }[] {
   if (last < text.length) out.push({ text: text.slice(last) });
   return out;
 }
+
+export function getShorts(): any[] {
+  const file = path.join(DATA, "shorts.json");
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf-8")) : [];
+}
+
+export function getCardnews(): any[] {
+  const file = path.join(DATA, "cardnews.json");
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf-8")) : [];
+}

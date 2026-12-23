@@ -159,9 +159,14 @@ class Fetcher:
         self._last[host] = time.monotonic()
 
     # -- fetch ---------------------------------------------------------------------------
+    def post(self, url: str, json_body, **kw) -> Response:
+        """POST a JSON body (sites whose public lists answer only to POST); same robots, pacing and block rules as get()."""
+        return self.get(url, json_body=json_body, conditional=False, **kw)
+
     def get(self, url: str, *, params: dict | None = None, accept: str | None = None, conditional: bool = True,
-            store: bool | None = None, headers: dict | None = None) -> Response:
+            store: bool | None = None, headers: dict | None = None, json_body=None) -> Response:
         full = url if not params else f"{url}{'&' if '?' in url else '?'}{urllib.parse.urlencode(params)}"
+        body_key = "" if json_body is None else json.dumps(json_body, sort_keys=True)
         if not self.allowed(full):
             host = urllib.parse.urlsplit(full).netloc
             kind = "robots_disallow" if self._robots.get(host) is not None else "robots_unavailable"
@@ -182,7 +187,8 @@ class Fetcher:
             attempt += 1
             self._wait(full)
             try:
-                r = self.s.get(full, headers=hdrs, timeout=TIMEOUT, allow_redirects=True)
+                r = (self.s.get(full, headers=hdrs, timeout=TIMEOUT, allow_redirects=True) if json_body is None
+                     else self.s.post(full, json=json_body, headers=hdrs, timeout=TIMEOUT, allow_redirects=True))
             except requests.RequestException as e:
                 self.stats["http_errors"] = self.stats.get("http_errors", 0) + 1
                 if attempt >= MAX_ATTEMPTS:
@@ -223,7 +229,7 @@ class Fetcher:
             do_store = self.store_raw if store is None else store
             if do_store:
                 ext = _ext(r.headers.get("content-type", ""))
-                p = RAW_ROOT / self.source_id / self.run_stamp / f"{hashlib.sha1(full.encode()).hexdigest()[:20]}{ext}"
+                p = RAW_ROOT / self.source_id / self.run_stamp / f"{hashlib.sha1((full + body_key).encode()).hexdigest()[:20]}{ext}"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_bytes(r.content)
                 raw_rel = str(p.relative_to(WORK_ROOT))
@@ -231,12 +237,13 @@ class Fetcher:
                     idx.write(json.dumps({"url": full, "final_url": r.url, "status": r.status_code, "sha256": sha,
                                           "file": p.name, "fetched_at": iso_now(), "content_type": r.headers.get("content-type")},
                                          ensure_ascii=False) + "\n")
-                self.cache.execute(
-                    "INSERT INTO c(url,etag,last_modified,raw_path,sha256,content_type) VALUES(?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET"
-                    " etag=excluded.etag,last_modified=excluded.last_modified,raw_path=excluded.raw_path,sha256=excluded.sha256,content_type=excluded.content_type",
-                    (full, r.headers.get("ETag"), r.headers.get("Last-Modified"), raw_rel, sha, r.headers.get("content-type")),
-                )
-                self.cache.commit()
+                if json_body is None:  # the conditional-GET index is keyed by URL alone
+                    self.cache.execute(
+                        "INSERT INTO c(url,etag,last_modified,raw_path,sha256,content_type) VALUES(?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET"
+                        " etag=excluded.etag,last_modified=excluded.last_modified,raw_path=excluded.raw_path,sha256=excluded.sha256,content_type=excluded.content_type",
+                        (full, r.headers.get("ETag"), r.headers.get("Last-Modified"), raw_rel, sha, r.headers.get("content-type")),
+                    )
+                    self.cache.commit()
             return Response(full, r.url, r.status_code, r.content, r.headers.get("content-type", ""), iso_now(), sha, raw_rel,
                             False, dict(r.headers))
 

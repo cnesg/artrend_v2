@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env
+.env.*
+!.env.example
+# pipeline secrets and heavy local state never go to GitHub
+pipeline/.env
+pipeline/db/
+pipeline/raw/
+pipeline/runs/
+pipeline/work/
+pipeline/.venv/
+__pycache__/
+public/shorts/
+public/cardnews/

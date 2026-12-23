@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "artist_key": "yoshitomo nara",
+      "house": "Sotheby's Hong Kong",
+      "sale_id": "HK0885",
+      "lot_number": "1142",
+      "sale_date": "2019-10-06",
+      "title": "Knife Behind Back",
+      "currency": "HKD",
+      "price_native": 195696000,
+      "price_basis": null,
+      "record_id": "nara-sothebys-hk0885-1142",
+      "status": "awaiting_price_basis",
+      "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/contemporary-art-evening-sale-hk0885/lot.1142.html",
+      "checked_at": "2026-11-27T15:02:23+09:00",
+      "evidence": [
+        {
+          "url": "https://www.sothebys.com/en/articles/sothebys-leads-all-international-auction-houses-in-asia-in-for-fourth-year-in-a-row",
+          "checked_at": "2026-11-27T15:02:23+09:00",
+          "excerpt": "Sold 195,696,000 HKD",
+          "sha256": "a83c2041aae664fbf9c52c55def531fcb948dd64c875c89a76b23901b4dc0187"
+        },
+        {
+          "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/contemporary-art-evening-sale-hk0885/lot.1142.html",
+          "checked_at": "2026-11-27T15:02:23+09:00",
+          "excerpt": "YOSHITOMO NARA | Knife Behind Back",
+          "sha256": "a7a12fbc37234cab698d35441c2bdd3aec0a0727a68621a0834e3ee502234adf"
+        },
+        {
+          "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/contemporary-art-evening-sale-hk0885/lot.1142.html",
+          "checked_at": "2026-11-27T15:02:23+09:00",
+          "excerpt": "Lot 1142",
+          "sha256": "c92515799a749cbd57ffa6636faf2cd6f36fdd442bce8910bd5a0ca772126b83"
+        },
+        {
+          "url": "https://www.sothebys.com/en/auctions/2019/contemporary-art-evening-sale-hk0885.html",
+          "checked_at": "2026-11-27T15:02:23+09:00",
+          "excerpt": "06 October 2019 • Hong Kong",
+          "sha256": "2410388273ddff6f67d6a6c458ef39a1dfd3deb3a11fadb45e79e15273f4399e"
+        },
+        {
+          "url": "https://www.sothebys.com/en/auctions/2019/contemporary-art-evening-sale-hk0885.html",
+          "checked_at": "2026-11-27T15:02:23+09:00",
+          "excerpt": "Estimate: 2,000,000 – 3,000,000 HKD",
+          "sha256": "673f3c89ebd8cec7223880a20c8c13175b3ccba1a38fa6f2be4b0cb731e28b74"
+        },
+        {
+          "url": "https://www.sothebys.com/en/articles/sothebys-hong-kong-2019-autumn-auctions-show-resilience-with-us426-million-sales",
+          "checked_at": "2026-11-27T15:02:23+09:00",
+          "excerpt": "driving the final price to HK$196 million (US$24.9 million).",
+          "sha256": "fdbed4d4e6f692fe5ab2ab9dd94f4900e4530ede6801392b646de7c30d3d2a95"
+        }
+      ],
+      "notes": "금액·통화·로트·경매일은 공식 공개 자료에서 확인했지만 이 거래의 수수료 포함 여부를 명시한 근거는 확인하지 못했다. 비교 가능한 경매 결과로 입력하지 않는다. 로그인 결과는 조회하지 않았다. sha256은 발췌문 UTF-8 해시다. 당시 기록과 현재 역대 기록을 구분한다."
+    }
+  ]
+}

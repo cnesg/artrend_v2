@@ -13,6 +13,7 @@ from artrend_mag.translation import (
     translate_metadata,
 )
 from artrend_mag.opus_korean import MODEL_VERSION as OPUS_MODEL_VERSION
+from artrend_mag.translation import PIVOT_PREP_VERSION
 
 
 class MockBackend:
@@ -266,10 +267,14 @@ class TranslationTests(unittest.TestCase):
     @patch('artrend_mag.translation._get_lingua_detector')
     def test_low_detector_confidence_is_not_promoted_to_translation(self, detector):
         detector.return_value.compute_language_confidence_values.return_value = confidence_values(0.62, 0.05)
-        decision = detect_language("The Gallery is open to visitors and the public every day")
+        decision = detect_language("Britto arts trust bei asia now in paris")
         self.assertIsNone(decision.language)
         self.assertEqual(decision.basis, 'lingua:low-confidence')
         self.assertEqual(decision.confidence, 0.62)
+        # plain-ASCII text whose English function words clearly outnumber any neighbour's is English
+        english = detect_language("The Gallery is open to visitors and the public every day")
+        self.assertEqual(english.language, "en")
+        self.assertEqual(english.basis, "function-words-en-v1")
 
     def test_missing_detector_keeps_untagged_latin_text_pending(self):
         con = make_connection()
@@ -642,7 +647,7 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(row["status"], "pending")
         self.assertIsNone(row["translation_ko"])
         self.assertEqual(row["model"], MODEL_NAME)
-        self.assertEqual(row["model_version"], OPUS_MODEL_VERSION)
+        self.assertEqual(row["model_version"], OPUS_MODEL_VERSION + ";" + PIVOT_PREP_VERSION)
 
 
 if __name__ == "__main__":

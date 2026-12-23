@@ -1,0 +1,1937 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "normalized_id": "auction_lot_96c453e7b4f1bf66a7d4f9fcae9e04a24fadbb2dacc4cc02dc8607fb5d6968a5",
+      "source_lot_id": 282039,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2022-05-18",
+      "lot_number": "12",
+      "artist_key": "jeanmichel basquiat",
+      "title": "Untitled",
+      "price_native": 85000000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-282039",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/jeanmichel-basquiat/161679",
+      "verified_at": "2026-11-27T14:21:14+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/161679",
+          "checked_at": "2026-11-27T14:21:14+09:00",
+          "excerpt": "\"price\":85000000,\"priceCurrency\":\"USD\"",
+          "sha256": "4e7488eb1d93cd8e9685b7e733d41aaa1b68274884ce435c6d82631b2b8fd392"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/161679",
+          "checked_at": "2026-11-27T14:21:14+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Jean-Michel Basquiat, New York Auction 18 May 2022",
+          "sha256": "fd03cf30998e0f4112e4367ff87585c229450e4acfa1297ad8fa489da998ebeb"
+        }
+      ],
+      "notes": "공식 로트의 공개 JSON-LD offers에서 원통화와 판매금액, meta-keywords에서 경매일을 확인했다. 기존 로트의 비어 있는 통화만 보완하며 원본/정규화 행, 원통화 금액, 가격 기준은 수정하지 않는다. sha256은 발췌문 UTF-8 해시다. 원본 amount_usd는 통화 누락 상태에서 원금액이 반복된 값이므로 환산 근거로 사용하지 않는다."
+    },
+    {
+      "normalized_id": "auction_lot_b9ed08ce726f414ea87908c707fb09f74651f2041956ae904c7539416831ec58",
+      "source_lot_id": 290593,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2021-06-08",
+      "lot_number": "17",
+      "artist_key": "yoshitomo nara",
+      "title": "Missing in Action",
+      "price_native": 123725000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-290593",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/yoshitomo-nara/154131",
+      "verified_at": "2026-11-27T14:21:14+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/yoshitomo-nara/154131",
+          "checked_at": "2026-11-27T14:21:14+09:00",
+          "excerpt": "\"price\":123725000,\"priceCurrency\":\"HKD\"",
+          "sha256": "e8199961b25253528bb549048b8c7c994debdd9605af65e6218ba376c66144c9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/yoshitomo-nara/154131",
+          "checked_at": "2026-11-27T14:21:14+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Yoshitomo Nara, Hong Kong Auction 8 June 2021",
+          "sha256": "9adc518b0fb59f0e1f829efc3ad4978d80d572029878c878fce6fff517ec8ff5"
+        }
+      ],
+      "notes": "공식 로트의 공개 JSON-LD offers에서 원통화와 판매금액, meta-keywords에서 경매일을 확인했다. 기존 로트의 비어 있는 통화만 보완하며 원본/정규화 행, 원통화 금액, 가격 기준은 수정하지 않는다. sha256은 발췌문 UTF-8 해시다. 원본 amount_usd는 통화 누락 상태에서 원금액이 반복된 값이므로 환산 근거로 사용하지 않는다."
+    },
+    {
+      "normalized_id": "auction_lot_e7d0584307a9ff02753c479efb12a0b3e939c5c7edbb97f1737ceec4f4d0e23d",
+      "source_lot_id": 294307,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2020-12-07",
+      "lot_number": "10",
+      "artist_key": "david hockney",
+      "title": "Nichols Canyon",
+      "price_native": 41067500,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-294307",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/david-hockney/148461",
+      "verified_at": "2026-11-27T14:21:14+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/david-hockney/148461",
+          "checked_at": "2026-11-27T14:21:14+09:00",
+          "excerpt": "\"price\":41067500,\"priceCurrency\":\"USD\"",
+          "sha256": "ae6c02f8608bfe91540ae75eb1251d9d89ce0b83629caa8cbdbe451560f002f6"
+        },
+        {
+          "url": "https://www.phillips.com/detail/david-hockney/148461",
+          "checked_at": "2026-11-27T14:21:14+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, David Hockney, New York Auction 7 December 2020",
+          "sha256": "5b8506dd290e6d023784e08683ce1fc9ecd19c6d1a829886e4a18ba5288e7633"
+        }
+      ],
+      "notes": "공식 로트의 공개 JSON-LD offers에서 원통화와 판매금액, meta-keywords에서 경매일을 확인했다. 기존 로트의 비어 있는 통화만 보완하며 원본/정규화 행, 원통화 금액, 가격 기준은 수정하지 않는다. sha256은 발췌문 UTF-8 해시다. 원본 amount_usd는 통화 누락 상태에서 원금액이 반복된 값이므로 환산 근거로 사용하지 않는다."
+    },
+    {
+      "normalized_id": "auction_lot_4a6d61dc9d10f8c5ac41c836a20473b9eab9a6f1cf4428fb535d5bf73a40677f",
+      "source_lot_id": 253043,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2024-11-25",
+      "lot_number": "13",
+      "artist_key": "sanyu",
+      "title": "Reclining Nude, with Raised Knee II",
+      "price_native": 42800000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-253043",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/sanyu/201531",
+      "verified_at": "2026-11-27T15:34:16+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "\"sku\":\"201531\"",
+          "sha256": "0cc22dfb165e24afc16dd343b3c1f72cded40699aad11a27934772d8a4dde975"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "\"name\":\"Sanyu\"",
+          "sha256": "ca783a0e6d92941a09dadbb7e8a3e516be71d7e3e75470de1ca122ee13d9fb31"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "\"price\":42800000",
+          "sha256": "8ac0491e16ba336d1f943dc6ca673a73aa499e365c14f87a6f282453724ca526"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/sanyu/201531\"",
+          "sha256": "f27a9149fcbe36fdd80263b24c64856c6fe5baf958fbee76201382c14e213959"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "Discover Sanyu's Reclining Nude, with Raised Knee II featured in Phillips' Modern &amp; Contemporary Art Evening Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "f92d80234d1ff59771ba21d6c92d910a42b20f4236185a28b6cad75cc3872761"
+        },
+        {
+          "url": "https://www.phillips.com/detail/sanyu/201531",
+          "checked_at": "2026-11-27T15:34:16+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Sanyu, Hong Kong Auction 25 November 2024",
+          "sha256": "e1f8fd72a653df46a3e893ec82573c09f0bd83c0a990ebf8b064b0743342228e"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_326445cd5a32b3d1518fe838e16b446baebd89c9f472f4fa442b79e5dfa98985",
+      "source_lot_id": 265177,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-11-14",
+      "lot_number": "34",
+      "artist_key": "gerhard richter",
+      "title": "Abstraktes Bild (636)",
+      "price_native": 34800000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-265177",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+      "verified_at": "2026-11-27T15:33:34+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "\"sku\":\"189336\"",
+          "sha256": "a90b604873bf78f345dffeead597d90a9cea9bc576bded56c66622e4b0c433f0"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "\"name\":\"Gerhard Richter\"",
+          "sha256": "66069cdd1250276f049cf4d024cddc5511f62c55d1a5522dbe4f10b03278716c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "\"price\":34800000",
+          "sha256": "ebdd329c4a886dd5b7408bd5281197563c55e924a1fcfb0ac9c5429c464825f1"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gerhard-richter/189336\"",
+          "sha256": "a098d173ec5f79db27e14f2d4498e39ebf43679b19e1202b288cd0e0306dbb32"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "Discover Gerhard Richter's Abstraktes Bild (636) featured in Phillips' 20th Century &amp; Contemporary Art, Evening Sale Part II Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "d7f68345ddf4700ecd1228ab35ead2223ca5879dcc913b8519bf97b1ffe6a77b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gerhard-richter/189336",
+          "checked_at": "2026-11-27T15:33:34+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gerhard Richter, New York Auction 14 November 2023",
+          "sha256": "8fe454a91d11a6ee76441d3d9bdf5aba742cfe1acda780cc3ec03f717e0524bd"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_f45dfc90f1bae7848d712e6c03fe4676ede7a14dca04ddd7c6e4e17fb34360ab",
+      "source_lot_id": 270883,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "1",
+      "artist_key": "aisingioro puyi",
+      "title": "The Red Fan",
+      "price_native": 609600,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270883",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+      "verified_at": "2026-11-27T15:36:40+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "\"sku\":\"185029\"",
+          "sha256": "5779c2e35b8d4fe8b992b07a2e37333525307ad317ce1e0b035db7e4ac3c9863"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "\"name\":\"Aisin-Gioro Puyi\"",
+          "sha256": "0bbc6c9d4fea2cd73fd8a6f77f1fc95a73e8c3a873d748e10aca755857c53f14"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "\"price\":609600",
+          "sha256": "b8a7829c519dc04b3354c01a19af171d8a2dc63664ee290ababa80fad53a3964"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/aisingioro-puyi/185029\"",
+          "sha256": "05150be55de72b095e19e896918149f599c142ad1fc81501a7fb28cadbf1bb96"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "Discover Aisin-Gioro Puyi's The Red Fan featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "e604579335a4393dd543a7a68c93309b9404645ef9c9ac738eb9a25815642574"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185029",
+          "checked_at": "2026-11-27T15:36:40+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Aisin-Gioro Puyi, Hong Kong Auction 23 May 2023",
+          "sha256": "97ac211d521e93cbecccf4e3b61d5f6408fd980a23f6583b80110ab17eba3e24"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_3f14d70accbe5335ed71f899a36bc6b9ce21fa3d401f10464ebd25b630a7e1bb",
+      "source_lot_id": 270884,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "2",
+      "artist_key": "aisingioro puyi",
+      "title": "Manuscript Notebook",
+      "price_native": 952500,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270884",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+      "verified_at": "2026-11-27T15:33:55+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "\"sku\":\"185030\"",
+          "sha256": "3b1bcbc4c5a3af59caad6b1079ac46d91b19cf249e234f6a3025361cab4414fe"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "\"name\":\"Aisin-Gioro Puyi\"",
+          "sha256": "0bbc6c9d4fea2cd73fd8a6f77f1fc95a73e8c3a873d748e10aca755857c53f14"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "\"price\":952500",
+          "sha256": "5771a52b0806f080c2da68f067c48002858a9703d7b0a4c686e1b680147f5eaf"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/aisingioro-puyi/185030\"",
+          "sha256": "1b8c050e0b0fd8edfca659543858d7a2253c3958913f860ab2b3e9807a29927b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "Discover Aisin-Gioro Puyi's Manuscript Notebook featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "056854061341fe208474e6ba1f305281d0af9758d5e65bb3424743db4e2b9748"
+        },
+        {
+          "url": "https://www.phillips.com/detail/aisingioro-puyi/185030",
+          "checked_at": "2026-11-27T15:33:55+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Aisin-Gioro Puyi, Hong Kong Auction 23 May 2023",
+          "sha256": "97ac211d521e93cbecccf4e3b61d5f6408fd980a23f6583b80110ab17eba3e24"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_f2f85e8e13e7c98add9ee222894b072d73c9534f4a25ad320100652f20d87651",
+      "source_lot_id": 270886,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "5",
+      "artist_key": "gobulo runqi",
+      "title": "Chinese Scientist",
+      "price_native": 152400,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270886",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+      "verified_at": "2026-11-27T15:36:37+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "\"sku\":\"185031\"",
+          "sha256": "186bd8f93b5be61e8da95a08884db2f1f7c1fa551e72511066186f9c03118d65"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "\"price\":152400",
+          "sha256": "d432682d7a0c62ac9e641e8b70562a6681e71cc6f7d466e595c540fa7d3434bf"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185031\"",
+          "sha256": "1e1cbdf6f997e7255068093b779cfc74dacb7412efd3f004181853f8777116da"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "Discover Gobulo Runqi's Chinese Scientist featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "6d4d4fc61217e8350fcd20e1f31d84f109ae41284f0902d3597a1aa0d65c4bd7"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185031",
+          "checked_at": "2026-11-27T15:36:37+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_24116e12add646b3d2867ba288acc5fd47e6ff4238a73b12d29b83ab6ea90ceb",
+      "source_lot_id": 270887,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "6",
+      "artist_key": "gobulo runqi",
+      "title": "Dragon Lantern Dance",
+      "price_native": 127000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270887",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+      "verified_at": "2026-11-27T15:33:28+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "\"sku\":\"185032\"",
+          "sha256": "e48c3a124a956132b4570c4076058182cdb62433fd19baaf94369fe1f9eb60ae"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "\"price\":127000",
+          "sha256": "db8ff69923724108be7f5868334bf53e7202834cc0beb53d50d96828907b9f34"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185032\"",
+          "sha256": "93ce5cb7e2d29f6b33c90b86fd878550b65556170d6189bc4d6b0f0a775b7f91"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "Discover Gobulo Runqi's Dragon Lantern Dance featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "8f2b3551f478c93430b88152e03b1c98d18a140e5875aadcaad595c25b838335"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185032",
+          "checked_at": "2026-11-27T15:33:28+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_9b45ecb1bad4f64c0841b47b90f823e39a3c8348590498d75e1a2ec789392385",
+      "source_lot_id": 270888,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "7",
+      "artist_key": "gobulo runqi",
+      "title": "Playing in the classroom (private primary school)",
+      "price_native": 241300,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270888",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+      "verified_at": "2026-11-27T15:35:13+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "\"sku\":\"185033\"",
+          "sha256": "f7d51e1ef9789817698d384bee71d1f628b0678e54cf65d5c0fbb9351e1e5cc4"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "\"price\":241300",
+          "sha256": "732f800e63396ec6ff5d3f66f39e9f45fdb7ebea35d6813f681e9e4492625441"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185033\"",
+          "sha256": "e74681eeb791e8a59334bc8d251cdc1f6a7134c004e202e019aa14c35b410c53"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "Discover Gobulo Runqi's Playing in the classroom (private primary school) featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "50478609f55bc1612a06b0446d561ac887abffe06fa108e91a58e6878140073c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185033",
+          "checked_at": "2026-11-27T15:35:13+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_dcd7794e7883e8887fa32f8af72f0a478b7fef07bf80a589a20ed1f6254a1fe1",
+      "source_lot_id": 270889,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "8",
+      "artist_key": "gobulo runqi",
+      "title": "Lunar New Year",
+      "price_native": 215900,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270889",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+      "verified_at": "2026-11-27T15:36:19+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "\"sku\":\"185034\"",
+          "sha256": "ce63b3f62d74c9c4422498b83d3b3261612b08a901e9a23c37cbb78da9f04c30"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "\"price\":215900",
+          "sha256": "c687ef86c2d4bb0b294d10d2d7943f2ee33bdfc495bf467215713db082dfffc3"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185034\"",
+          "sha256": "b1cb1552dda1200817f66c852909f60aac132924dac32d36edc5eb4a979f29a2"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "Discover Gobulo Runqi's Lunar New Year featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "9ebab43f25fce1359c2565f9b178c6e1455c6018a8b24e77d8fa07af61960f72"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185034",
+          "checked_at": "2026-11-27T15:36:19+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_3ffcbbd21c2025eb97e9c534d205acc854683d651bd280a438c0072ba4f24f15",
+      "source_lot_id": 270890,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "9",
+      "artist_key": "gobulo runqi",
+      "title": "Three works:  (i) Arch of chastity and filial piety;  (ii) The Great Wall;  (iii) Temple of Heaven, Beijing",
+      "price_native": 215900,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270890",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+      "verified_at": "2026-11-27T15:33:58+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "\"sku\":\"185035\"",
+          "sha256": "d0117045b0b34feaa199a2af465ce6000536573dfe9d51010cc4da55482e89d3"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "\"price\":215900",
+          "sha256": "c687ef86c2d4bb0b294d10d2d7943f2ee33bdfc495bf467215713db082dfffc3"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185035\"",
+          "sha256": "4f87af77e6c716ab4a79755480a879530d00fb4d310ac926f780e0e9ea8efaae"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "Discover Gobulo Runqi's Three works:  (i) Arch of chastity and filial piety;  (ii) The Great Wall;  (iii) Temple of Heaven, Beijing featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "1b857d754cf620bd6db09f41f01b7e7421a4afbd8962c6420a29d5f0a40b564e"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185035",
+          "checked_at": "2026-11-27T15:33:58+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_be7310e4976e885ca4ffd4850630bb9d402752f230315ac118e45a9a1f19bb25",
+      "source_lot_id": 270891,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "10",
+      "artist_key": "gobulo runqi",
+      "title": "Three works:  (i) The Boat Dwellers;  (ii) Boats;  (iii) Sailing on the Yangtze River",
+      "price_native": 152400,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270891",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+      "verified_at": "2026-11-27T15:35:43+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "\"sku\":\"185038\"",
+          "sha256": "bc6bd3bc8c10ac6195bbbbbde8e60e1d8b74d9cfcc826c82792ec1a82c8b7690"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "\"price\":152400",
+          "sha256": "d432682d7a0c62ac9e641e8b70562a6681e71cc6f7d466e595c540fa7d3434bf"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185038\"",
+          "sha256": "08d43644ea5090432aee205e4fb07d2f90ab41ec3f1d24c42aaa62e202acc91d"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "Discover Gobulo Runqi's Three works:  (i) The Boat Dwellers;  (ii) Boats;  (iii) Sailing on the Yangtze River featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "7509d483e4d6e9a34947abd79b349c33f48a298b0406a8d2c705be61e81ba3ad"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185038",
+          "checked_at": "2026-11-27T15:35:43+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_36f100be8c40fc29804f95987e31043efab6d1d8e38218ee6507687460d41e9d",
+      "source_lot_id": 270892,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "11",
+      "artist_key": "gobulo runqi",
+      "title": "Three works:  (i) Cloudy and Rainy Weather;  (ii) Watermelon stall, Noodles stall;  (iii) Hairdressing, Cart",
+      "price_native": 215900,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270892",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+      "verified_at": "2026-11-27T15:33:40+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "\"sku\":\"185041\"",
+          "sha256": "3f120ef8d219d20ab6313c974551634cf5d4a236c288674dc4fed087668b2c71"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "\"price\":215900",
+          "sha256": "c687ef86c2d4bb0b294d10d2d7943f2ee33bdfc495bf467215713db082dfffc3"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185041\"",
+          "sha256": "cf7c7a18c1ab97022bc67bda56d7b7ab3e39a114929fd78a4df968cbb8e3d1a5"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "Discover Gobulo Runqi's Three works:  (i) Cloudy and Rainy Weather;  (ii) Watermelon stall, Noodles stall;  (iii) Hairdressing, Cart featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "041adda12d6f060d47f52f16c36e31bf975445e4bdc031ce54a4ec05e4355bd4"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185041",
+          "checked_at": "2026-11-27T15:33:40+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_33c9711ed03283d8f5bcfd0a0865aba3d522568443743517ffc56e253efd0444",
+      "source_lot_id": 270893,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2023-05-23",
+      "lot_number": "12",
+      "artist_key": "gobulo runqi",
+      "title": "Two works:  (i) Jewelry store tower, The May Banner;  (ii) Tea house and shops",
+      "price_native": 165100,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-270893",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+      "verified_at": "2026-11-27T15:33:37+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "\"sku\":\"185044\"",
+          "sha256": "cba865203e2dae0ab1d84b14b8a8203734e9a15daae0986bd0681c6976fc2232"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "\"name\":\"Gobulo Runqi\"",
+          "sha256": "31f36ace4017cf4e7c318acc4980a1055244e860c6e59941c14c9bc59b1877a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "\"price\":165100",
+          "sha256": "9630d67821663cd785bda6c1eb5d3d4b22f19ddf23868f61776d031f24124b4f"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/gobulo-runqi/185044\"",
+          "sha256": "aa090cff00f84203d78cf0a0c18bfde42cc59fa28bde7a511c36ce5e859002f6"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "Discover Gobulo Runqi's Two works:  (i) Jewelry store tower, The May Banner;  (ii) Tea house and shops featured in Phillips' The Imperial Patek Philippe Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "f1082270216c5dec0205067a5a19d5b4d1d5b066752756fdff5e6c1c4be0ee24"
+        },
+        {
+          "url": "https://www.phillips.com/detail/gobulo-runqi/185044",
+          "checked_at": "2026-11-27T15:33:37+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Gobulo Runqi, Hong Kong Auction 23 May 2023",
+          "sha256": "f929eef84c51fa5e5ca7fa83b405e7c12c146c1ee2a72df86657d2a28418bdae"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_107430c1acd391490f56b4569ee2843c0324a4c9c01cac42c0396af246939c09",
+      "source_lot_id": 284270,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2022-03-04",
+      "lot_number": "163",
+      "artist_key": "daniel buren",
+      "title": "Peinture acrylique blanche sur tissu rayé blanc et marron",
+      "price_native": 107100,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-284270",
+      "currency_before": null,
+      "currency_after": "GBP",
+      "url": "https://www.phillips.com/detail/daniel-buren/166233",
+      "verified_at": "2026-11-27T15:33:19+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "\"sku\":\"166233\"",
+          "sha256": "369b1cd340d3548ff96e2af2860c288378cd8a4a747bb4f3a89dbc2b452f22fb"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "\"name\":\"Daniel Buren\"",
+          "sha256": "3df275e8315c6726c720b5d44dae1da3626c257b9cf289213929c84fa58ee377"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "\"price\":107100",
+          "sha256": "ec8a84c1409c8d6a0b2e2a56abce49a9ec72e77d1a39169df6f92c8b5790aa05"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "\"priceCurrency\":\"GBP\"",
+          "sha256": "f0795ee99fe9e22dee975a3d4f89bcfd88a758641ace93aaa82785b7ce3be96c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/daniel-buren/166233\"",
+          "sha256": "afa40ade195d1a9b3f9fba7389b325489e750689799084bca377c1c047be4514"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "Discover Daniel Buren's Peinture acrylique blanche sur tissu rayé blanc et marron featured in Phillips' 20th Century &amp; Contemporary Art Day Sale Auction in London. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "cdfbdc7bc808ee04f77483b657dc0ea630f78ef57168cc456ea6133241db69ca"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/166233",
+          "checked_at": "2026-11-27T15:33:19+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Daniel Buren, London Auction 4 March 2022",
+          "sha256": "1fde28375466416b57815d578f8f60c1b4456a9bdb628f9ae0421c4d6b042701"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_9d1672fe6c3ebd0131ae50155cae8386b91f134e389b7cea9603cc678eb983c6",
+      "source_lot_id": 284382,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2022-03-03",
+      "lot_number": "36",
+      "artist_key": "daniel buren",
+      "title": "Peinture aux formes variables",
+      "price_native": 881500,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-284382",
+      "currency_before": null,
+      "currency_after": "GBP",
+      "url": "https://www.phillips.com/detail/daniel-buren/165073",
+      "verified_at": "2026-11-27T15:35:22+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "\"sku\":\"165073\"",
+          "sha256": "b8355ffd4fe612439956e5efc7b9ef08b5ddf993eb46e22fa67c67dd8482a885"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "\"name\":\"Daniel Buren\"",
+          "sha256": "3df275e8315c6726c720b5d44dae1da3626c257b9cf289213929c84fa58ee377"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "\"price\":881500",
+          "sha256": "050716a5b43e5b19d5b468fdf052db9a71a64228d655351bfa1d9a49824d957b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "\"priceCurrency\":\"GBP\"",
+          "sha256": "f0795ee99fe9e22dee975a3d4f89bcfd88a758641ace93aaa82785b7ce3be96c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/daniel-buren/165073\"",
+          "sha256": "93c86df93aee65be15d0c465132ca0851e419bf096b7ddba2a9c8376482e4a15"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "Discover Daniel Buren's Peinture aux formes variables featured in Phillips' 20th Century &amp; Contemporary Art Evening Sale Auction in London. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "da53386a721697b84957e94c52799b3d383fde8cbce6dcbe8efaabc90b7052f5"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/165073",
+          "checked_at": "2026-11-27T15:35:22+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Daniel Buren, London Auction 3 March 2022",
+          "sha256": "2cb7aa7f5bb4a7f5d565a581f45d62fca234f5e8015e4dedec99d3c4cca3fae3"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_cf6169b536589c764c36179236297f9693c114280d504d48ad82156e0a215c77",
+      "source_lot_id": 289791,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2021-06-24",
+      "lot_number": "318",
+      "artist_key": "rewind collective",
+      "title": "Remember Us XV (Women Throughout History)",
+      "price_native": 201600,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-289791",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/rewind-collective/156902",
+      "verified_at": "2026-11-27T15:36:07+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "\"sku\":\"156902\"",
+          "sha256": "6c8089d4589554b5aa83419a59909982055bd988110f6bebc0e62134f78d1283"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "\"name\":\"Rewind Collective\"",
+          "sha256": "3b5e6f35237964c190fa445c404c0f2cbe2f5d3871778e78dea5f1f31872cf87"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "\"price\":201600",
+          "sha256": "0b1e8f299d010c33f324eb9d6494f066aa6d62da3a13687d8d52290dbd6286ee"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/rewind-collective/156902\"",
+          "sha256": "a557d2441be0740e99eafd1979899bde32ba05cf9269043b5b655e90fa62494f"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "Discover Rewind Collective's Remember Us XV (Women Throughout History) featured in Phillips' 20th Century &amp; Contemporary Art Day Sale, Afternoon Session Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "bc2aea0edd4b408dcf979e689249bece2e8912c027fdb5556b0ba7e699a52095"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rewind-collective/156902",
+          "checked_at": "2026-11-27T15:36:07+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Rewind Collective, New York Auction 24 June 2021",
+          "sha256": "6caa6d867de45baeb394d04970cf3310d011b244756f11d4585b7cd2cb86d9a2"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_5d0cef4258705efb133fc688616f03e1aa4be1df90943d605bf4a7fcfb4a85e5",
+      "source_lot_id": 293682,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2020-12-12",
+      "lot_number": "20",
+      "artist_key": "heuer",
+      "title": "An historically important, well-preserved, and rare stainless steel chronograph wristwatch with date, gifted by Steve McQueen to Haig Alltounian",
+      "price_native": 2208000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-293682",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/heuer/139675",
+      "verified_at": "2026-11-27T15:34:31+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "\"sku\":\"139675\"",
+          "sha256": "b67fdb3fd869a062b5611c2025e2f874bdfb231cfab2e17f398d60f3a63174f4"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "\"name\":\"Heuer\"",
+          "sha256": "f865751b3826991d3db740eada3cb8b78ba2770e79699aa097d179c535673c9d"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "\"price\":2208000",
+          "sha256": "645aa0fa8e52c5d63857e594c550e6657bb8213b57aea1e542d8f1fd7522686a"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/heuer/139675\"",
+          "sha256": "9308921361397c366e16433a6644eea54fd9b3c2ca39693eb8ea9d19d4562e7c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "Discover Heuer's An historically important, well-preserved, and rare stainless steel chronograph wristwatch with date, gifted by Steve McQueen to Haig Alltounian featured in Phillips' Racing Pulse Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "e9f75a41a1ff2c68dc28b250226f8076ba7a0d718d6ab606486887d7f4fda592"
+        },
+        {
+          "url": "https://www.phillips.com/detail/heuer/139675",
+          "checked_at": "2026-11-27T15:34:31+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Heuer, New York Auction 12 December 2020",
+          "sha256": "4dcfae66b468ac53e972a3ed15abcdef9f73d55f0f7f119d1a621904823a6ca8"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_bbb01b47075db3f793c0fe3efc4d0484cc886f8072d8649e497d98141a177718",
+      "source_lot_id": 294311,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2020-12-07",
+      "lot_number": "14",
+      "artist_key": "clyfford still",
+      "title": "PH-407",
+      "price_native": 18442500,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-294311",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/clyfford-still/149258",
+      "verified_at": "2026-11-27T15:35:41+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "\"sku\":\"149258\"",
+          "sha256": "6aa349d95e74bb900d69a81b77873839a90008dcfca25cbac09a4f197a0155b1"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "\"name\":\"Clyfford Still\"",
+          "sha256": "29e3daeccafe60549dbe4bd14ff4fd1edb76d83e1d0fc6ad85f5d4f1d2777eeb"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "\"price\":18442500",
+          "sha256": "7c9cc509481e3bef035b002f1ac26b8f5112c26fd0638d98afaaa7b8601d917e"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/clyfford-still/149258\"",
+          "sha256": "d6ea70088c53e6b0cdb80ebae728a4650e53e882d5ddadf638abf3d5569d2ef9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "Discover Clyfford Still's PH-407 featured in Phillips' 20th c. &amp; Contemporary Art Evening Sale Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "4d1ffcae66413abfe3f15dc89f3c0139286844ee2e3cbdf474dff3bada239d8b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/clyfford-still/149258",
+          "checked_at": "2026-11-27T15:35:41+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Clyfford Still, New York Auction 7 December 2020",
+          "sha256": "2a40c6f9ce57534e3952236768f8a6361045135ec93cff33c8b49864a72847de"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_70fb1a3a777f1b4e55f1a15d56aba558d5ff70036bf3272afe0261ec1e98b252",
+      "source_lot_id": 298239,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2020-07-15",
+      "lot_number": "26",
+      "artist_key": "daniel buren",
+      "title": "Cut-out: Situated work in five parts, traffic red",
+      "price_native": 30000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-298239",
+      "currency_before": null,
+      "currency_after": "GBP",
+      "url": "https://www.phillips.com/detail/daniel-buren/143850",
+      "verified_at": "2026-11-27T15:34:40+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "\"sku\":\"143850\"",
+          "sha256": "acd008f3b51fd23ca5cfbed429aa108a04cf0da4014ecbb7e7a55ba75d10e226"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "\"name\":\"Daniel Buren\"",
+          "sha256": "3df275e8315c6726c720b5d44dae1da3626c257b9cf289213929c84fa58ee377"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "\"price\":30000",
+          "sha256": "0f5ae35d9bb9bba8297ae0180eae5bc656d792c1b456e1762eb88615635bfe24"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "\"priceCurrency\":\"GBP\"",
+          "sha256": "f0795ee99fe9e22dee975a3d4f89bcfd88a758641ace93aaa82785b7ce3be96c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/daniel-buren/143850\"",
+          "sha256": "b1372d384503988889354285d2bcb1d9ae6a8683ef257e9b195729ed1c96e6f1"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "Discover Daniel Buren's Cut-out: Situated work in five parts, traffic red featured in Phillips' New Now Auction in London. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "9bcacdbef56952cbb0cf6dcb4fe4558cf09ec93f52b407468e975f9fdc625f7a"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/143850",
+          "checked_at": "2026-11-27T15:34:40+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Daniel Buren, London Auction 15 July 2020",
+          "sha256": "e8f46aa8cd718855331e13b90f1038f34b81b4e5633a22c092433580b491f37e"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_0f09e9e5bc4aa08875775a21814ae2026bc2bc634a856f696e7af02764f7b64a",
+      "source_lot_id": 301790,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2019-12-10",
+      "lot_number": "30",
+      "artist_key": "rolex",
+      "title": "An iconic, historically important, and remarkably well-preserved stainless steel dual-time wristwatch with date",
+      "price_native": 1952000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-301790",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/rolex/130499",
+      "verified_at": "2026-11-27T15:33:16+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "\"sku\":\"130499\"",
+          "sha256": "5296a5ad0d7787e745dd2ec1a0f1155fcfee75be123838ccd24e670cd4f3c8a5"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "\"name\":\"Rolex\"",
+          "sha256": "024eca1a17561435b1e74bbd60534377496de8fd2aa8b3514a8da09f9024697e"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "\"price\":1952000",
+          "sha256": "602ab7a8c0fb193783425c601e3aa93eb66665c2bc21961a3971e5bbf5660e08"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/rolex/130499\"",
+          "sha256": "ece35a5ec50b76dcae94d30114b5d714023a27f04be8c2b7270a4a85a8ae4614"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "Discover Rolex's An iconic, historically important, and remarkably well-preserved stainless steel dual-time wristwatch with date featured in Phillips' Game Changers Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "043c4ab4a968f191e335f75503b9cb5026afd6dae2b3434260261bebcbb03ba5"
+        },
+        {
+          "url": "https://www.phillips.com/detail/rolex/130499",
+          "checked_at": "2026-11-27T15:33:16+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Rolex, New York Auction 10 December 2019",
+          "sha256": "60b98329eda1d5947731e4fe3174e3962edb86901584f64fdb87701d0a0dd16d"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_bfbf0613392df0eafd53024b3f5616c361e001c97216f7c4449ad8ac342d206f",
+      "source_lot_id": 312826,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2018-10-04",
+      "lot_number": "170",
+      "artist_key": "daniel buren",
+      "title": "Peinture acrylique sur tissu rayé blanc et rouge",
+      "price_native": 243000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-312826",
+      "currency_before": null,
+      "currency_after": "GBP",
+      "url": "https://www.phillips.com/detail/daniel-buren/121239",
+      "verified_at": "2026-11-27T15:35:46+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "\"sku\":\"121239\"",
+          "sha256": "c11c6ed168732237837113245c89bdaeb98fe2da601c6a8076660221d1383de6"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "\"name\":\"Daniel Buren\"",
+          "sha256": "3df275e8315c6726c720b5d44dae1da3626c257b9cf289213929c84fa58ee377"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "\"price\":243000",
+          "sha256": "561c166d6fcef26d72a4ea7272c92644036dc83cfd2afc22c9534ff11a98722c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "\"priceCurrency\":\"GBP\"",
+          "sha256": "f0795ee99fe9e22dee975a3d4f89bcfd88a758641ace93aaa82785b7ce3be96c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/daniel-buren/121239\"",
+          "sha256": "9ba27e1d7b3511208871dcd1c7cb19a6c2f05ea1ca46d7feaf60754cce1de882"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "Discover Daniel Buren's Peinture acrylique sur tissu rayé blanc et rouge featured in Phillips' 20th Century &amp; Contemporary Art Day Sale Auction in London. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "5f6e53166d196e5351017bb43c21f2f9b87807a66d9bead8adbc1d67eff38cf7"
+        },
+        {
+          "url": "https://www.phillips.com/detail/daniel-buren/121239",
+          "checked_at": "2026-11-27T15:35:46+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Daniel Buren, London Auction 4 October 2018",
+          "sha256": "4eb3a4565fb56665c7b538fbfc535b33d1f04f74324faa8609400f608992fc7f"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_abb460f22989d88d760b6e67ff0b48e34f47cb394c5e503287f4a243f3635d4f",
+      "source_lot_id": 313520,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2018-06-27",
+      "lot_number": "8",
+      "artist_key": "martin kippenberger",
+      "title": "Ohne Titel (aus der Serie Das Floß der Medusa)",
+      "price_native": 8446500,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-313520",
+      "currency_before": null,
+      "currency_after": "GBP",
+      "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+      "verified_at": "2026-11-27T15:35:31+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "\"sku\":\"118305\"",
+          "sha256": "1c15d4d40e8e775baa52c75233be7c69938f284e88b3bb4a157dc750bf2dab1b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "\"name\":\"Martin Kippenberger\"",
+          "sha256": "86e3eb257392cfb1bcfcdc741f86b66fdd50f37071754e1aae7a145e52152245"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "\"price\":8446500",
+          "sha256": "461727e1e0eccd439aac978c08b423914bb00530f816f14f8f37bbb6de9f146c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "\"priceCurrency\":\"GBP\"",
+          "sha256": "f0795ee99fe9e22dee975a3d4f89bcfd88a758641ace93aaa82785b7ce3be96c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/martin-kippenberger/118305\"",
+          "sha256": "20534c1ffe08aa492c945b2adbb5f3f5213c1eb1847d4116e300caafb56a47c5"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "Discover Martin Kippenberger's Ohne Titel (aus der Serie Das Floß der Medusa) featured in Phillips' 20th Century &amp; Contemporary Art Evening Sale Auction in London. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "be89eb4349c1390bc9763d62dc9fca14ed9a9540a83ff4abc8603ab3fd2b9b6a"
+        },
+        {
+          "url": "https://www.phillips.com/detail/martin-kippenberger/118305",
+          "checked_at": "2026-11-27T15:35:31+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Martin Kippenberger, London Auction 27 June 2018",
+          "sha256": "02bf4d4a3cab9f068914902694c60f4f495e64ae63203a22817b2538e5996a74"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_07ad4314d751ee12ffd0616d96ff330728c95f52ca89b1ecbb4df55db9cb7ac8",
+      "source_lot_id": 314581,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2018-05-27",
+      "lot_number": "5",
+      "artist_key": "zao wouki",
+      "title": "04.01.79",
+      "price_native": 69850000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-314581",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/zao-wouki/116598",
+      "verified_at": "2026-11-27T15:33:04+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "\"sku\":\"116598\"",
+          "sha256": "4d705ba8db09a771cd3c320c3cf34fc80258dacdc228eca8873e047f5fecf3a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "\"name\":\"Zao Wou-Ki\"",
+          "sha256": "29e15eb99c57105f7b4cde02a1a7ca89b7435f9c4cd11c965e11e27d5f325db2"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "\"price\":69850000",
+          "sha256": "2b6f8a6c9ac2a1ab6bf316134e3703dd292ff8be8f0d143eeb01bdd79d9faccf"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/zao-wouki/116598\"",
+          "sha256": "267424e751544cab50368c14ed20cca57d1b0de9de64577c6ce3cbee42b174ea"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "Discover Zao Wou-Ki's 04.01.79 featured in Phillips' 20th Century &amp; Contemporary Art &amp; Design Evening Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "b1f408126836498a5298503382534f0978be4339b92add53891b92053973572b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zao-wouki/116598",
+          "checked_at": "2026-11-27T15:33:04+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Zao Wou-Ki, Hong Kong Auction 27 May 2018",
+          "sha256": "4da7aa442fa27c674abd42e04cce416fde2659ff8fd4917e1fe76cd1f8f3cbb6"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_ca0802ffb8ee2533b022582a529a87dfffd4f7f091b42a179cfb67134043cba6",
+      "source_lot_id": 314587,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2018-05-27",
+      "lot_number": "12",
+      "artist_key": "zhang xiaogang",
+      "title": "Bloodline: Big Family No.9",
+      "price_native": 38350000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-314587",
+      "currency_before": null,
+      "currency_after": "HKD",
+      "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+      "verified_at": "2026-11-27T15:35:55+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "\"sku\":\"116722\"",
+          "sha256": "2fd45f872080a623aa17039516258da99fe9cd1ef24e33bbd71235e6325f6cc4"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "\"name\":\"Zhang Xiaogang\"",
+          "sha256": "1af7e12d05f8e6488cf082858bc0f47ac1ca3c2f7ae22c10829dbd43c4d20f2a"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "\"price\":38350000",
+          "sha256": "b78fa6f0a386e43b25513f8674d34f47b7567193e93303fb174c76e184e9f406"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "\"priceCurrency\":\"HKD\"",
+          "sha256": "91e15e4f5b7b34e57848238a92f3485cff1a2a37bda618d9cdc7f51be922262b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/zhang-xiaogang/116722\"",
+          "sha256": "df9579dbf9e08bbc596c2a4d262751aef1e3bf396096f0b8443c567b1c545564"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "Discover Zhang Xiaogang's Bloodline: Big Family No.9 featured in Phillips' 20th Century &amp; Contemporary Art &amp; Design Evening Sale Auction in Hong Kong. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "845fa77462df7a6507f20837c8a8281fdc38fcd11120231901d876d5efe068eb"
+        },
+        {
+          "url": "https://www.phillips.com/detail/zhang-xiaogang/116722",
+          "checked_at": "2026-11-27T15:35:55+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Zhang Xiaogang, Hong Kong Auction 27 May 2018",
+          "sha256": "7949ff4e3f7192a979d05d9bbf99a127bb2d43642c36ea0d5bc5963f084212a9"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_f648d32a2e92f0a75f9f1ed0fb85d3ab823f7528e10839e597911a74a6928a2f",
+      "source_lot_id": 314839,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2018-05-17",
+      "lot_number": "5",
+      "artist_key": "jeanmichel basquiat",
+      "title": "Flexible",
+      "price_native": 45315000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-314839",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+      "verified_at": "2026-11-27T15:36:43+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "\"sku\":\"116202\"",
+          "sha256": "dcde6ce8d399b9f9fa10852c7b50e62d1de176ea8a2a3cfeeaa193b69c2b8243"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "\"name\":\"Jean-Michel Basquiat\"",
+          "sha256": "ccb5d3cc67f23c40baefac4a5a5b7aadc2faabba75847db348f7c19a16f06a3b"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "\"price\":45315000",
+          "sha256": "a92490414ed913335fcfa4a84f43552c8da797ceaebd09550c42e1d7c9196e06"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/jeanmichel-basquiat/116202\"",
+          "sha256": "99de6485d5a7c6e78d037842964d022920a07b346c1fb635220e9da041643851"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "Discover Jean-Michel Basquiat's Flexible featured in Phillips' 20th Century &amp; Contemporary Art Evening Sale Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "d71fb38708a49055e09db10c5252e5735420ced57024439ab857d7a9e69051f5"
+        },
+        {
+          "url": "https://www.phillips.com/detail/jeanmichel-basquiat/116202",
+          "checked_at": "2026-11-27T15:36:43+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Jean-Michel Basquiat, New York Auction 17 May 2018",
+          "sha256": "d8ce45786490699061d14a7a2246106e3b01a58f828a9baea4103d929733a01d"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_111f62575d6f9635bbb55017531dda2cb1db15c72d69b1fdba0cab5a8aa07efb",
+      "source_lot_id": 321533,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2017-05-18",
+      "lot_number": "6",
+      "artist_key": "roy lichtenstein",
+      "title": "Woman: Sunlight, Moonlight",
+      "price_native": 10330000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-321533",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+      "verified_at": "2026-11-27T15:33:22+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "\"sku\":\"108134\"",
+          "sha256": "3a3bcf1acc41bd1e6f96d17415f9c100cc2714e2b42b4412b6ace85ee5a0f5a3"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "\"name\":\"Roy Lichtenstein\"",
+          "sha256": "76f26fa9ff1ff1eeaec249b94470955cbddf97a4db282f19ee681eb5d05c4f58"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "\"price\":10330000",
+          "sha256": "da51669670c90210b6906749f13779fa29ea92c0299d487ada07527990c211e6"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/roy-lichtenstein/108134\"",
+          "sha256": "a2974446c11105bb73a68ea30c06118840667678c5f972b053fbfc4a170f1d40"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "Discover Roy Lichtenstein's Woman: Sunlight, Moonlight featured in Phillips' 20th Century &amp; Contemporary Art Evening Sale Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "54f6589a2bd17d24a57dfaa8748ec7caddc77f7eb5760e7eb9ffa5233e5aaa37"
+        },
+        {
+          "url": "https://www.phillips.com/detail/roy-lichtenstein/108134",
+          "checked_at": "2026-11-27T15:33:22+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Roy Lichtenstein, New York Auction 18 May 2017",
+          "sha256": "93be34a19390a634649e19947f7e2782cb66a5520f56597b9ba7dac939e446a2"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_9b01cdd7f5c688a059e0b8f81a8dba354f5b4d56aaaa0a9766b9e8c0eef2c1ac",
+      "source_lot_id": 321536,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2017-05-18",
+      "lot_number": "9",
+      "artist_key": "peter doig",
+      "title": "Rosedale",
+      "price_native": 28810000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-321536",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/peter-doig/107877",
+      "verified_at": "2026-11-27T15:35:10+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "\"sku\":\"107877\"",
+          "sha256": "344a11c5956a11c87592f345f401759bb10a89ce4003d01af0a178e0b6f6d1ec"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "\"name\":\"Peter Doig\"",
+          "sha256": "4b92a5ff6b5dc7ab8c4791bf3c262c138dbc59607dbe026a235a2841251559a9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "\"price\":28810000",
+          "sha256": "2f7427d679847e71ad31e48d374dc18ad302a44a3bf18780be8f8ec5755cf679"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/peter-doig/107877\"",
+          "sha256": "f1438f6cb15e4a01d3ad0117a78ce6f2086a7ae0f70daccb8691475bdace6c4a"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "Discover Peter Doig's Rosedale featured in Phillips' 20th Century &amp; Contemporary Art Evening Sale Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "2ed2664d3c515378a211ad1aee507cccc5f1d309c68f5700bf79c674a740afcf"
+        },
+        {
+          "url": "https://www.phillips.com/detail/peter-doig/107877",
+          "checked_at": "2026-11-27T15:35:10+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Peter Doig, New York Auction 18 May 2017",
+          "sha256": "7cd33c00411ca302b7f85de4bba3808e87f6e345f8a8124c88d8df51bb0fae92"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    },
+    {
+      "normalized_id": "auction_lot_00301ac5170ef82c73e0bbdc15d129ee5ceb4026e03cd983b557e2c127780c46",
+      "source_lot_id": 340822,
+      "source_db_sha256": "352aa3093592278414d0149a737078bbb8e08d23d7a18f54ea7fae3ed4f59e53",
+      "house": "Phillips",
+      "sale_date": "2014-05-15",
+      "lot_number": "18",
+      "artist_key": "mark rothko",
+      "title": "Untitled (Red, Blue, Orange)",
+      "price_native": 56165000,
+      "price_basis": "hammer_plus_premium",
+      "record_id": "phillips-currency-340822",
+      "currency_before": null,
+      "currency_after": "USD",
+      "url": "https://www.phillips.com/detail/mark-rothko/81662",
+      "verified_at": "2026-11-27T15:40:08+09:00",
+      "evidence": [
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "\"sku\":\"81662\"",
+          "sha256": "6b562eec1732994c1b1e29942e706cb67ca1853d280d3a8591365445442273a7"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "\"name\":\"Mark Rothko\"",
+          "sha256": "9a48b433eb9500c1f601f8031a78b74b764f4608dda3a3ec0d17fa236ae168c9"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "\"price\":56165000",
+          "sha256": "1402b2fd1c53498dc69173d52d0f0fd12d0a119e003422d9340bfc8bc23ebe78"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "\"priceCurrency\":\"USD\"",
+          "sha256": "d084840a444ee17d16182509bc74bd2c8d027a2155e03af63af3243c4b403213"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "\"availability\":\"https://schema.org/SoldOut\"",
+          "sha256": "04c0b2a3dcde0232e75534afcb321ca5f5524ad0f76db046baf24ea6c516887c"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "\"url\":\"https://www.phillips.com/detail/mark-rothko/81662\"",
+          "sha256": "25546cfaca8772ba7d29d6c4db060b2560f1cd6d7e399bd2ca6acd74d5993185"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "Discover Mark Rothko's Untitled (Red, Blue, Orange) featured in Phillips' Contemporary Art Evening Sale Auction in New York. Browse, bid, and explore art, design, and luxury at Phillips.",
+          "sha256": "7b85d27af339ff6de4c5f0b71e8161ebfd5a85f5429f342210d451e7636ab39f"
+        },
+        {
+          "url": "https://www.phillips.com/detail/mark-rothko/81662",
+          "checked_at": "2026-11-27T15:40:08+09:00",
+          "excerpt": "Phillips Auctioneers LLC, auction, Lot, Mark Rothko, New York Auction 15 May 2014 7PM",
+          "sha256": "df8ccfd59f2d254182e85fa853017f2a00ee3e7a0443156acc4945378328cfc1"
+        }
+      ],
+      "notes": "Public Product SKU, exact offer URL, SoldOut, native amount, artist display, decoded artwork description, Auction date and visible lot heading checked. Only missing currency is proposed; original facts and price basis are unchanged. Original amount_usd is not FX evidence and is never used. Evidence hashes cover exact UTF-8 excerpts, not pages."
+    }
+  ]
+}

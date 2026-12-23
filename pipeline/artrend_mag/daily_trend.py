@@ -12,6 +12,8 @@ import datetime as dt
 import re
 from typing import Dict, List, Optional
 
+from . import news_digest
+
 GALLERY, MUSEUM = "gallery", "museum"
 KIND_OF = {"gallery": GALLERY, "museum": MUSEUM, "institution": MUSEUM, "foundation": MUSEUM, "biennial": "biennial",
            "fair": "fair", "residency": "residency", "award": "award"}
@@ -201,7 +203,8 @@ def ida(word: str) -> str:
 def short(title: Optional[str], n: int = 24) -> str:
     t = re.sub(r"\s+", " ", title or "").strip()
     t = re.sub(r"^(?:News\s+)?Featured in .*?\b\d{4}\s+", "", t)  # gallery press-feed prefix ('Featured in Frieze 20 October 2026 ')
-    t = re.split(r"\s*[《「(]|:\s", t)[0].strip() or t
+    t = re.sub(r"^[《「]([^》」]+)[》」]", r"\1", t).strip()  # a title that is only the bracketed show name
+    t = re.split(r"\s*[《「(]|\s?:\s", t)[0].strip() or t
     return t if len(t) <= n else t[:n].rstrip() + "…"
 
 
@@ -265,8 +268,17 @@ def same_story(st: dict) -> List[dict]:
     lead = st.get("lead") or {}
     words = lambda t: {w for w in re.findall(r"[가-힣A-Za-z]{2,}", t or "")}
     lw = words(lead.get("title"))
-    out = [lead] + [m for m in st.get("members") or [] if m is not lead and m.get("canonical_url") != lead.get("canonical_url")
-                    and len(lw & words(m.get("title"))) >= max(3, len(lw) // 2)]
+    # the international press retells one sale in its own words and language: the same two names/figures
+    # ('van gogh', '$190m') are the same story even when the wording shares nothing (news_digest.merge_entities)
+    la = news_digest.anchors(lead.get("title") or "")
+
+    def same(m):
+        if len(lw & words(m.get("title"))) >= max(3, len(lw) // 2):
+            return True
+        shared = la & news_digest.anchors(m.get("title") or "")
+        # inside one cluster (already merged on two anchors) one shared proper name is enough: 'Vincent van Gogh' / 'Van Gogh’s'
+        return any(not x.startswith("$") for x in shared)
+    out = [lead] + [m for m in st.get("members") or [] if m is not lead and m.get("canonical_url") != lead.get("canonical_url") and same(m)]
     return out
 
 
@@ -354,6 +366,7 @@ class Trend:
         ko = self.vb.ko_of("events", ev["event_id"], "title", ev["title"]) if hasattr(self.vb, "ko_of") else None
         cut = lambda x, n: x if len(x) <= n else x[:n].rsplit(" ", 1)[0] + "…"
         orig = re.sub(r"\s+", " ", ev["title"] or "").strip()
+        orig = re.sub(r"^《([^》]+)》$", r"\1", orig)  # callers add the brackets
         return f"{cut(ko, 60)}({cut(orig, 50)})" if ko else cut(orig, 80)
 
     def when(self, ev: dict) -> str:
@@ -648,7 +661,7 @@ class Trend:
                     about=about, evs=[] if acq else week[:4], points=points)
 
     def artists_axis(self, stories: Optional[List[dict]] = None) -> Optional[dict]:
-        """Artists seen through two or more independent channels in the window: different exhibition sources and/or press stories."""
+        """Rank unique exhibition source IDs and 7-day press outlets, with a five-point cross-channel bonus."""
         lo, hi = self.d - dt.timedelta(days=30), self.d + dt.timedelta(days=30)
         seen: Dict[str, set] = collections.defaultdict(set)
         names = {}
@@ -692,12 +705,22 @@ class Trend:
         def label(eid, ch):
             k = collections.Counter(a for a, _ in ch)
             return (names[eid] if eid.startswith("name:") else self.vb.entity_link(eid, names[eid])) + "(" + " · ".join(f"{a} {n}" for a, n in k.items()) + ")"
-        fact = (f"서로 다른 경로 2곳 이상에서 동시에 보이는 작가 {len(multi)}명(전시 ±30일·보도 7일) — 전시와 보도에 함께 나온 작가 {len(both)}명. "
+        fact = (f"출처·자료 유형 조합 2개 이상에서 확인한 작가 {len(multi)}명(전시 ±30일·기사와 공지 7일). 전시와 최근 소식에 함께 나온 작가 {len(both)}명. "
                 + ", ".join(label(eid, ch) for eid, ch in multi[:5]))
-        read = ("한 작가가 여러 기관·매체에서 동시에 보이는 것은 Blueprint A축 '다른 주체 확인' 신호다 — 전시와 보도에 함께 나온 작가부터 작가 포커스(H02) 후보로 본다."
-                if both else "여러 기관이 같은 작가를 동시에 전시한다 — 순회전·단체전 중복인지 확인한 뒤 작가 포커스(H02) 후보로 본다.")
+        read = "전시 출처와 기사·공지 출처의 고유 수를 합산하고 두 자료 유형에 모두 등장하면 가중치 5를 더한다. 읽는 순서를 정하는 기준일 뿐 작가의 평가 점수가 아니다. 기관 공지는 독립 언론 보도와 다르며, 전시 출처 수도 개최 기관 수나 개인전 수가 아니다."
+
+        def selection(ch):
+            shows, press = sum(c == "전시" for c, _ in ch), sum(c == "보도" for c, _ in ch)
+            cross = bool(shows and press)
+            return dict(basis="ranked_channels", reason="전시와 최근 소식" if cross else "여러 출처의 최근 소식" if press else "여러 출처의 전시 정보",
+                        asof=self.d.isoformat(),
+                        window=dict(exhibitions=dict(start=lo.isoformat(), end=hi.isoformat()),
+                                    press=dict(start=self.week[0].isoformat(), end=self.week[1].isoformat())),
+                        counts=dict(exhibition_sources=shows, press_outlets=press, channels=len(ch)), score=len(ch) + 5 * cross)
+
         self.people = [dict(entity_id=None if eid.startswith("name:") else eid, name=names[eid],
                             press=sum(c == "보도" for c, _ in ch), shows=sum(c == "전시" for c, _ in ch),
+                            selection=selection(ch),
                             story=(best_story.get(eid) or {}).get("lead", {}).get("title"),
                             story_url=(best_story.get(eid) or {}).get("lead", {}).get("canonical_url"))
                        for eid, ch in multi[:12]]
@@ -707,18 +730,18 @@ class Trend:
         nm = names[top_eid]
         st = best_story.get(top_eid)
         shows = [ev for ev in self.events if any(e == top_eid for e, _ in self.artists(ev))
-                 and (day(ev["end_date"]) or day(ev["start_date"]) or dt.date.min) >= self.d]
+                 and (s := day(ev["start_date"])) and s <= self.d <= (day(ev["end_date"]) or s)]
         if k["보도"] >= 10 or (top_eid in [e for e, _ in both] and k["보도"] >= 3):
-            title, power = f"{nm}, 이번 주 가장 많이 불린 이름", 3
+            title, power = f"{nm}, 이번 주 여러 출처에 등장", 3
         else:
-            title, power = f"{nm}, 전시장과 뉴스에 동시 등장" if k["보도"] and k["전시"] else f"{nm}, 여러 무대에 동시 등장", 2
+            title, power = (f"{nm}, 전시와 최근 소식에 함께 등장" if k["보도"] and k["전시"]
+                            else f"{nm}, 여러 출처의 최근 소식에 등장" if k["보도"] else f"{nm}, 여러 출처의 전시 정보에 등장"), 2
         points = []
         if st:
             kt = FEED_PREFIX.sub("", self.ko_title(st["lead"]))
-            dek = ("화제의 기사: ‘" + short(kt, 44) + "’." if re.search(r"[가-힣]", kt)
-                   else (("지금 전시 중이고, 해외 매체도 주목했다." if k["전시"] == 1 else f"{k['전시']}곳에서 전시 중이고, 해외 매체도 주목했다.") if k["전시"] else "해외 매체가 연이어 다뤘다."))
+            dek = "관련 기사: ‘" + short(kt, 60) + "’."
         else:
-            dek = f"서로 다른 기관 {k['전시']}곳에서 동시에 전시 중."
+            dek = f"전시 자료의 서로 다른 출처 {k['전시']}개에 참여 이름이 확인됐다."
         if shows:
             ev = shows[0]
             end = day(ev["end_date"])
@@ -812,10 +835,10 @@ class Trend:
         lo, hi = self.d - dt.timedelta(days=3), self.d + dt.timedelta(days=21)
         fairs = [ev for ev in self.events if ev["event_type"] in ("fair_edition", "biennial_edition")
                  and (s := day(ev["start_date"])) and (e := day(ev["end_date"]) or s) and e >= lo and s <= hi]
-        if not fairs:
-            return None
         now = [ev for ev in fairs if day(ev["start_date"]) <= self.d <= (day(ev["end_date"]) or day(ev["start_date"]))]
         soon = [ev for ev in fairs if day(ev["start_date"]) > self.d]
+        if not now and not soon:
+            return None  # only fairs that closed in the last few days: nothing current to say
         fact = ("진행 중 " + (", ".join(f"{self.link(ev)}(~{ev['end_date'][5:]})" for ev in now) or "없음")
                 + " · 3주 안 개막 " + (", ".join(f"{self.link(ev)}({ev['start_date'][5:]})" for ev in soon) or "없음"))
         read = "아트페어·비엔날레 주간에는 갤러리 개막·신진상·판매 보도가 같이 늘어난다 — 판매 보도는 가격을 예술적 가치로 쓰지 않는다(Blueprint)."
@@ -850,15 +873,19 @@ class Trend:
         used_name = (self._names.get(used) if used else None) or ""
         pool = [s for s in stories if not any(eid == used for _, eid in s.get("names") or [])
                 and not (used_name and any(used_name in (m.get("title") or "") for m in s["members"]))] or stories
+        # '그 밖의 소식' is what no art topic claimed ('컬리 큐레이터(회원) 개인정보 유출'): never the week's press headline
+        pool = [s for s in pool if s.get("topic_label") != "그 밖의 소식"] or pool
         recent = [s for s in pool if (day(s["lead"].get("published_at")) or dt.date.min) >= self.d - dt.timedelta(days=1)]
         reach = lambda s: len({self.vb.source_label(m, bare=True) for m in same_story(s)}) if hasattr(self.vb, "source_label") else len(s["outlets"])
         hot = max(recent or pool, key=reach)
+        if recent and reach(hot) < 3:  # a quiet last day does not erase the week's widest story
+            hot, recent = max(pool, key=reach), []
         n_out = reach(hot)  # outlets that told this story, not the neighbouring releases the cluster glued on
         power = 3 if n_out >= 10 else 2 if n_out >= 4 else 1
         if n_out >= 3:
             title = short(self.ko_title(hot["lead"]), 60)
             sw = self.so_what(hot)
-            dek = sw or f"{'이틀 사이' if recent else '이번 주'} 가장 넓게 퍼진 {hot.get('topic_label') or ''} 소식."
+            dek = sw or f"{'이틀 사이' if recent else '이번 주'} 가장 넓게 퍼진 {(hot.get('topic_label') or '').replace(' 소식', '')} 소식."
         else:
             title = "이번 주, 크게 터진 뉴스는 없었다"
             dek = "대신 전시·수상 쪽 흐름을 위에서 짚었다."

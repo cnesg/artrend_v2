@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "artists": [
+  {
+   "id": "david-hockney",
+   "name": "David Hockney",
+   "aliases": ["데이비드 호크니", "호크니"],
+   "auction_artist_key": "david hockney",
+   "facts": [
+    {
+     "text": "데이비드 호크니는 영국 출신 미술가로, 회화·드로잉·판화·사진 작업을 해 왔다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "text": "데이비드 호크니는 1937년 7월 9일 영국 요크셔의 브래드퍼드에서 태어났다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "text": "1953년부터 1957년까지 브래드퍼드 미술학교에서 공부했다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "text": "1959년 런던 왕립미술대학에 입학했고 1962년에 졸업했다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "text": "1964년 로스앤젤레스에서 아크릴 물감으로 남부 캘리포니아의 풍경을 그리며 첫 수영장 그림들을 제작했다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "text": "1970년 여러 사진을 이어 붙이는 첫 사진 조이너 작업을 만들었다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "text": "《Portrait of an Artist (Pool with Two Figures)》는 1972년 작품이다.",
+     "url": "https://www.hockney.com/index.php/resources/illust_chronology",
+     "checked_at": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}

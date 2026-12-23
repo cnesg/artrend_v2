@@ -64,7 +64,7 @@ class TrendTests(unittest.TestCase):
         stories = [dict(names=[("A", "ent_a")], lead=dict(article_id="x", title="A 개인전"), outlets=["o1", "o2", "o3"],
                         members=[dict(title="A 개인전")])]
         o = Trend(vb, "KR", D).artists_axis(stories)
-        self.assertIn("전시와 보도에 함께 나온 작가 1명", o["fact"])
+        self.assertIn("전시와 최근 소식에 함께 나온 작가 1명", o["fact"])
         self.assertTrue(o["title"].startswith("A, "))
         self.assertTrue(o["dek"].endswith("."))
 
@@ -75,7 +75,7 @@ class TrendTests(unittest.TestCase):
                         members=[dict(title="B, 올해의 작가상")])]
         o = Trend(vb, "KR", D).artists_axis(stories)
         self.assertEqual(o["power"], 3)
-        self.assertIn("가장 많이 불린 이름", o["title"])
+        self.assertIn("여러 출처에 등장", o["title"])
 
     def test_gallery_feed_routing(self):
         self.assertEqual(Trend.route("Featured in The Hankyoreh: Anselm Kiefer"), "KR")

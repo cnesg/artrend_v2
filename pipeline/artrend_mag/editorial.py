@@ -260,15 +260,19 @@ def assess(name: str, award: dict, history: Optional[List[dict]], db_events: Lis
                   + " · 최근 기사 위주 검색이라 더 이른 이력이 있을 수 있음")
     else:
         detail = "개인전 보도 없음 — 경력 미확인(생년으로 대체하지 않음)"
+    homonym = foreign_share >= 0.3
+    if homonym and not career and (counts or solos):
+        # 김아영 (media artist, 이중섭미술상) and a painter 김아영 with a Gangwon solo show: a career read from the name
+        # search may be someone else's, so it is a lead for the editor, not a pass or a fail
+        early, detail = None, detail.split(" · ")[0] + " — 같은 이름의 다른 작가 기사일 수 있어 편집자 확인 필요"
     checks.append(("R02 초기 경력", early, detail))
     ok3 = len(others) >= 1 and len(kinds) >= 2
     if history is None:
         d3 = "이름 검색을 하지 않음(한국어 뉴스 검색만 지원) — 편집자 확인 필요"
     else:
-        d3 = (f"이번 수상 외 최근 12개월 미술 관련 보도 사건 {len(others)}건"
+        d3 = (f"이번 수상 외 최근 12개월 {'같은 이름의 ' if foreign_share >= 0.3 else ''}미술 관련 보도 사건 {len(others)}건"
               + (" (" + "; ".join(f"{e['date']} {e['title'][:30]}" for e in others[:3]) + ")" if others else "")
               + f" · 유형 {', '.join(sorted(kinds))}")
-    homonym = foreign_share >= 0.3
     if homonym and ok3:
         d3 += " — 동명이인 기사가 많아 같은 사람인지 편집자 확인 전에는 통과로 보지 않음"
     checks.append(("R03 독립 확인", (ok3 and not homonym) or (None if ok3 else False) if history is not None else None, d3))
@@ -319,7 +323,7 @@ def criteria_of(texts: List[str], asof: dt.date, outlets: int, matched: List[tup
     if matched:
         out.append(dict(id="observed", label="ARTREND 관찰 대상", evidence=", ".join(n for n, _ in matched[:3])))
     if outlets >= 3:
-        out.append(dict(id="reach", label="독립 보도 확산", evidence=f"{outlets}개 매체(소유그룹 미확인 상한값)"))
+        out.append(dict(id="reach", label="보도 노출 확산", evidence=f"{outlets}개 매체 · 독립성·소유그룹·홍보자료 재배포 여부 미확인"))
     return out
 
 
@@ -408,8 +412,54 @@ ORGANIZER_POINTS = {"국공립 미술관·지자체": 2, "국가기관": 2, "공
 FOREIGN_PRIZE_MIN = 7000  # £/€/$ amount treated as ≥ 1천만원; no live FX lookup
 
 
+REGISTRY_PATH = Path(__file__).resolve().parents[1] / "editorial" / "award_registry.json"
+TIER_LEVEL = {"S": "높음", "A": "높음", "B": "보통", "C": "낮음"}
+TIER_DOWN = {"S": "A", "A": "B", "B": "C", "C": "C"}
+# Not the prize itself: a shortlist, an honourable mention or a side prize says one grade less.
+PARTIAL = re.compile(r"최종 후보|후보|shortlist|nominee|Honorary Mention|장려|특별상|입선|우수상", re.I)
+_REGISTRY: Optional[list] = None
+
+
+def registry() -> list:
+    global _REGISTRY
+    if _REGISTRY is None:
+        _REGISTRY = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))["entries"] if REGISTRY_PATH.exists() else []
+    return _REGISTRY
+
+
+def _hit(term: str, text: str) -> bool:
+    if re.fullmatch(r"[A-Z]{2,5}", term):  # acronyms (VOCA, DAAD, ISCP) only as whole words
+        return re.search(rf"(?<![A-Za-z]){term}(?![A-Za-z])", text) is not None  # 'VOCA展' yes, 'Vocal' no
+    return term.lower() in text.lower()
+
+
+def registry_entry(name: str, organizer: str = "") -> Optional[dict]:
+    """The listed prize, residency or selection a name refers to; the most specific (longest) match wins, so
+    '제27회 단원미술제' is 단원미술제 and not the generic '미술대전' row."""
+    text = f"{name or ''} {organizer or ''}"
+    best = None
+    for e in registry():
+        for term in e["match"]:
+            if _hit(term, text) and (best is None or len(term) > best[0]):
+                best = (len(term), e)
+    return best[1] if best else None
+
+
 def award_weight(award: dict, asof: dt.date) -> dict:
-    """How much an award says, from editor-recorded facts. Points are named so the page can show why."""
+    """How much an award says. A prize on the ARTREND list (editorial/award_registry.json) is graded by the list;
+    anything else is scored from editor-recorded facts. Points are named so the page can show why."""
+    reg = registry_entry(award.get("award") or "", award.get("organizer") or "")
+    if reg and award.get("organizer_type") != "상업 공모전·방송사":
+        tier = reg["tier"]
+        why = [f"ARTREND 목록 {reg['name']}: {tier}등급 · {reg['stage']} · {reg['basis']}"]
+        if PARTIAL.search(award.get("award") or ""):
+            tier = TIER_DOWN[tier]
+            why.append(f"본상이 아닌 후보·장려 단계라 한 등급 낮춰 {tier}등급")
+        early = reg["stage"] == "신진" and tier in ("A", "B")
+        if early:
+            why.append("신진 대상 A·B등급: 가장 빠른 발굴 신호")
+        return dict(points={"S": 8, "A": 6, "B": 4, "C": 1}[tier], level=TIER_LEVEL[tier], reasons=why, tier=tier,
+                    stage=reg["stage"], kind=reg["kind"], listed=reg["name"], early=early)
     pts, why = 0, []
     org = award.get("organizer_type")
     p = ORGANIZER_POINTS.get(org, 0)
@@ -447,7 +497,7 @@ def award_weight(award: dict, asof: dt.date) -> dict:
     level = "높음" if pts >= 6 else ("보통" if pts >= 3 else "낮음")
     if org == "상업 공모전·방송사":
         level = "제외"
-    return dict(points=pts, level=level, reasons=why)
+    return dict(points=pts, level=level, reasons=why, tier=None, stage=None, kind=None, listed=None, early=False)
 
 
 def check_names(asof: dt.date) -> dict:
@@ -580,6 +630,8 @@ READER_SO_WHAT = {
     "public": "공공 결정이라 현장에 그대로 적용된다 — 언제부터, 누구에게 적용되는지가 관건.",
     "structure": "사람·제도가 바뀌면 그 기관의 다음 전시와 소장 방향도 바뀐다.",
     "award": "수상 뒤 개인전·후원이 이어지는지가 진짜 신호다.",
+    # 롯데문화재단 '메세나대상': the winner is a patron, not an artist; a solo show does not follow
+    "award_org": "작가가 아니라 기관이 받은 상이다 — 이 기관이 앞으로 어떤 작가와 전시를 지원하는지가 다음 신호다.",
     "first": "첫 사례라 선례가 된다 — 다른 도시·기관이 따라올지 주목.",
     "scale": "",
     "market": "가격은 시장의 온도일 뿐 작품의 가치가 아니다.",
@@ -591,6 +643,9 @@ READER_SO_WHAT = {
 HARD_ORDER = ["public", "award", "first", "structure", "scale"]
 DECISION = re.compile(r"고시|지정|확정|결정|발표|시행|개정|의결|승인|선정|인증|도입|체결|위촉|임명|신설|폐지|announce|decid|approv|appoint|"
                       r"designat|décid|nomm|inscrit|classé|決定|指定", re.I)
+# the prize went to an organisation (foundation, company, museum) rather than a person
+ORG_WINNER = re.compile(r"(?:재단|문화재단|기업|그룹|은행|증권|건설|미술관|박물관|갤러리|협회|시청|군청|구청|도청|센터)\s*[,']?\s*[^,]{0,25}?"
+                        r"(?:메세나|대상|상)\s*(?:을\s*)?(?:수상|받|선정)|메세나\s*(?:대상|상)|mécénat|patron of the year|corporate .*award", re.I)
 FIRST_WORD = re.compile(r"최초|처음|첫\s|신설|first[- ]ever|for the first time|inaugural|初の", re.I)
 
 
@@ -612,7 +667,10 @@ def reader_so_what(story: dict, hard: set, topic: Optional[str]) -> str:
                 continue  # a national museum hosting something is not a public decision
             if k == "first" and not FIRST_WORD.search(text):
                 return "기록 경신 — 숫자는 관심의 온도이지 작품의 가치가 아니다."
-            return READER_SO_WHAT[k]
+            if k == "award" and ORG_WINNER.search(text):
+                return READER_SO_WHAT["award_org"]
+            if READER_SO_WHAT[k]:  # a bare count ('1000점') says nothing on its own: fall through to the topic
+                return READER_SO_WHAT[k]
     return READER_SO_WHAT.get(topic, READER_SO_WHAT[None])
 
 

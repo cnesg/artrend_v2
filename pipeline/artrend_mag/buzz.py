@@ -27,12 +27,22 @@ NAME_KO = [re.compile(r"([가-힣]{1,5}(?:\s[가-힣]{1,5}){0,2})['’\"”]?\s(
            re.compile(r"(?:^|[\s'‘\"“,…·(])([가-힣]{2,4})\s?(?:작가|화백|화가|조각가|사진작가|개인전|회고전|展|특별전|초대전)"),
            re.compile(r"(?:작가|화백|화가)\s([가-힣]{2,4})(?=$|[\s,'’…·의은는이가])"),
            re.compile(r"(?:에|로)\s([가-힣]{2,4})(?:\s작가)?\s?$")]
-NAME_LATIN = re.compile(r"\b([A-Z][A-Za-z]+(?:\s[A-Z][A-Za-z]+){1,2}|[A-Z]{2,}\s[A-Z]{2,})\b")
+NAME_LATIN = re.compile(r"(?<![\w])([A-ZÀ-ÖØ-ÞĀ-Ž][A-Za-zÀ-ÖØ-öø-ÿĀ-ž]+(?:\s[A-ZÀ-ÖØ-ÞĀ-Ž][A-Za-zÀ-ÖØ-öø-ÿĀ-ž]+){1,2}|[A-Z]{2,}\s[A-Z]{2,})(?![\w])")
+# headline words glued onto a Latin name by title case: 'What New York', 'Van Gogh Painting'
+LATIN_LEAD = re.compile(r"^(?:What|How|Why|When|Where|Who|Inside|Rare|Tiny|Record|Meet|Watch|See|After|Before|Behind|This|That|These|"
+                        r"Artist|Painter|Sculptor|Photographer|Collector|Curator|Director)\s")
+LATIN_TAIL = re.compile(r"\s(?:Painting|Paintings|Sculpture|Sculptures|Work|Works|Portrait|Canvas|Masterpiece|Sale|Sales|Auction|"
+                        r"Record|Show|Retrospective|Survey|Exhibition|Estate|Collection|Lot)$")
+LATIN_PLACE = re.compile(r"^(?:New York|Los Angeles|San Francisco|Hong Kong|Abu Dhabi|Mexico City|Buenos Aires|São Paulo|Sao Paulo|"
+                         r"Cape Town|New Delhi|Saudi Arabia|United States|South Korea|North Korea|Great Britain|Art Basel|Miami Beach)$")
 NAME_KANA = re.compile(r"([ァ-ヴー]{2,}・[ァ-ヴー]{2,})")
 NOT_NAME = {"국내", "신진", "청년", "기획", "소장품", "특별", "미술", "현대", "대규모", "단독", "초대", "기념", "연말", "사진", "올해", "작품",
             "첫", "최초", "아시아", "한국", "세계", "원로", "중견", "여성", "지역", "작가", "미술관", "갤러리", "회고", "대표", "국립", "시립",
             "개관", "기획전", "특별전", "단체", "작고", "미디어", "인공지능", "디지털", "유망", "전업", "젊은", "공모", "수상", "선정",
             "프랑스", "미국", "영국", "독일", "일본", "중국", "이탈리아", "스페인", "베를린", "파리", "뉴욕", "런던", "도쿄", "청년 화가", "개최"}
+# headline-final predicates ('…공로 인정', '…대상에 선정') that the '에/로 X$' name pattern would read as a name
+PREDICATE = re.compile(r"^(?:인정|선정|수상|위촉|임명|선임|참여|합류|등극|기여|공헌|화제|주목|호평|눈길|관심|개막|개최|마감|성료|폐막|출간|출시|공개|"
+                       r"발표|기증|기부|후원|협약|지원|확정|도전|변신|진출|전환|입점|등재|지정|승격|이전|재개관|개관|돌입|성황|인기|각광|낙찰|유찰|경신|출품|판매|매각|완판|매진|성료|폐막|관람)$")
 ROLE = re.compile(r"^(?:\S*작가|\S*화가|\S*미술가|\S*아티스트|청년|원로|중견|美|佛|英|獨|베를린|파리|뉴욕|런던|도쿄|프랑스|미국|영국|독일|일본)$")
 NOT_LATIN = re.compile(r"Featured|October|November|September|December|Museum|Gallery|Art |Arts|Biennale|Fair|Exhibition|Foundation|The ", re.I)
 SOLD = re.compile(r"매진(?!\s?\()|완판|sold.?out|完売", re.I)
@@ -61,6 +71,9 @@ PLACE = {
                          r"Paris|London|Berlin|Venice|Milan"),
 }
 WIDE_SCOPE = {"국내", "한국", "아시아", "일본", "미국", "유럽", "영국", "프랑스", "독일"} | ABROAD
+# a quoted hook word ('폐막', '역대 최다', '낙찰') is the press's emphasis, not a title the story is about
+QUOTED_HOOK = re.compile(r"^(?:폐막|개막|성료|매진|완판|낙찰|유찰|역대\s?(?:최다|최고가?|최대)|최고가|신기록|기록|경신|수상|대상|화제|인기|오픈런)$")
+EVENT = re.compile(r"([가-힣A-Za-z0-9]{2,}(?:비엔날레|트리엔날레|아트페어|미술제|아트위크|사진제))")
 HOOK_WEIGHT = {"first": 3, "heat": 3, "record": 3, "award": 2}
 
 
@@ -184,10 +197,22 @@ def name_candidates(titles: List[str]) -> List[str]:
                 while len(toks) > 1 and ROLE.match(toks[0]):  # '베를린 청년 화가 에밀 우르바넥' -> '에밀 우르바넥'
                     toks = toks[1:]
                 nm = " ".join(toks)
-                if nm not in NOT_NAME and not ROLE.match(nm):
+                if nm not in NOT_NAME and not ROLE.match(nm) and not PREDICATE.match(nm):
                     out.append(nm)
         quoted = " ".join(m.group(1) for m in QUOTED.finditer(t))
-        out += [m.group(1) for m in NAME_LATIN.finditer(t) if not NOT_LATIN.search(m.group(1)) and m.group(1) not in quoted]
+        for m in NAME_LATIN.finditer(t):
+            nm = m.group(1)
+            while LATIN_LEAD.search(nm):
+                nm = LATIN_LEAD.sub("", nm, count=1)
+            while LATIN_TAIL.search(nm):
+                nm = LATIN_TAIL.sub("", nm, count=1)
+            # title case makes every word capitalised: a guess counts only in a name-shaped slot (possessive, colon, comma,
+            # headline end) or when another headline in the cluster repeats it
+            after = t[t.find(nm) + len(nm):][:3]
+            slot = after[:1] in (":", ",", "—", "–") or after[:2] in ("’s", "'s") or after[:2] == " —"
+            repeated = sum(nm in x for x in titles) >= 2
+            if (" " in nm and not NOT_LATIN.search(nm) and not LATIN_PLACE.match(nm) and nm not in quoted and (slot or repeated)):
+                out.append(nm)
         out += [m.group(1) for m in NAME_KANA.finditer(t)]
     return out
 
@@ -238,15 +263,23 @@ def analyse(story: dict, people: Dict[str, str], venues: List[str]) -> Optional[
         show = _most(m.group(1) for t in titles for i in [t.find(name)] if i >= 0 for m in [SHOW_AFTER.search(t[i + len(name):])] if m)
         subject = f"{name} {show}".replace(" 展", "展") if show else name
     else:
-        q = _most(unquote(m.group(1)) for t in titles for m in QUOTED.finditer(t))
-        if not q:
+        q = _most(x for t in titles for m in QUOTED.finditer(t) for x in [re.sub(r"(\.\.\.|…)$", "", unquote(m.group(1))).strip()]
+                  if x and not QUOTED_HOOK.match(x) and not CROWD.search(x) and not MOST.search(x) and not re.search(r"관람객|역대|최고가", x)
+                  and not re.search(r"(?:상|어워드|Award|Prize)$", x))  # a prize name is the hook, not the story's title
+        event = _most(m.group(1) for t in titles for m in EVENT.finditer(t))
+        if not q and not event:
             return None
-        name = subject = q
-        show = _most(m.group(1) for t in titles for i in [t.find(q)] if i >= 0 for m in [SHOW_AFTER.search(t[i + len(q):])] if m)
-        if show:
-            subject = f"‘{q}’ {show}"
+        if not q:
+            name = subject = event
         else:
-            subject = f"‘{q}’"
+            name = q
+            # whose title it is: the word right before the quote ('고흐의 '꽃피는 밤나무'', '창원조각비엔날레 '공명장'')
+            owner = _most(re.sub(r"(?<=..)(?:의|로|으로|에서|에|이|가|은|는|을|를|와|과)$", "", m.group(1)) for t in titles
+                          for m in re.finditer(r"([가-힣A-Za-z0-9]{2,})\s?['‘\"“《「〈]" + re.escape(q), t))
+            show = _most(m.group(1) for t in titles for i in [t.find(q)] if i >= 0 for m in [SHOW_AFTER.search(t[i + len(q):])] if m)
+            if owner and re.search(r"(?:은|는|던|한|된|운|진|인|을|를|고|며|서)$", owner):  # '찾은 ‘짓는 비엔날레’': a verb, not an owner
+                owner = ""
+            subject = f"{owner + ' ' if owner and owner not in q else ''}‘{q}’{' ' + show if show else ''}"
     venue = (_most(v for t in titles for v in venues if len(v) >= 3 and v in t and v != name)
              or _most(m.group(1) for t in titles for m in VENUE_KO.finditer(t) if m.group(1) not in name))
     person = bool(eid) or (name in cands and not name.startswith("‘"))
@@ -304,6 +337,9 @@ def rank(stories: List[dict], person_of: Callable[[str], bool], venues: List[str
         if not a:
             continue
         key = a["eid"] or a["name"]
+        # 'アストルップ展' and 'ニコライ・アストルップ 創造する庭' are one subject: a shared name part of 4+ characters
+        parts = [x for x in re.split(r"[\s・]+", re.sub(r"展$", "", key)) if len(x) >= 4]
+        key = next((k for k in merged if not a["eid"] and any(x in k for x in parts)), key)
         m = merged.get(key)
         if not m:
             merged[key] = dict(a=a, story=st, outlet_set=set(st.get("outlets") or []), best=len(st.get("outlets") or []))

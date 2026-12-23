@@ -24,7 +24,7 @@ PARSER_VERSION = "refapi-1"
 SOURCES = [
     dict(source_id="ecb_fx", blueprint_data_id="D58", name="ECB euro reference exchange rates (Data Portal API)", owner_group="European Central Bank",
          source_kind="reference", region_scope="GLOBAL", access_method="api", base_url="https://data-api.ecb.europa.eu",
-         entry_url="https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+KRW+GBP+CNY+HKD.EUR.SP00.A",
+         entry_url="https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+KRW+GBP+CNY+HKD+CHF+SEK+DKK+NOK+PLN+CZK+AUD+CAD+SGD+IDR+INR+THB+BRL+MXN+ZAR+NZD.EUR.SP00.A",
          terms_url="https://www.ecb.europa.eu/services/disclaimer/html/index.en.html", text_storage_policy="raw_internal", priority="P2",
          api_policy_url="https://data.ecb.europa.eu/help/api/overview", st_official_doc="ok(ECB Data Portal API docs)",
          st_collection_terms="reuse permitted with source attribution (ECB copyright notice)", st_image_terms="n/a", max_requests=5),
@@ -44,7 +44,8 @@ def collect(ctx):
 
 
 def _ecb(ctx):
-    start = "2023-01-01" if ctx.mode == "initial" else (now_kst().date() - dt.timedelta(days=45)).isoformat()
+    # the auction import reaches back to 2013: its lots need the rate of their own sale day
+    start = "2013-01-01" if ctx.mode == "initial" else (now_kst().date() - dt.timedelta(days=45)).isoformat()
     r = ctx.fetch(ctx.meta["entry_url"], params={"format": "csvdata", "startPeriod": start})
     ctx.evidence(r, locator=f"EXR from {start}")
     for row in csv.DictReader(io.StringIO(r.text)):

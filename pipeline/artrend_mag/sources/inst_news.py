@@ -22,7 +22,11 @@ from .. import db
 from ._common import clean_text, parse_feed
 
 SITES = Path(__file__).with_name("inst_news_sites.json")
-PARSER_VERSION = "inst-news-1"
+PARSER_VERSION = "inst-news-2"
+# Declared research bot with a contact, used only for sites whose edge drops the default python-requests UA.
+BOT_UA = "ARTRENDResearchBot/0.1 (+contact: cnesg@users.noreply.github.com)"
+NEWS_PATH = re.compile(r"/(?:news|press|press-releases?|pressroom|press-room|stories|story|magazine|articles?|journal|blog|"
+                       r"actualites?|presse|noticias|notizie|nachrichten|nieuws|imprensa|topics|info)(?:/|$)", re.I)
 
 MONTHS = {m: i for i, names in enumerate([
     (), ("jan", "january", "janvier", "enero", "gennaio", "januar", "janeiro"), ("feb", "february", "février", "fevrier", "febrero", "febbraio", "februar", "fevereiro"),
@@ -45,6 +49,16 @@ NEWS_WORD = re.compile(r"news|press|notice|announcement|journal|stories|updates|
                        r"소식|공지|보도|알림|뉴스|プレス|ニュース|お知らせ|新着|トピックス|topics", re.I)
 NAV_TEXT = re.compile(r"^(?:news|press|more|read more|view all|see all|next|previous|prev|older|newer|back|home|menu|search|"
                       r"더보기|목록|이전|다음|もっと見る|一覧|詳しく|一覧へ|more info|learn more|subscribe|newsletter|\d+)$", re.I)
+
+
+CTA_TEXT = re.compile(r"^(?:learn more|read more|explore( now)?|discover( more)?|view( more| details)?|see more|click here|more|"
+                      r"find out more|en savoir plus|lire la suite|mehr( erfahren)?|weiterlesen|leggi( di più)?|scopri( di più)?|"
+                      r"leer más|ver más|saiba mais|詳しくはこちら|→ ?こちらから|こちら|続きを読む)\W*$", re.I)
+
+
+# a card's category tag ('Review', 'Institutional Exhibition') caught as its own link
+LABEL_TEXT = re.compile(r"^(?:review|interview|preview|commission|institutional exhibition|exhibition|press|news|event|events|book|"
+                        r"film|podcast|video|essay|feature|announcement|art fair|fair)s?$", re.I)
 
 
 def parse_date(text: str):
@@ -98,7 +112,8 @@ def extract_listing(html: str, page_url: str) -> list:
         if re.search(r"\.(?:pdf|jpe?g|png|zip|docx?)$", parts.path, re.I) or re.search(r"[?&](?:page|paged|p|pg)=\d+$", url):
             continue
         raw = clean_text(a.get_text(" "))
-        if NAV_TEXT.match(raw) or len(raw) < 6:
+        cta = CTA_TEXT.match(raw)
+        if (NAV_TEXT.match(raw) or len(raw) < 6) and not cta:
             continue
         date, date_text = None, None
         t = a.find("time")
@@ -120,11 +135,126 @@ def extract_listing(html: str, page_url: str) -> list:
             if not date:
                 date, date_text = parse_date(txt)
         title = _title_of(a, date_text)
-        if len(title) < 6 or NAV_TEXT.match(title) or url in seen:
+        if cta or CTA_TEXT.match(title):  # 'Learn More →' links a card whose title sits beside it
+            card, title = a, ""
+            for _ in range(3):
+                card = card.parent
+                if card is None:
+                    break
+                h = card.find(["h1", "h2", "h3", "h4"]) or card.select_one("[class*=title]")
+                if h and not CTA_TEXT.match(clean_text(h.get_text(" "))):
+                    title = clean_text(h.get_text(" "))[:220]
+                    break
+        if len(title) < 6 or NAV_TEXT.match(title) or LABEL_TEXT.match(title) or url in seen:
             continue
         seen.add(url)
         items.append(dict(title=title, url=url, date=date.isoformat() if date else None))
     return items
+
+
+def _slug_title(url: str) -> str | None:
+    seg = [x for x in urllib.parse.urlsplit(url).path.split("/") if x]
+    if not seg:
+        return None
+    t = re.sub(r"\.(?:html?|php|aspx?)$", "", urllib.parse.unquote(seg[-1]))
+    t = re.sub(r"(?:^|[-_])\d{5,}(?=[-_]|$)", " ", t)
+    t = re.sub(r"[-_+]+", " ", t).strip()
+    t = re.sub(r"(?<=\w) s(?= )", "'s", t)  # 'renoir-s-the-umbrellas' -> "renoir's the umbrellas"
+    if len(t) < 8 or not re.search(r"[^\W\d_]{3}", t):
+        return None
+    return t[:1].upper() + t[1:]
+
+
+def _sitemap_locs(xml: bytes) -> list:
+    soup = BeautifulSoup(xml, "xml")
+    out = []
+    for node in soup.find_all(["sitemap", "url"]):
+        loc = node.find("loc")
+        if loc and loc.text.strip():
+            lm = node.find("lastmod")
+            out.append((node.name, loc.text.strip(), (lm.text.strip()[:10] if lm else None)))
+    return out
+
+
+def sitemap_items(f, site: str, limit: int = 60):
+    """News/press pages listed in the site's own sitemap with their lastmod: (items, sitemap url used).
+    For sites whose listing is rendered by script. Titles come from the URL slug (no page fetched)."""
+    base = site.rstrip("/")
+    maps = []
+    try:
+        rb = f.get(base + "/robots.txt", conditional=False)
+        maps = [ln.split(":", 1)[1].strip() for ln in rb.text.splitlines() if ln.lower().startswith("sitemap:")]
+    except Exception:  # robots already read by the fetcher; a missing file only means no advertised sitemap
+        pass
+    queue, used, items, resp = (maps or [base + "/sitemap.xml"])[:3], None, [], None
+    seen = 0
+    while queue and seen < 6:
+        url = queue.pop(0)
+        seen += 1
+        r = f.get(url, conditional=False)
+        locs = _sitemap_locs(r.content)
+        subs = [x for x in locs if x[0] == "sitemap"]
+        if subs:
+            newsy = [x for x in subs if NEWS_PATH.search("/" + x[1].rsplit("/", 1)[-1].replace("-", "/").replace("_", "/") + "/")
+                     or re.search(r"news|press|post|article|stor|magazine|blog|actualit|noticia|presse", x[1].rsplit("/", 1)[-1], re.I)]
+            pick = newsy or sorted(subs, key=lambda x: x[2] or "", reverse=True)[:2]
+            queue = [x[1] for x in pick[:3]] + queue
+            continue
+        got, slugs = [], {i["url"].rstrip("/").rsplit("/", 1)[-1] for i in items}
+        # English or language-less copies first, so the '/zh/', '/ko/' twins of one post are dropped as duplicates
+        locs.sort(key=lambda x: (not re.search(r"/en/", x[1]) and bool(re.search(r"/[a-z]{2}(?:-[a-z]{2})?/", x[1])), x[1]))
+        for _, loc, lastmod in locs:
+            path_s = urllib.parse.urlsplit(loc).path
+            if not lastmod or not NEWS_PATH.search(path_s + "/"):
+                continue
+            path = [x for x in path_s.split("/") if x]
+            if len(path) < 2:
+                continue  # the listing itself, not an item
+            slug = path[-1]
+            if slug in slugs:
+                continue
+            # lastmod is the last edit, not the posting: a date in the path wins, and an old post re-saved this
+            # year ('swedish-acquisitions-2021') is not news
+            m = re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})(?:/|$)", path_s) or re.search(r"(20\d{2})-(\d{2})-(\d{2})", path_s)
+            date = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else lastmod
+            years = [int(y) for y in re.findall(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)", slug)]
+            if years and max(years) < int(lastmod[:4]) - 1:
+                continue
+            title = _slug_title(loc)
+            if title:
+                slugs.add(slug)
+                got.append(dict(title=title, url=loc, date=date, from_lastmod=not m))
+        if got:
+            used, resp = used or url, resp or r
+            items += got
+    # a day on which many old posts were re-saved at once (site migration) says nothing about when they were posted
+    per_day = {}
+    for i in items:
+        if i.pop("from_lastmod"):
+            per_day[i["date"]] = per_day.get(i["date"], 0) + 1
+            i["bulk"] = True
+    items = [i for i in items if not (i.pop("bulk", False) and per_day[i["date"]] > 5)]
+    items.sort(key=lambda i: i["date"], reverse=True)
+    return items[:limit], used, resp
+
+
+PAGE_TITLE_SUFFIX = re.compile(r"\s+[|–—-]\s+[^|–—]{2,60}$")
+
+
+def page_meta(f, url: str):
+    """og:title (or <title> without the site name) and article:published_time of one post."""
+    r = f.get(url, conditional=False)
+    soup = BeautifulSoup(r.text, "lxml")
+    og = soup.find("meta", property="og:title")
+    title = clean_text(og["content"]) if og and og.get("content") else clean_text(soup.title.get_text(" ")) if soup.title else ""
+    for _ in range(2):  # 'Linked Lives | Stories | National Gallery'
+        m = PAGE_TITLE_SUFFIX.search(title)
+        if not m or len(m.group(0)) > 32 or m.start() < 8:
+            break
+        title = title[:m.start()]
+    pub = soup.find("meta", property="article:published_time")
+    date = (pub.get("content") or "")[:10] if pub else None
+    return (title[:220] or None), (date if date and re.match(r"20\d{2}-\d{2}-\d{2}$", date) else None)
 
 
 def load_sites() -> list:
@@ -143,11 +273,62 @@ SOURCES = [dict(
     st_collection_terms="institution's own public news/press listing; listing metadata only (title, date, URL), robots enforced",
     st_image_terms="images not stored; listing images are not collected",
     max_requests=30, notes=f"discovered from {s.get('parent')} ({s.get('found_via')}); work/dev/InstNews",
+    **({"extra_headers": {"User-Agent": BOT_UA}} if s.get("ua") == "bot" else {}),
 ) for s in _SITES.values()]
+
+
+def _store(ctx, site, items, resp):
+    ctx.count("fetched", len(items))
+    tomorrow = (dt.date.today() + dt.timedelta(days=1)).isoformat()
+    # Listings that print no dates (경기도미술관 notices, Getty news) are dated by the day a post first appeared on them.
+    # The first run is the baseline and stays undated: those posts were already there, nobody knows since when.
+    first_seen = None
+    if site.get("dating") == "first_seen":
+        have = {r[0]: (r[1], r[2]) for r in ctx.con.execute(
+            "SELECT canonical_url, published_at, type_basis FROM articles WHERE source_id=?", (ctx.source_id,))}
+        first_seen = (have, dt.date.today().isoformat()) if have else None
+    for it in items:
+        if it["date"] and it["date"] > tomorrow:
+            it["date"] = None  # a future date on a listing card is a show's closing date, not when it was posted
+        basis = f"official {site['method']} listing"
+        if not it["date"] and first_seen:
+            if it["url"] in first_seen[0]:  # a later run keeps the day the post was first seen
+                it["date"], basis = first_seen[0][it["url"]][0], first_seen[0][it["url"]][1] or basis
+            else:
+                it["date"], basis = first_seen[1], basis + "; date = first seen (listing shows none)"
+        ev = ctx.evidence(resp, locator=f"official news {site['method']}: {it['title'][:120]}", excerpt=it["date"])
+        db.upsert_article(ctx.con, ctx.stats, source_id=ctx.source_id, canonical_url=it["url"], title=it["title"],
+                          published_at=it["date"], publisher=site["name"], owner_group=site["name"],
+                          article_type="announcement", type_basis=basis, lang=site.get("lang"),
+                          excerpt=it.get("excerpt"))
+        ctx.count("parsed")
+    ctx.con.commit()
 
 
 def collect(ctx):
     site = _SITES[ctx.source_id]
+    if site["method"] == "sitemap":
+        items, used, resp = sitemap_items(ctx.fetcher, site["base"])
+        # slug titles are rough: read the real title of the few recent posts not yet stored (one page each, capped)
+        have = {r[0] for r in ctx.con.execute("SELECT canonical_url FROM articles WHERE source_id=?", (ctx.source_id,))}
+        recent = (dt.date.today() - dt.timedelta(days=45)).isoformat()
+        budget = 15
+        for it in items:
+            if budget <= 0 or it["url"] in have or it["date"] < recent:
+                continue
+            budget -= 1
+            try:
+                title, date = page_meta(ctx.fetcher, it["url"])
+            except Exception:  # a post that fails keeps its slug title; the listing is still the record
+                continue
+            if title and len(title) >= 6:
+                it["title"] = title
+            if date:
+                it["date"] = date
+        if resp is not None:
+            _store(ctx, site, items, resp)
+        ctx.note(f"official sitemap {used}; news/press URLs with lastmod, titles from URL slugs; metadata only")
+        return
     url, pages = site["url"], 1 if ctx.mode == "incremental" else 5
     for n in range(pages):
         resp = ctx.fetch(url)
@@ -157,18 +338,7 @@ def collect(ctx):
         else:
             items = [dict(it, excerpt=None) for it in extract_listing(resp.text, resp.url)]
             items = [it for it in items if it["date"]] if sum(1 for it in items if it["date"]) >= 3 else items
-        ctx.count("fetched", len(items))
-        tomorrow = (dt.date.today() + dt.timedelta(days=1)).isoformat()
-        for it in items:
-            if it["date"] and it["date"] > tomorrow:
-                it["date"] = None  # a future date on a listing card is a show's closing date, not when it was posted
-            ev = ctx.evidence(resp, locator=f"official news listing: {it['title'][:120]}", excerpt=it["date"])
-            db.upsert_article(ctx.con, ctx.stats, source_id=ctx.source_id, canonical_url=it["url"], title=it["title"],
-                              published_at=it["date"], publisher=site["name"], owner_group=site["name"],
-                              article_type="announcement", type_basis=f"official {site['method']} listing", lang=site.get("lang"),
-                              excerpt=it.get("excerpt"))
-            ctx.count("parsed")
-        ctx.con.commit()
+        _store(ctx, site, items, resp)
         if site["method"] == "feed" or ctx.mode == "incremental":
             break
         nxt = BeautifulSoup(resp.text, "lxml").select_one('a[rel="next"], link[rel="next"]')

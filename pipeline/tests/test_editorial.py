@@ -11,6 +11,13 @@ def h(date, title, kinds, key=None):
 
 
 class AwardWeightTests(unittest.TestCase):
+    def test_multiple_outlets_do_not_assert_independent_reporting(self):
+        criteria = ed.criteria_of(["전시 보도"], ASOF, 12, [])
+        reach = next(item for item in criteria if item["id"] == "reach")
+        self.assertEqual(reach["label"], "보도 노출 확산")
+        self.assertIn("독립성", reach["evidence"])
+        self.assertIn("미확인", reach["evidence"])
+
     def test_public_juried_award_with_followup_is_high(self):
         w = ed.award_weight(dict(organizer="홍성군", organizer_type="국공립 미술관·지자체", since=2012,
                                  selection="공모 162명 → 전문가 5명 심층 심사", rewards=["상금 2,000만원", "2027년 개인전"]), ASOF)
@@ -20,6 +27,26 @@ class AwardWeightTests(unittest.TestCase):
     def test_commercial_contest_is_excluded(self):
         w = ed.award_weight(dict(organizer="KPAM", organizer_type="상업 공모전·방송사", rewards=["부스전"]), ASOF)
         self.assertEqual(w["level"], "제외")
+
+    def test_listed_prize_is_graded_by_the_list(self):
+        w = ed.award_weight(dict(award="올해의 작가상 2026", organizer_type="국가기관"), ASOF)
+        self.assertEqual((w["tier"], w["level"], w["early"]), ("S", "높음", False))  # confirms a career, finds no one early
+        w = ed.award_weight(dict(award="제25회 송은미술대상"), ASOF)
+        self.assertEqual((w["tier"], w["early"]), ("A", True))
+
+    def test_most_specific_entry_wins_and_partial_awards_drop_a_grade(self):
+        self.assertEqual(ed.registry_entry("제27회 단원미술제")["name"], "단원미술제")
+        self.assertEqual(ed.registry_entry("제40회 경기미술대전")["tier"], "C")
+        self.assertEqual(ed.award_weight(dict(award="Deutsche Börse 사진상 2027 최종 후보"), ASOF)["tier"], "B")
+
+    def test_acronyms_match_whole_words_only(self):
+        self.assertEqual(ed.registry_entry("VOCA展 2027")["name"], "VOCA賞")
+        self.assertIsNone(ed.registry_entry("Vocal Arts Festival"))
+
+    def test_unlisted_prize_keeps_the_fact_score(self):
+        w = ed.award_weight(dict(award="제3회 안국미술상", organizer_type="민간 재단·기업"), ASOF)
+        self.assertIsNone(w["tier"])
+        self.assertTrue(w["reasons"][0].startswith("주최"))
 
 
 class AssessTests(unittest.TestCase):
@@ -47,10 +74,27 @@ class AssessTests(unittest.TestCase):
         self.assertTrue(c["homonym_risk"])
         self.assertNotEqual(c["status"], "편집 검토 후보")
 
+    def test_homonym_solo_show_is_not_a_career_pass(self):
+        hist = [h("2026-09-14", "배우 김아영 드라마 출연", [], None)] * 4 + [
+            h("2026-07-22", "강원갤러리 작가 김아영 개인전 '화이부동' 개막", ["solo"], "화이부동"),
+            h("2026-07-20", "김아영 개인전 《화이부동》 갤러리", ["solo"], "화이부동")]
+        c = ed.assess("김아영", dict(self.award, title="제38회 이중섭미술상"), hist, [], ASOF)
+        r02 = next(x for x in c["checks"] if x["rule"].startswith("R02"))
+        self.assertIsNone(r02["ok"])
+        self.assertIn("같은 이름", r02["detail"])
+
     def test_no_history_means_unknown_not_fail(self):
         c = ed.assess("窪田望", self.award, None, [], ASOF)
         r03 = next(x for x in c["checks"] if x["rule"].startswith("R03"))
         self.assertIsNone(r03["ok"])
+
+
+class SoWhatTests(unittest.TestCase):
+    def test_award_to_an_organisation_is_not_read_as_an_artist_award(self):
+        st = dict(lead=dict(title="롯데문화재단, '2026 메세나 대상' 수상…예술후원 공로 인정"), members=[], names=[])
+        self.assertIn("기관이 받은 상", ed.reader_so_what(st, {"award"}, "people"))
+        st = dict(lead=dict(title="김아영, 제38회 이중섭미술상 수상"), members=[], names=[])
+        self.assertNotIn("기관", ed.reader_so_what(st, {"award"}, "people"))
 
 
 class CriteriaTests(unittest.TestCase):

@@ -1,7 +1,11 @@
 import Link from "next/link";
-import { Masthead, TopBand, TrendingNow } from "./Top";
+import { Masthead } from "./Top";
 import { Art } from "./Art";
-import { Edition, Site, initials, period, splitLinks, swatch } from "@/lib/data";
+import { ArtistStories } from "./ArtistStories";
+import { Edition, Site, getPage, initials, period, splitLinks, swatch } from "@/lib/data";
+import { homeView } from "@/lib/dedupe";
+import { MarketBoard } from "./Market";
+import { herediumCoverage, isHeredium } from "@/lib/institution";
 
 function Rich({ text }: { text: string }) {
   return (
@@ -19,7 +23,7 @@ function Rich({ text }: { text: string }) {
   );
 }
 
-function SectionTitle({ kicker, title, aside }: { kicker?: string; title: string; aside?: string }) {
+export function SectionTitle({ kicker, title, aside }: { kicker?: string; title: string; aside?: string }) {
   return (
     <div className="section-title">
       {kicker && <span className="kicker">{kicker}</span>}
@@ -103,39 +107,101 @@ export function Official({ items }: { items: any[] }) {
   );
 }
 
-export function ArtistsInFocus({ artists }: { artists: any[] }) {
-  if (!artists?.length) return null;
+// The week's art stories across all editions and the international press, ranked by how far they travelled.
+export function WorldTop({ rows, compact, link }: { rows: any[]; compact?: boolean; link?: string }) {
+  if (!rows?.length) return null;
+  const list = compact ? rows.slice(0, 10) : rows;
   return (
-    <section id="artists">
-      <SectionTitle kicker="ARTISTS IN FOCUS" title="지금 주목받는 작가" />
-      <div className="artists">
-        {artists.slice(0, 9).map((a, i) => (
-          <div key={i} className="artist">
-            <div className="avatar" style={{ background: swatch(a.name) }}>
-              {initials(a.name)}
-            </div>
-            {a.story_url ? (
-              <a href={a.story_url} target="_blank" rel="noreferrer">
-                <b>{a.name}</b>
+    <section id="world" className="world">
+      <SectionTitle kicker="WORLD COVERAGE" title="이번 주 세계 미술계 화제" aside="보도 노출 현황 · 독립성·전문가 평가와 다름" />
+      <ol className="wd-list">
+        {list.map((r, i) => (
+          <li key={i}>
+            <span className="wd-n">{i + 1}</span>
+            <div>
+              <a href={r.url} target="_blank" rel="noreferrer" className="wd-t">
+                {r.title_ko || r.title}
               </a>
-            ) : (
-              <b>{a.name}</b>
-            )}
-            <span className="cats">
-              {(a.cats || []).map((c: string, j: number) => (
-                <span key={j} className="cat">
-                  {c}
-                </span>
-              ))}
-            </span>
-          </div>
+              <div className="wd-m">
+                {r.regions.join(" · ")} · {r.topic} · 매체 {r.n_outlets}곳 · {shortDate(r.date)}
+              </div>
+              {r.title_ko && r.title_ko !== r.title && <div className="wd-o fine">{r.title}</div>}
+              <Sources n={r.n_outlets} list={r.sources} label="보도 매체 보기" />
+            </div>
+          </li>
         ))}
-      </div>
+      </ol>
+      {compact && link && rows.length > list.length && (
+        <p className="fine">
+          <a href={link}>20위까지 보기 →</a>
+        </p>
+      )}
     </section>
   );
 }
 
-function Sources({ n, list, label }: { n: number; list: any[]; label: string }) {
+// The region's leading museums, galleries and venues: their own announcements and how often the press named them.
+export function InstitutionWatch({ rows, compact, link }: { rows: any[]; compact?: boolean; link?: string }) {
+  if (!rows?.length) return null;
+  const live = rows.filter((r) => r.n_official || r.n_press);
+  const list = compact ? live.slice(0, 8) : rows;
+  if (!list.length) return null;
+  const pick = (r: any) => r.official?.[0] || r.press?.[0];
+  return (
+    <section id="watch" className="watch">
+      <SectionTitle
+        kicker="INSTITUTION WATCH"
+        title="주요 미술관·갤러리, 지금 무슨 일이"
+        aside={`주요 기관 ${rows.length}곳 중 ${live.length}곳 소식 · 최근 2주`}
+      />
+      <div className="wt-grid">
+        {list.map((r, i) => {
+          const top = pick(r);
+          return (
+            <article key={i} className={`wt ${r.n_official || r.n_press ? "" : "quiet"}`}>
+              <div className="wt-h">
+                <span className="wt-kind">{r.kind}</span>
+                <a className="wt-name" href={r.site} target="_blank" rel="noreferrer">
+                  {r.name}
+                </a>
+              </div>
+              <div className="wt-n">
+                공식 {r.n_official} · 보도 {r.n_press}
+                {r.outlets > 1 ? ` (${r.outlets}개 매체)` : ""}
+                {!r.connected && <span className="wt-off"> · 공식 사이트 수집 불가, 보도로 추적</span>}
+              </div>
+              {top ? (
+                <a className="wt-t" href={top.url} target="_blank" rel="noreferrer">
+                  {top.title_ko || top.title}
+                  <span className="fine"> · {top.outlet && top.outlet !== r.name ? `${top.outlet} · ` : ""}{shortDate(top.date)}</span>
+                </a>
+              ) : (
+                <p className="wt-t fine">최근 2주 소식 없음</p>
+              )}
+              {!compact && (r.official?.length || 0) + (r.press?.length || 0) > 1 && (
+                <ul className="wt-more">
+                  {[...(r.official || []), ...(r.press || [])].filter((x: any) => x !== top).slice(0, 4).map((x: any, j: number) => (
+                    <li key={j}>
+                      <a href={x.url} target="_blank" rel="noreferrer">{x.title_ko || x.title}</a>
+                      <span className="fine"> · {x.outlet && x.outlet !== r.name ? `${x.outlet} · ` : ""}{shortDate(x.date)}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          );
+        })}
+      </div>
+      {compact && link && (
+        <p className="fine">
+          <a href={link}>주요 기관 {rows.length}곳 전체 보기 →</a>
+        </p>
+      )}
+    </section>
+  );
+}
+
+export function Sources({ n, list, label }: { n: number; list: any[]; label: string }) {
   if (!list?.length) return <span>{label}</span>;
   const more = Math.max(0, n - list.length);
   return (
@@ -147,17 +213,19 @@ function Sources({ n, list, label }: { n: number; list: any[]; label: string }) 
             <a href={s.url} target="_blank" rel="noreferrer">
               {s.outlet}
             </a>
-            {s.date && <span className="fine"> · {s.date}</span>}
+            {s.date && <span className="fine"> · 게시일 {s.date}</span>}
+            <span className="fine"> · {s.source_kind === "gallery" || s.source_kind === "museum" || s.source_kind === "official" ? "기관 공식 자료" : s.source_kind === "criticism" ? "비평" : s.source_kind === "media" ? "언론 보도" : "출처 유형 미분류"}</span>
             {s.title && <span className="fine"> · {s.title}</span>}
           </li>
         ))}
         {more > 0 && <li className="fine">외 {more}곳</li>}
       </ul>
+      <p className="fine">매체 수는 독립된 취재·평가의 수가 아닙니다. 동일 홍보자료 재배포 여부와 최종 사실 검토는 별도 확인이 필요합니다.</p>
     </details>
   );
 }
 
-function shortDate(d?: string) {
+export function shortDate(d?: string) {
   if (!d) return "";
   const [, m, day] = d.split("-");
   return `${Number(m)}.${Number(day)}`;
@@ -169,7 +237,7 @@ export function Briefing({ briefing }: { briefing: any }) {
     <section id="briefing" className="briefing">
       <SectionTitle
         kicker="TODAY'S INSIGHT"
-        title="오늘의 핵심"
+        title="이번 주 핵심"
         aside={briefing.judged_by === "editor" ? "편집자 브리핑 · 검수 전" : "이번 주 편집 메모 + 자동 판단"}
       />
       {briefing.insights?.length > 0 && (
@@ -193,9 +261,9 @@ export function Briefing({ briefing }: { briefing: any }) {
               <p>{m.lead || m.brief || m.summary}</p>
               {(m.why?.length > 0 || m.criteria?.length > 0) && (
               <div className="why">
-                <b>WHY</b>
+                <b>읽는 관점 · 편집 해석</b>
                 <ul>
-                  {m.why.map((w: string, j: number) => (
+                  {(m.why || []).map((w: string, j: number) => (
                     <li key={j}>{w}</li>
                   ))}
                 </ul>
@@ -206,7 +274,7 @@ export function Briefing({ briefing }: { briefing: any }) {
                         {c.label}
                       </span>
                     ))}
-                    {m.importance != null && <span className="chip dark">중요도 {m.importance}</span>}
+                    <span className="chip">전문가 검토 전</span>
                   </div>
                 )}
               </div>
@@ -328,7 +396,7 @@ export function Exhibitions({ ex }: { ex: any }) {
   );
 }
 
-function ExCard({ e }: { e: any }) {
+export function ExCard({ e }: { e: any }) {
   return (
     <article className="ex-card">
       <div className="ex-swatch" style={e.image ? { backgroundImage: `url(${e.image})`, backgroundSize: "cover", backgroundPosition: "center" } : { background: swatch(e.title) }}>
@@ -347,7 +415,7 @@ function ExCard({ e }: { e: any }) {
   );
 }
 
-function ExList({ title, rows }: { title: string; rows: any[] }) {
+export function ExList({ title, rows, limit = 8 }: { title: string; rows: any[]; limit?: number }) {
   return (
     <div className="ex-list">
       <h4>
@@ -355,7 +423,7 @@ function ExList({ title, rows }: { title: string; rows: any[] }) {
       </h4>
       {rows.length === 0 && <p className="fine">관찰 범위에서 없음(수집 공백일 수 있음)</p>}
       <ul>
-        {rows.slice(0, 8).map((e) => (
+        {rows.slice(0, limit).map((e) => (
           <li key={e.id}>
             <span className="when">{period(e.start, e.end)}</span>
             {e.url ? <a href={e.url} target="_blank" rel="noreferrer">{e.title}</a> : e.title}
@@ -405,30 +473,23 @@ export function GalleriesAndRookie({ galleries, rookie }: { galleries: any; rook
               <div>
                 <div className="meta">
                   <span className="tag red">{p.watch ? p.status : `참고 · ${p.status}`}</span>
-                  <span>상의 무게 {p.weight.level}</span>
+                  <span>자동 수집 후보 · 전문가 검토 전</span>
                 </div>
                 <b>{p.name}</b> <span className="fine">{p.genre || ""}</span>
-                <p>{p.award}</p>
-                {p.why && <p className="fine">왜: {p.why}</p>}
-                <div className="checks">
-                  {p.checks.map((c: any, j: number) => (
-                    <span key={j} className={`check ${c.ok === true ? "ok" : c.ok === false ? "no" : "un"}`} title={c.detail}>
-                      {CHECK_LABEL[c.rule.slice(0, 3)] || c.rule.slice(0, 3)}
-                    </span>
-                  ))}
-                </div>
+                <p className="rk-award">{p.award}</p>
+                <RookiePoints points={p.points} />
               </div>
             </article>
           ))}
         </div>
         {rookie.awards?.length > 0 && (
           <details className="awards">
-            <summary>이번 달 판단한 수상·선정 {rookie.awards.length}건 — 상의 무게</summary>
+            <summary>이번 달 수집한 수상·선정 {rookie.awards.length}건 — 원문 확인</summary>
             <table>
               <thead>
                 <tr>
                   <th>상</th>
-                  <th>무게</th>
+                  <th>검토 상태</th>
                   <th>트랙</th>
                   <th>수상자</th>
                 </tr>
@@ -437,11 +498,11 @@ export function GalleriesAndRookie({ galleries, rookie }: { galleries: any; rook
                 {rookie.awards.map((a: any, i: number) => (
                   <tr key={i}>
                     <td>{a.url ? <a href={a.url} target="_blank" rel="noreferrer">{a.award}</a> : a.award}</td>
-                    <td title={a.weight.reasons.join("\n")}>
-                      {a.weight.level} {a.weight.points}
+                    <td>
+                      전문가 기준 미확정
                     </td>
                     <td>{a.track}</td>
-                    <td>{a.winners.join(", ") || "명단 미확인"}</td>
+                    <td>{a.winners.join(", ") || "—"}</td>
                   </tr>
                 ))}
               </tbody>
@@ -456,16 +517,16 @@ export function GalleriesAndRookie({ galleries, rookie }: { galleries: any; rook
   );
 }
 
-const CHECK_LABEL: Record<string, string> = { R01: "공식 선정", R02: "초기 경력", R03: "독립 확인", R04: "반복 선정", R05: "후속 지원" };
-const CRIT_LABEL: Record<string, string> = { review: "리뷰", criticism: "비평", interview: "인터뷰" };
+export const CHECK_LABEL: Record<string, string> = { R01: "공식 선정", R02: "초기 경력", R03: "독립 확인", R04: "반복 선정", R05: "후속 지원" };
+export const CRIT_LABEL: Record<string, string> = { review: "리뷰", criticism: "비평", interview: "인터뷰" };
 
-export function CriticismAndFairs({ criticism, fairs }: { criticism: any[]; fairs: any[] }) {
+export function CriticismAndFairs({ criticism, fairs, limit = 10, critLink }: { criticism: any[]; fairs: any[]; limit?: number; critLink?: string }) {
   return (
     <div className="two-col" id="market">
       <section>
         <SectionTitle kicker="CRITICISM" title="이번 주 비평·리뷰" />
         <ul className="crit">
-          {criticism.map((c, i) => (
+          {criticism.slice(0, limit).map((c, i) => (
             <li key={i}>
               <span className="tag">{CRIT_LABEL[c.type] || c.type}</span>{" "}
               <a href={c.url} target="_blank" rel="noreferrer">
@@ -480,6 +541,11 @@ export function CriticismAndFairs({ criticism, fairs }: { criticism: any[]; fair
           ))}
           {!criticism.length && <li className="fine">이번 주 수집된 비평이 없습니다.</li>}
         </ul>
+        {critLink && (
+          <a className="more" href={critLink}>
+            비평 전체와 비평 매체 지도 →
+          </a>
+        )}
       </section>
       <section>
         <SectionTitle kicker="FAIRS & BIENNIALS" title="페어·비엔날레" aside="60일" />
@@ -529,20 +595,67 @@ export function Footer({ site }: { site: Site }) {
   );
 }
 
-export function FrontPage({ site, edition, page }: { site: Site; edition: Edition; page: any }) {
+export function RookiePoints({ points }: { points?: string[] }) {
+  if (!points?.length) return null;
+  return (
+    <ul className="rk-points">
+      {points.map((t, i) => (
+        <li key={i}>{t}</li>
+      ))}
+    </ul>
+  );
+}
+
+export function HerediumCoverage({ page }: { page: any }) {
+  const coverage = herediumCoverage(page);
+  return (
+    <section id="heredium">
+      <SectionTitle kicker="HEREDIUM" title="헤레디움 · 별도 기관 자료" aside="공식 안내와 외부 반응을 구분" />
+      <p className="fine">이 영역은 기관 확인용 고정 영역이며 전체 트렌드의 추천 순위가 아닙니다. 공식 발표는 일정 확인 자료이며 작품·전시에 대한 독립 평가가 아닙니다.</p>
+      <div className="two-col">
+        {([["공식 안내", coverage.official], ["외부 기사·비평·관람 반응", coverage.external]] as const).map(([title, rows]) => (
+          <div key={title}>
+            <h3>{title}</h3>
+            <ul className="crit">
+              {rows.map((row) => <li key={row.url}>
+                <span className="tag">{row.sourceKind}</span>{" "}
+                <a href={row.url} target="_blank" rel="noreferrer">{row.title}</a>
+                <p className="fine">게시일 {row.date || "자료 없음"} · {row.independence}</p>
+              </li>)}
+              {!rows.length && <li className="fine">현재 수집 범위에서 확인된 자료가 없습니다. 반응이 없다는 뜻은 아닙니다.</li>}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function FrontPage({ site, edition, page: full }: { site: Site; edition: Edition; page: any }) {
+  const page = homeView(full);
   return (
     <main>
-      <Masthead site={site} edition={edition} date={page.date} page={page} />
-      <TrendingNow items={page.top?.trending} />
-      <TopBand page={page} edition={edition} />
-      <EarlySignal items={page.early} />
-      <ArtistsInFocus artists={page.artists} />
+      <Masthead site={site} edition={edition} date={page.date} page={page} active="insight" />
+      <section className="section-page">
+        <h1 className="sp-title">이번 주 핵심</h1>
+        <p>ARTREND는 미술 전문가가 전시·작가·시장 정보를 근거와 함께 탐색하는 리서치 서비스입니다.</p>
+        <p className="fine">전시 조사 · 작가 발굴 · 공개 시장 정보 확인. 자동 수집·편집 자료는 전문가 검토 전이며 투자 판단이나 예술적 가치 평가가 아닙니다.</p>
+        <nav className="archive" aria-label="리서치 질문">
+          <Link href={`/${edition.slug}/artists`}>어떤 작가를 살펴볼까</Link>
+          <Link href={`/${edition.slug}/market`}>어떤 작품이 얼마에 거래됐나</Link>
+          <Link href={`/${edition.slug}/exhibitions`}>언제 어디서 전시를 볼까</Link>
+          <a href="#search">작가·기관·전시 검색</a>
+        </nav>
+      </section>
       <Briefing briefing={page.briefing} />
-      <Official items={page.official} />
-      <News stories={page.stories} topics={page.topics} />
-      <Exhibitions ex={page.exhibitions} />
-      <GalleriesAndRookie galleries={page.galleries} rookie={page.rookie} />
-      <CriticismAndFairs criticism={page.criticism} fairs={page.fairs} />
+      <WorldTop rows={(page.world || []).filter((row: any) => !isHeredium(row))} compact link={`/${edition.slug}/news#world`} />
+      <ArtistStories artists={page.artists} title="주목 작가 · 확인된 활동" />
+      <p className="more"><Link href={`/${edition.slug}/artists`}>작가별 근거·신진 후보·비평 보기 →</Link></p>
+      <MarketBoard m={page.market} compact link={`/${edition.slug}/market`} edition={edition.code} />
+      <EarlySignal items={(page.early || []).slice(0, 4)} />
+      <p className="more"><Link href={`/${edition.slug}/exhibitions`}>지역·도시·기간으로 전시와 일정 찾기 →</Link></p>
+      <p className="more"><Link href={`/${edition.slug}/news`}>전체 뉴스·공식 발표·기관 소식 보기 →</Link></p>
+      <HerediumCoverage page={edition.code === "KR" ? full : getPage("KR", page.date) || full} />
       <Archive site={site} edition={edition} date={page.date} />
       <Footer site={site} />
     </main>

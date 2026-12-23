@@ -48,5 +48,16 @@ class WorldArtNewsTests(unittest.TestCase):
         self.assertNotIn("news.google.com", " ".join(r["entry_url"] for r in gl_news.SOURCES))
 
 
+class EuropeanArtWordsTest(unittest.TestCase):
+    def test_newspaper_culture_items_in_five_languages(self):
+        from artrend_mag.sources.gl_news import art_match_world
+        self.assertEqual(art_match_world("Neue Ausstellung im Kunstmuseum Basel", []), "ausstellung")
+        self.assertEqual(art_match_world("El Prado presenta una exposición de Goya", []), "exposición")
+        self.assertEqual(art_match_world("Tentoonstelling in het Stedelijk", []), "tentoonstelling")
+        # one weak word alone ('Kunst' der Politik, 'arte' culinaria) is not enough
+        self.assertIsNone(art_match_world("Die Kunst des Regierens", []))
+        self.assertIsNone(art_match_world("Champions League final", []))
+
+
 if __name__ == "__main__":
     unittest.main()

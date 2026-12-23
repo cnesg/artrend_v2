@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "record_id": "kim-whanki-artist-key",
+      "action": "fill_artist_key",
+      "uid": "ar_artist_q10855929",
+      "expected": {
+        "name": "Whanki Kim",
+        "aliases_contains": ["Kim Whanki"],
+        "external_ids_contains": ["wikidata:Q10855929"],
+        "birth_year": 1913,
+        "artist_key": null
+      },
+      "artist_key": "kim whanki",
+      "protected": {
+        "uid": "ar_artist_2453201063d8",
+        "artist_key": "김환기"
+      },
+      "evidence": [
+        {
+          "source": "parent_verified_graph_query",
+          "uid": "ar_artist_q10855929",
+          "detail": "Exact UID returned name Whanki Kim, aliases ['Kim Whanki'], external_ids ['wikidata:Q10855929'], birth_year 1913, death_year NULL, artist_key NULL and match_status wikidata. Parent confirmed no existing owner of the exact key kim whanki. Only fill artist_key; do not merge or modify the separate Korean-name Artist."
+        }
+      ]
+    },
+    {
+      "record_id": "sothebys-new-york-house",
+      "action": "create_institution",
+      "properties": {
+        "name": "Sotheby's New York",
+        "kind": "auction_house",
+        "country": "US",
+        "region": "Americas",
+        "house_code": "Sotheby's New York",
+        "url": "https://www.sothebys.com/en/"
+      },
+      "protected": {
+        "uid": "ar_inst_house_1271b8e45da6",
+        "house_code": "Sotheby's London"
+      },
+      "evidence": [
+        {
+          "source": "parent_verified_public_sale_metadata",
+          "registry_record_id": "basquiat-sothebys-n09761-24",
+          "sale_id": "N09761",
+          "url": "https://www.sothebys.com/en/auctions/2017/contemporary-art-evening-auction-n09761.html",
+          "excerpt": "18 May 2017 • New York",
+          "checked_at": "2026-11-27T14:58:30+09:00",
+          "sha256": "2d09e1405b416a3cdfaff50ef97387ef4eb2a3ec46b3a56ff35aa4ac4000deb5"
+        },
+        {
+          "source": "parent_verified_public_sale_metadata",
+          "registry_record_id": "monet-sothebys-n10067-8",
+          "sale_id": "N10067",
+          "url": "https://www.sothebys.com/en/auctions/2019/impressionist-modern-art-evening-n10067.html",
+          "excerpt": "14 May 2019 • New York",
+          "checked_at": "2026-11-27T14:58:30+09:00",
+          "sha256": "f0baaa82c4533d678dc9d7b0708167c2800979ec0abbd09d81f830bbde847fd0"
+        }
+      ]
+    }
+  ]
+}

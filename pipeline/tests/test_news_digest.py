@@ -50,6 +50,17 @@ class StoryTests(unittest.TestCase):
         self.assertEqual(nd.topic_of(art(1, "Any title", "a", kind="review"))[0], "criticism")
         self.assertEqual(nd.topic_of(art(1, "날씨가 춥다", "a"))[0], "other")
 
+    def test_one_named_event_told_with_different_headlines_is_one_story(self):
+        rows = [art(1, "서울옥션, 1000점 '옥션쇼' 연다…연간 낙찰총액 1000억원 돌파 시동", "a.kr"),
+                art(2, "지하에선 판화 0원부터, 6층엔 김환기 푸른 점화…서울옥션 '2026 옥션쇼'", "b.kr"),
+                art(3, "김환기부터 국세청 압류품까지...서울옥션, 2주간 '옥션쇼'", "c.kr"),
+                art(4, "케이옥션, '옥션쇼' 아닌 정기 경매 개최", "d.kr"),
+                art(5, "서울시립미술관 '전시' 개막", "e.kr"), art(6, "제주 해녹마을 주민들 '전시' 했다…서울시립미술관 협력", "f.kr")]
+        groups = sorted(sorted(a["article_id"] for a in st) for st in nd.cluster(rows))
+        self.assertIn(["1", "2", "3"], groups)  # same quoted name + same organiser
+        self.assertIn(["4"], groups)  # the name alone, from another house, is not the same event
+        self.assertNotIn(["5", "6"], groups)  # a generic quoted word joins nothing
+
 
 if __name__ == "__main__":
     unittest.main()

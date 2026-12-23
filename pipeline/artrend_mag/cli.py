@@ -137,8 +137,10 @@ def cmd_vault(a):
 
 
 def cmd_web(a):
-    from . import web_export
+    from . import vault_web, web_export
     web_export.main(a.asof, a.days, a.out)
+    if not a.out:  # the vault mirrors the default export only
+        print(vault_web.write())
 
 
 def cmd_brief(a):

@@ -35,7 +35,14 @@ function RefreshIcon() {
   );
 }
 
-export function Masthead({ site, edition, date, page }: { site: Site; edition: Edition; date: string; page: any }) {
+export const SECTIONS: [string, string][] = [
+  ["insight", "이번 주 핵심"],
+  ["artists", "주목 작가"],
+  ["market", "시장·경매"],
+  ["exhibitions", "전시·일정"],
+];
+
+export function Masthead({ site, edition, date, page, active }: { site: Site; edition: Edition; date: string; page: any; active?: string }) {
   const { weekday, date: long } = longDate(date);
   const latest = date === site.asof;
   return (
@@ -61,9 +68,9 @@ export function Masthead({ site, edition, date, page }: { site: Site; edition: E
         </div>
         <Link href={`/${edition.slug}`} className="mh-logo">
           <span>.artrend</span>
-          <small>ART TREND MAGAZINE</small>
+          <small>ART RESEARCH · 근거로 읽는 미술</small>
         </Link>
-        <nav className="mh-ed" aria-label="에디션">
+        <nav className="mh-ed" aria-label="지역 선택">
           {site.editions.map((e) => (
             <Link key={e.code} href={`/${e.slug}`} className={e.code === edition.code ? "on" : ""} title={e.ko}>
               {SHORT[e.code] || e.code}
@@ -80,21 +87,21 @@ export function Masthead({ site, edition, date, page }: { site: Site; edition: E
           <div>
             <Link href="/logic">판단 기준</Link>
             <Link href="/rookie">루키 관찰 명단</Link>
-            <a href="#archive">지난 호</a>
+            <Link href="/catalog">작가·작품·기관 도서관</Link>
+            <Link href={`/${edition.slug}/news`}>전체 뉴스·기관 소식</Link>
+            <Link href={`/${edition.slug}/galleries`}>갤러리 소식</Link>
+            <Link href={`/${edition.slug}/criticism`}>비평·리뷰</Link>
+            <Link href={`/${edition.slug}#archive`}>지난 호</Link>
+            <Link href="/shorts">Shorts 영상</Link>
+            <Link href="/cardnews">카드뉴스</Link>
           </div>
         </details>
-        <a href="#briefing" className="on">
-          Insight
-        </a>
-        <a href="#news">News</a>
-        <a href="#exhibitions">Exhibitions</a>
-        <a href="#artists">Artists</a>
-        <a href="#galleries">Galleries</a>
-        <a href="#rookie">Rookie</a>
-        <a href="#market">Market</a>
-        <Link href="/logic" className="mh-logic">
-          판단 기준
-        </Link>
+        {SECTIONS.map(([key, label]) => (
+          <Link key={key} href={key === "insight" ? `/${edition.slug}` : `/${edition.slug}/${key}`} className={active === key || (key === "artists" && active === "rookie") ? "on" : ""}>
+            {label}
+          </Link>
+        ))}
+        <a href="#search" className="mh-logic">통합 검색</a>
       </nav>
       {!latest && (
         <div className="archive-note">
@@ -137,9 +144,13 @@ function Keywords({ list }: { list: any[] }) {
       <div className="hot-chips">
         {list.map((k) => (
           <details key={k.label} className={`kw kind-${k.kind}`}>
-            <summary>{k.label}</summary>
+            <summary title={k.why?.[1]}>
+              {k.label}
+              {k.why && <small className="kw-short">{k.why[0] === k.label ? "" : k.why[0]}</small>}
+            </summary>
             <div className="kw-pop">
               <b>{k.label}</b>
+              {k.why && <span className="kw-why">{k.why[1]}</span>}
               <span className="kw-note">{k.note}</span>
               {k.examples?.length > 0 && (
                 <ul>
@@ -183,16 +194,16 @@ function SideCard({ card, tone, href }: { card: any; tone: "rookie" | "gallery";
   );
 }
 
-function TrendingArtists({ artists }: { artists: any[] }) {
+function TrendingArtists({ artists, slug }: { artists: any[]; slug: string }) {
   const list = (artists || []).slice(0, 4);
   if (!list.length) return <aside className="ta" />;
   const [first, ...rest] = list;
-  const kicker = (a: any) => [...(a.cats || []), a.where].filter(Boolean).join(" · ");
+  const kicker = (a: any) => (a.why ? a.why[0] : [...(a.cats || []), a.where].filter(Boolean).join(" · "));
   return (
     <aside className="ta">
       <div className="ta-head">TRENDING ARTISTS</div>
-      <a className="ta-first" href={first.story_url || "#artists"} target={first.story_url ? "_blank" : undefined} rel="noreferrer">
-        <Art seed={first.name} variant="bar" className="ta-art" />
+      <a className="ta-first" href="#artist-0">
+        <Art seed={first.name} variant="bar" className="ta-art" src={first.image} />
         <div className="ta-over">
           <span>{kicker(first)}</span>
           <b>{first.name}</b>
@@ -204,20 +215,14 @@ function TrendingArtists({ artists }: { artists: any[] }) {
             <span className="ta-n">{i + 2}</span>
             <div>
               <span className="ta-cat">{kicker(a)}</span>
-              {a.story_url ? (
-                <a href={a.story_url} target="_blank" rel="noreferrer">
-                  {a.name}
-                </a>
-              ) : (
-                <b>{a.name}</b>
-              )}
+              <a href={`#artist-${i + 1}`}>{a.name}</a>
             </div>
           </li>
         ))}
       </ol>
-      <a href="#artists" className="ta-all">
+      <Link href={`/${slug}/artists`} className="ta-all">
         See all artists ›
-      </a>
+      </Link>
     </aside>
   );
 }
@@ -231,11 +236,11 @@ export function TopBand({ page, edition }: { page: any; edition: Edition }) {
         <Keywords list={page.keywords || []} />
         <div className="band-grid">
           <div className="band-left">
-            <SideCard card={top.rookie} tone="rookie" href="#rookie" />
-            <SideCard card={top.gallery} tone="gallery" href="#galleries" />
+            <SideCard card={top.rookie} tone="rookie" href={`/${edition.slug}/rookie`} />
+            <SideCard card={top.gallery} tone="gallery" href={`/${edition.slug}/galleries`} />
           </div>
           <HeroCarousel heads={heads} label={`TODAY'S INSIGHT · ${edition.en.toUpperCase()}`} date={page.date.replace(/-/g, ".")} />
-          <TrendingArtists artists={page.artists} />
+          <TrendingArtists artists={page.artists} slug={edition.slug} />
         </div>
         <p className="band-fine">
           헤드라인과 키워드는 전시·수상·비평·뉴스 데이터를 규칙으로 읽은 자동 판단입니다. 키워드는 지난 4주보다 이번 주에 뚜렷이 늘어난 미술 주제·행사·작가만

@@ -33,6 +33,47 @@ class SlotTests(unittest.TestCase):
         self.assertEqual(buzz.route(["대구미술관, 프랑스 현대미술가 '스테판 티데' 국내 첫 개인전"]), "KR")
 
 
+class NameTests(unittest.TestCase):
+    def test_headline_final_predicate_is_not_a_name(self):
+        got = buzz.name_candidates(["롯데문화재단 '메세나대상' 대상 수상…예술생태계 공로 인정", "신작 전시에 김지혜 작가"])
+        self.assertNotIn("인정", got)
+        self.assertIn("김지혜", got)
+
+
+class QuotedSubjectTests(unittest.TestCase):
+    def head(self, titles):
+        a = buzz.analyse(dict(members=[dict(title=x) for x in titles]), {}, [])
+        return a and buzz.compose(a, 3)["title"]
+
+    def test_quoted_hook_word_is_not_the_subject(self):
+        self.assertEqual(self.head(["규모 줄이고, 깊이 더한 광주비엔날레 '폐막'", "72일간 44만명 다녀갔다… 광주비엔날레 '폐막...'"]),
+                         "광주비엔날레, 44만 명이 찾았다")
+
+    def test_quoted_hook_phrase_is_not_the_subject(self):
+        self.assertIsNone(self.head(["비엔날레 '15만명 관람 역대 최다'"]))
+
+    def test_quoted_title_keeps_its_owner(self):
+        self.assertEqual(self.head(["고흐 '꽃피는 밤나무' 2500억원에 낙찰…역대 경매 최고가 경신",
+                                    "고흐의 '꽃피는 밤나무' 3분 만에 낙찰... 2,530억 원 '역대 최고가'"]),
+                         "고흐 ‘꽃피는 밤나무’, 2500억원에 낙찰, 경매 최고가")
+        self.assertEqual(self.head(["고흐의 '꽃피는 밤나무' 3분 만에 낙찰... 2,530억 원 '역대 최고가'", "고흐 작품, 2500억원에 낙찰…역대 경매 최고가"])[:2], "고흐")
+        self.assertTrue(self.head(["창원조각비엔날레 '공명장' 폐막…누적 관람객 11만명"]).startswith("창원조각비엔날레 ‘공명장’"))
+
+
+class LatinNameTests(unittest.TestCase):
+    def test_title_case_words_are_not_names(self):
+        got = buzz.name_candidates(["Van Gogh Painting Sets Auction Record", "Van Gogh’s record-breaking ‘Blossoming Chestnut Trees’",
+                                    "What New York Buyers Want", "Marina Abramović: The Life"])
+        self.assertIn("Van Gogh", got)
+        self.assertIn("Marina Abramović", got)
+        for junk in ("Van Gogh Painting", "What New York", "New York", "Buyers Want", "Blossoming Chestnut Trees"):
+            self.assertNotIn(junk, got)
+
+    def test_prize_quote_merges_with_the_event(self):
+        a = buzz.analyse(dict(members=[dict(title="수성국제비엔날레로 '2026 아시아도시경관상' 수상…12만 명 관람")]), {}, [])
+        self.assertEqual(buzz.compose(a, 3)["title"], "수성국제비엔날레, 12만 명이 찾았다")
+
+
 class HeadlineTests(unittest.TestCase):
     def test_named_first_with_descriptor_and_venue(self):
         st = story(["대구미술관, 프랑스 현대미술가 '스테판 티데' 국내 첫 개인전 개최", "스테판 티데 국내 첫 개인전"], ["o1", "o2"])

@@ -455,7 +455,7 @@ class LocalTranslationBackend:
 
     def model_version_for(self, source_lang: str) -> Optional[str]:
         if source_lang == "en":
-            return OPUS_MODEL_VERSION
+            return "{};{}".format(OPUS_MODEL_VERSION, PIVOT_PREP_VERSION)
         if self._pivots is None:
             return None
         pivot_version = self._pivots.model_version_for(source_lang)
@@ -476,7 +476,7 @@ class LocalTranslationBackend:
         if target_lang != TARGET_LANG:
             raise ValueError("Local translation backend only supports Korean output")
         if source_lang == "en":
-            return self._korean.translate_many(texts)
+            return self._korean.translate_many([ko_polish.prepare_en(t) for t in texts])
         if self._pivots is None or self._pivots.model_version_for(source_lang) is None:
             return [
                 BackendUnavailable(
@@ -520,7 +520,7 @@ class LocalTranslationBackend:
         for index, result in enumerate(outputs):
             if isinstance(result, Exception):
                 continue
-            english.append(result)
+            english.append(ko_polish.prepare_en(result))
             valid_indices.append(index)
         if english:
             try:
@@ -539,7 +539,8 @@ class LocalTranslationBackend:
         return outputs
 
 
-PIVOT_PREP_VERSION = "segmented-pivot-v1"
+# v2 (2026-11-23): English auction jargon made plain before the Korean model; Japanese artist and house names
+PIVOT_PREP_VERSION = "segmented-pivot-v2"
 
 
 def normalize_language(value: Optional[str]) -> Optional[str]:
@@ -600,6 +601,30 @@ def _get_lingua_detector():
     return _LINGUA_DETECTOR
 
 
+# Short English headlines ('Huguette Caland: A Life in a Few Lines') leave Lingua under its confidence bar.
+# Plain-ASCII text with at least two English function words, and clearly more than any neighbouring language, is English.
+_FUNCTION_WORDS = {
+    "en": {"the", "of", "and", "in", "a", "an", "with", "for", "at", "on", "to", "is", "are", "who", "this", "from", "by", "how",
+           "why", "what", "her", "his", "its", "their", "our", "your", "into", "about", "after", "new", "year", "it", "be", "was"},
+    "fr": {"le", "la", "les", "des", "du", "et", "en", "un", "une", "au", "aux", "dans", "pour", "sur", "est", "avec"},
+    "de": {"der", "die", "das", "und", "ein", "eine", "mit", "im", "zu", "von", "ist", "den", "dem", "auf"},
+    "es": {"el", "los", "las", "y", "del", "con", "por", "para", "una", "es", "al"},
+    "it": {"il", "lo", "gli", "di", "e", "della", "con", "per", "una", "nel", "che"},
+    "nl": {"het", "een", "van", "en", "op", "voor", "met", "zijn"},
+    "da": {"og", "af", "til", "med", "det", "den", "du", "er", "på", "for"},
+}
+FUNCTION_WORD_VERSION = "function-words-en-v1"
+
+
+def _english_by_function_words(text: str, tokens: List[str]) -> bool:
+    if any(ord(c) > 127 for c in text if c.isalpha()):
+        return False
+    words = [t.casefold() for t in tokens]
+    hits = {lang: sum(w in vocab for w in words) for lang, vocab in _FUNCTION_WORDS.items()}
+    other = max(v for k, v in hits.items() if k != "en")
+    return hits["en"] >= 2 and hits["en"] >= other + 2
+
+
 def detect_language(text: str, declared_lang: Optional[str] = None) -> LanguageDecision:
     """Use explicit tags/scripts first and high-confidence offline Lingua results."""
     declared = normalize_language(declared_lang)
@@ -648,6 +673,8 @@ def detect_language(text: str, declared_lang: Optional[str] = None) -> LanguageD
     except Exception:
         return LanguageDecision(None, "lingua:error", None, None)
     if confidence < LINGUA_MIN_CONFIDENCE or margin < LINGUA_MIN_MARGIN:
+        if _english_by_function_words(text, tokens):
+            return LanguageDecision("en", FUNCTION_WORD_VERSION, confidence, margin)
         return LanguageDecision(None, "lingua:low-confidence", confidence, margin)
     if code is None:
         return LanguageDecision(None, "lingua:unsupported-code", confidence, margin)
@@ -703,7 +730,7 @@ def _source_tables_present(con: sqlite3.Connection) -> None:
 
 def _planned_model_version(source_lang: Optional[str]) -> Optional[str]:
     if source_lang == "en":
-        return OPUS_MODEL_VERSION
+        return "{};{}".format(OPUS_MODEL_VERSION, PIVOT_PREP_VERSION)
     if source_lang in SUPPORTED_LANGUAGES:
         return "argos-{}-en={};{};{}".format(
             source_lang,

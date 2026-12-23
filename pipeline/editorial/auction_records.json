@@ -1,0 +1,623 @@
+{
+ "version": 1,
+ "records": [
+  {
+   "record_id": "hockney-christies-15974-9c",
+   "house": "Christie's",
+   "sale_id": "15974",
+   "lot_number": "9C",
+   "sale_name": "Post-War and Contemporary Art Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2018-11-15",
+   "artist_raw": "David Hockney",
+   "artist_key": "david hockney",
+   "title": "Portrait of an Artist (Pool with Two Figures)",
+   "medium": "acrylic on canvas",
+   "currency": "USD",
+   "price_native": 90312500,
+   "price_basis": "hammer_plus_premium",
+   "url": "https://www.christies.com/en/lot/lot-6171867",
+   "verified_at": "2026-11-27T09:52:54+09:00",
+   "evidence": [
+    {
+     "url": "https://press.christies.com/results-post-war-and-contemporary-evening-sale-totals-3576-million-led-by-david-hockney/",
+     "checked_at": "2026-11-27T09:52:54+09:00",
+     "excerpt": "David Hockney’s Portrait of an Artist (Pool with Two Figures), painted in 1972, realizes $90,312,500 — a world record price for a living artist",
+     "sha256": "8eb0db15a0aab3a69aa3a5fccfbc229d2d071310e093cb9d73901b470f9f322d"
+    },
+    {
+     "url": "https://www.christies.com/en/lot/lot-6171867",
+     "checked_at": "2026-11-27T09:52:54+09:00",
+     "excerpt": "Lot 9 C",
+     "sha256": "d55f92a3895678f744297d6fa12ef6b5b02400ee98d0c278af4eb384e25fe37a"
+    },
+    {
+     "url": "https://www.christies.com/presscenter/pdf/9218/Top%20Ten%20Price%20List%20Records_PWC%20Eve_15974_9218_1.pdf",
+     "checked_at": "2026-11-27T09:52:54+09:00",
+     "excerpt": "All sold prices include buyer’s premium.",
+     "sha256": "c5fbd74c31aba33c4a32e393ae8ea9ac28df1d8bb5222aa1814c0a86fcdfabe0"
+    }
+   ],
+   "record_scope": "documented_historical_result",
+   "reported_usd": 90312500,
+   "notes": "공식 로트와 2018-11-15 결과 발표에서 작품·금액 확인. sale 15974/lot 9C와 수수료 포함 기준은 공식 결과 PDF의 검색 색인 발췌로 교차 확인했다. PDF 직접 다운로드는 실패하여 보관하지 않았다. sha256은 발췌문 UTF-8 해시이며 전체 페이지 해시가 아니다. 1972년 제작. 당시 생존 작가 경매 기록이라는 발표이며 현재 세계 최고가나 전체 수집 완료를 보장하지 않는다. 해머가를 별도 낙찰로 중복 저장하지 않는다."
+  },
+  {
+   "record_id": "hockney-sothebys-l20020-16",
+   "house": "Sotheby's London",
+   "sale_id": "L20020",
+   "lot_number": "16",
+   "sale_name": "Contemporary Art Evening Auction",
+   "location": "London, United Kingdom",
+   "sale_date": "2020-02-11",
+   "artist_raw": "David Hockney",
+   "artist_key": "david hockney",
+   "title": "The Splash",
+   "medium": null,
+   "currency": "GBP",
+   "price_native": 23117000,
+   "price_basis": "hammer_plus_premium",
+   "url": "https://www.sothebys.com/en/articles/david-hockney-makes-a-splash-at-sothebys-contemporary-art-evening-auction",
+   "verified_at": "2026-11-27T09:52:54+09:00",
+   "evidence": [
+    {
+     "url": "https://www.sothebys.com/en/articles/david-hockney-makes-a-splash-at-sothebys-contemporary-art-evening-auction",
+     "checked_at": "2026-11-27T09:52:54+09:00",
+     "excerpt": "David Hockney, The Splash, Sold for £23,117,000",
+     "sha256": "8885d69d7cd1871ec31b9871c7171944a567a735c174234019903fb4d5ef0bed"
+    },
+    {
+     "url": "https://www.sothebys.com/en/press/Sothebys-Contemporary-Art-Evening-Auction-Totals-%C2%A392.5-million-in-London",
+     "checked_at": "2026-11-27T09:52:54+09:00",
+     "excerpt": "The sale was led by DAVID HOCKNEY’S breathtaking The Splash, which sold for £23,117,000/ $29,820,930 / €27,509,230 (est. £20-30 million)",
+     "sha256": "099daf74276c94ff4b7cec23b927faf7cff362dd3576d8bcdf435241a6857ed9"
+    },
+    {
+     "url": "https://www.sothebys.com/en/press/Sothebys-Contemporary-Art-Evening-Auction-Totals-%C2%A392.5-million-in-London",
+     "checked_at": "2026-11-27T09:52:54+09:00",
+     "excerpt": "Prices achieved include the hammer price plus buyer's premium and overhead premium and are net of any fees paid to the purchaser where the purchaser provided an irrevocable bid.",
+     "sha256": "b0263b2b32cfbeaaae3d5391fff0a455c4fc308359ca5e96836cc38843dc4677"
+    }
+   ],
+   "record_scope": "documented_historical_result",
+   "reported_usd": 29820930,
+   "notes": "공개 결과 기사 본문의 lot.16 링크와 l20020 판매 링크로 신원 확인. URL 경로의 2019는 경매일이 아니며 본문에 명시된 2020-02-11을 사용한다. 1966년 제작. 공식 발표의 USD 29,820,930은 reported_usd로만 보존하고 분석용 USD는 실제 ECB 환율로 별도 계산한다. 2006년 £2.9m 거래 언급은 이 작품 The Splash에 관한 것으로 Pool with Two Figures에 옮기지 않는다. sha256은 발췌문 해시다. 로그인 결과 페이지·이미지·본문 전체는 수집하지 않았다."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "3739",
+   "lot_number": "8A",
+   "sale_name": "Looking Forward to the Past Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2015-05-11",
+   "artist_raw": "Pablo Picasso",
+   "artist_key": "pablo picasso",
+   "title": "Les femmes d'Alger (Version 'O')",
+   "medium": "oil on canvas",
+   "currency": "USD",
+   "price_native": 179365000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 179365000,
+   "record_scope": "documented_historical_result",
+   "record_id": "picasso-christies-3739-8a",
+   "url": "https://www.christies.com/en/lot/lot-5895962",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-5895962",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Lot 8 A",
+     "sha256": "b431849f18bacad386cbe84278d3a6a8119eb368db8a3dce447a19dd1b379dea"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "New York, 11 May 2015, Sale #3739",
+     "sha256": "350e1e614994ce903d838be018f4f40e1f497ec5b909596311c4156698d62dc4"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Pablo Picasso (1881-1973), Les femmes d'Alger (Version 'O'), oil on canvas, painted on 14 February 1955.",
+     "sha256": "b83cda1e82bb4cdb3148a8531d4c634b8ef62f066630add74caec4f50859f51d"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "$179,365,000",
+     "sha256": "8210d6fe139d3fee1de664b10ded24baef9d50e8d2733bfa6ec4aa23f52fedd2"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "All sold prices include buyer’s premium",
+     "sha256": "e79bf6a63e67a001970f64b027c831bfd1f2bdaaaca0afe13e306a1ee34ad408"
+    }
+   ],
+   "notes": "Catalog explicitly displays Lot 8 A; the contemporaneous results table uses 8. Sale 3739, title, artist, date and result establish the same event. Keep the press shorthand discrepancy in notes; do not insert both lot 8 and lot 8A. The catalog also mentions a separate 1997 sale in provenance, which is not this event. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "3739",
+   "lot_number": "29A",
+   "sale_name": "Looking Forward to the Past Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2015-05-11",
+   "artist_raw": "Alberto Giacometti",
+   "artist_key": "alberto giacometti",
+   "title": "L'homme au doigt",
+   "medium": "bronze with patina and hand-painted by the artist",
+   "currency": "USD",
+   "price_native": 141285000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 141285000,
+   "record_scope": "documented_historical_result",
+   "record_id": "giacometti-christies-3739-29a",
+   "url": "https://www.christies.com/en/lot/lot-5895983",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-5895983",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Lot 29 A",
+     "sha256": "7b8c63bf2a4dcbb90a66d5d7d5e444fb4e1ce3288281beeddceaf4aa290db5ee"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "New York, 11 May 2015, Sale #3739",
+     "sha256": "350e1e614994ce903d838be018f4f40e1f497ec5b909596311c4156698d62dc4"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Alberto Giacometti (1901-1966), L'homme au doigt, bronze with patina and hand-painted by the artist, conceived in 1947.",
+     "sha256": "48bded66ac99ceeccef5ebba00737824ef64ce997757ee5c36210771e5b1f17d"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "$141,285,000",
+     "sha256": "2ddffe3b9abf936893953458032acda44eca4b16b79d456a505273f370154bb1"
+    },
+    {
+     "url": "https://press.christies.com/results-looking-forward-to-the-past-evening-sale",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "All sold prices include buyer’s premium",
+     "sha256": "e79bf6a63e67a001970f64b027c831bfd1f2bdaaaca0afe13e306a1ee34ad408"
+    }
+   ],
+   "notes": "Current catalog displays Lot 29 A; press results abbreviate it as 29. The catalog identifies the specific bronze as signed and numbered 'A Giacometti 6/6'; do not conflate other casts or the separate L'homme qui marche sales. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "2791",
+   "lot_number": "8A",
+   "sale_name": "Post-War & Contemporary Art Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2013-11-12",
+   "artist_raw": "Francis Bacon",
+   "artist_key": "francis bacon",
+   "title": "Three Studies of Lucian Freud",
+   "medium": "oil on canvas, in 3 parts",
+   "currency": "USD",
+   "price_native": 142405000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 142405000,
+   "record_scope": "documented_historical_result",
+   "record_id": "bacon-christies-2791-8a",
+   "url": "https://www.christies.com/en/lot/lot-5755778",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-5755778",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Lot 8 A",
+     "sha256": "b431849f18bacad386cbe84278d3a6a8119eb368db8a3dce447a19dd1b379dea"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "New York, 12 November 2013, Sale #2791",
+     "sha256": "02098b0daa24c3d21ccb5464b4aba4a7ff1f36fdd3bb566415047dc345d0c5f5"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Francis Bacon, Three Studies Of Lucian Freud, oil on canvas, in 3 parts, painted in 1969.",
+     "sha256": "c4f5956cb656e75f109eb8905c3ad8cf9502afa50df185b54e316197af44773c"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "$142,405,000",
+     "sha256": "5151aa514f771992ac223968473ca998a13c13a121e35b4ad140468a420dd259"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "All sold prices include buyer’s premium",
+     "sha256": "e79bf6a63e67a001970f64b027c831bfd1f2bdaaaca0afe13e306a1ee34ad408"
+    }
+   ],
+   "notes": "Press lot 8A and catalog Lot 8 A agree. The triptych is one auction lot, not three result records. A broad harvested-title search found a Takashi Murakami homage containing this title, not a Bacon event. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "2557",
+   "lot_number": "20",
+   "sale_name": "Post-War and Contemporary Art Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2012-05-08",
+   "artist_raw": "Mark Rothko",
+   "artist_key": "mark rothko",
+   "title": "Orange, Red, Yellow",
+   "medium": "oil on canvas",
+   "currency": "USD",
+   "price_native": 86882500,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 86882500,
+   "record_scope": "documented_historical_result",
+   "record_id": "rothko-christies-2557-20",
+   "url": "https://www.christies.com/en/lot/lot-5559196",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-5559196",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"SaleNumber\":\"2557\",\"LotNumber\":\"20\",\"LotSuffix\":\"\",\"Currency\":\"USD\"",
+     "sha256": "51cc3afcd9bd4ddf9210f17b4c56d22339fe22b11c017875d2ce8e43caa1f624"
+    },
+    {
+     "url": "https://www.christies.com/en/lot/lot-5559196",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"price_realised\":86882500.0,\"price_realised_txt\":\"USD 86,882,500\"",
+     "sha256": "e87e52ef83f3b42f75c2ce42fc74ddeafbd934b0facaf349adc59cd5b701959e"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/94a2012c7a7d0f646883cd1c5a85d71d.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Sold for: $86,882,500",
+     "sha256": "939b57d1ec60373fec6198b9156708d5ca0ed3400b484479776c7a568dada1ad"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/94a2012c7a7d0f646883cd1c5a85d71d.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Post-War and Contemporary Art Evening Sale New York – Tuesday, May 8, 2012",
+     "sha256": "016e623befc62282981c39fb4e918e65cc8543a90141ff09e72e358cd47f2dfd"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/94a2012c7a7d0f646883cd1c5a85d71d.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Sales totals are hammer price plus buyer’s premium and do not reflect costs, financing fees or application of buyer’s or seller’s credits.",
+     "sha256": "75b1713ff508276e23b3912a746b1c80370456489a7138870d53ab72e3172deb"
+    }
+   ],
+   "notes": "Catalog HTML explicitly supplies sale number 2557, lot 20, USD 86,882,500 and the 2012 sale start date. The accessible October 2013 official press PDF's Note to editors independently identifies this earlier sale and its exact price/date; do not mistake that PDF's main November 2013 offering for the 2012 event. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "15618",
+   "lot_number": "17",
+   "sale_name": "20th Century & Contemporary Art Evening Sale",
+   "location": "Hong Kong",
+   "sale_date": "2019-11-23",
+   "artist_raw": "Kim Whan-Ki",
+   "artist_key": "kim whanki",
+   "title": "05-IV-71 #200 (Universe)",
+   "medium": "oil on cotton (diptych)",
+   "currency": "HKD",
+   "price_native": 101955000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 13095602,
+   "record_scope": "documented_historical_result",
+   "record_id": "kim-whanki-christies-15618-17",
+   "url": "https://www.christies.com/en/lot/lot-6242546",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-6242546",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"SaleNumber\":\"15618\",\"LotNumber\":\"17\",\"LotSuffix\":\"\",\"Currency\":\"HKD\"",
+     "sha256": "452ace2c1013a6d8e03260377f9e231ea0a7f6b28407d4ddc38f305c4ab0dd5f"
+    },
+    {
+     "url": "https://www.christies.com/en/lot/lot-6242546",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"title_txt\":\"20th Century & Contemporary Art Evening Sale\",\"start_date\":\"2019-11-23T09:30Z\"",
+     "sha256": "7acf9e7cb43e8f219cb1f0f443b9425ada4007fff875e890829e076d8428983a"
+    },
+    {
+     "url": "https://press.christies.com/resultsnbsp-evening-sale-series-results-hk1062602500-us136485872highest-ever-total-achieved-at-christies-hong-kong/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "KIM WHAN-KI: 05-IV-71 #200 (Universe); price realised HK$101,955,000 / US$13,095,602",
+     "sha256": "04b64b6a734754b0329fe7b261cebfc170587b6f233c9e202b6e4ee108fba996"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/2ec593f3e1781a6705f25cdb4435aa3b.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Sales totals are hammer price plus buyer’s premium and are reported net of applicable fees.",
+     "sha256": "357ae97a952e8b66bd67dc31c963e1452d985dbaf9c9042f594ac8128ab33ac9"
+    }
+   ],
+   "notes": "The official raw catalog explicitly distinguishes sale_number 15618 from web sale_id 27461. Keep HKD 101,955,000 as native price; US$13,095,602 is an official reported equivalent, not a guessed or analytical FX conversion. The two panels form one lot. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "16718",
+   "lot_number": "10",
+   "sale_name": "Rockefeller: 19th and 20th Century Art Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2018-05-08",
+   "artist_raw": "Claude Monet",
+   "artist_key": "claude monet",
+   "title": "Nymphéas en fleur",
+   "medium": "oil on canvas",
+   "currency": "USD",
+   "price_native": 84687500,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 84687500,
+   "record_scope": "documented_historical_result",
+   "record_id": "monet-christies-16718-10",
+   "url": "https://www.christies.com/en/lot/lot-6134208",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-6134208",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Lot 10",
+     "sha256": "3217bf0efbb6a6562931399ea0a11b4bd8273407bb521c7081f07d106ff7bced"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/93f0385337b31acb17105c6c2de5e2c8.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "New York, Tuesday 08 May 2018, Sale 16718",
+     "sha256": "e1a20a06588d351953f433c7dd0544816548f3d32d3a9101feb9bbc93c5e7c19"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/93f0385337b31acb17105c6c2de5e2c8.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "LOT 10 Claude Monet (1840-1926) Nymphéas en fleur, oil on canvas, 1914-1917",
+     "sha256": "b233b7b7509165580edfc32cdde4f1a20d4e103d48030ed0f7522bb8058a9ab3"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/93f0385337b31acb17105c6c2de5e2c8.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "PRICE REALIZED $84,687,500",
+     "sha256": "3c996c9c953d316e987478d6bd761f7e87a7da23e2b49dcc30a2d7c6a6e56be1"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/93f0385337b31acb17105c6c2de5e2c8.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "All sold prices include buyer’s premium",
+     "sha256": "e79bf6a63e67a001970f64b027c831bfd1f2bdaaaca0afe13e306a1ee34ad408"
+    }
+   ],
+   "notes": "Catalog canonical URL is lot-6134208. Broad title-fragment search found the distinct Pommiers en fleurs, source_lot_id 163210, dated 2024-11-19, not this painting/event. The official result PDF gives sale 16718, lot 10, date and premium-inclusive USD price. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "2791",
+   "lot_number": "35",
+   "sale_name": "Post-War & Contemporary Art Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2013-11-12",
+   "artist_raw": "Gerhard Richter",
+   "artist_key": "gerhard richter",
+   "title": "Abstraktes Bild (809-1)",
+   "medium": "oil on canvas",
+   "currency": "USD",
+   "price_native": 20885000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 20885000,
+   "record_scope": "documented_historical_result",
+   "record_id": "richter-christies-2791-35",
+   "url": "https://www.christies.com/en/lot/lot-5739122",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-5739122",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Lot 35",
+     "sha256": "e97f3184ff1901f48104ca0d7efc2424e6671f73a9d753fde02a007199aafe21"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "New York, 12 November 2013, Sale #2791",
+     "sha256": "02098b0daa24c3d21ccb5464b4aba4a7ff1f36fdd3bb566415047dc345d0c5f5"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Gerhard Richter, Abstraktes Bild (809-1), oil on canvas, painted in 1994.",
+     "sha256": "fafbcfcdd4480dc856d5cecb11d52f3ac2f84b7ad95bc1d88bde17ade22121d0"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "$20,885,000",
+     "sha256": "9f788b0935559e6c5239d7b7aae19e857f1863b50170e3d9be40079ea5272c10"
+    },
+    {
+     "url": "https://press.christies.com/results-christies-new-york-post-war-contemporary-evening-sale/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "All sold prices include buyer’s premium",
+     "sha256": "e79bf6a63e67a001970f64b027c831bfd1f2bdaaaca0afe13e306a1ee34ad408"
+    }
+   ],
+   "notes": "A documented major historical result, not claimed to be Richter's auction record. Exact title queries returned zero normalized and harvested rows. A broad '809-1' substring search produced unrelated date ranges such as 1809-1819; these are not title matches. The catalog's separate 2001 Sotheby's provenance sale must not be substituted for the 2013 Christie’s event. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Christie's",
+   "sale_id": "21508",
+   "lot_number": "36 A",
+   "sale_name": "The Collection of Thomas and Doris Ammann Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2022-05-09",
+   "artist_raw": "Andy Warhol",
+   "artist_key": "andy warhol",
+   "title": "Shot Sage Blue Marilyn",
+   "medium": "acrylic and silkscreen ink on linen",
+   "currency": "USD",
+   "price_native": 195040000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 195040000,
+   "record_scope": "documented_historical_result",
+   "record_id": "warhol-christies-21508-36a",
+   "url": "https://www.christies.com/en/lot/lot-6369449",
+   "verified_at": "2026-11-27T14:34:24+09:00",
+   "evidence": [
+    {
+     "url": "https://www.christies.com/en/lot/lot-6369449",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"SaleNumber\":\"21508\",\"LotNumber\":\"36\",\"LotSuffix\":\"A\",\"Currency\":\"USD\"",
+     "sha256": "44fff297bbce404050f1d6492bb6c3eef3f82796f95669fdf3654f0de7e7858e"
+    },
+    {
+     "url": "https://www.christies.com/en/lot/lot-6369449",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"lot_id_txt\":\"36 A\"",
+     "sha256": "25b46b0a7f7aad14bafc01f5ded50c1614a407dcb378f7a797d1e6dc1c9b8863"
+    },
+    {
+     "url": "https://www.christies.com/en/lot/lot-6369449",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"price_realised\":195040000.0,\"price_realised_txt\":\"USD 195,040,000\"",
+     "sha256": "474049c9c953102fbacb9243be8009068d2f8fce678c00c65679152afc34a6b7"
+    },
+    {
+     "url": "https://www.christies.com/en/lot/lot-6369449",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "\"title_txt\":\"The Collection of Thomas and Doris Ammann Evening Sale\",\"start_date\":\"2022-05-09T23:00Z\"",
+     "sha256": "dbf7db364e5bc865cb9b1f0f0b79b662cf1edd4059644768d99c2fe6a8b8954f"
+    },
+    {
+     "url": "https://press.christies.com/christies-spring-marquee-week-exceeds-144-billion-in-sales/?lang=eng",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "realizing $195,040,000",
+     "sha256": "8de096f181557f4900e57cc2df83118470fc0a538d69a85a501500ed0cfed87e"
+    },
+    {
+     "url": "https://press.christies.com/wp-content/uploads/2023/09/205e8358e8bb21b05399b9ff0a54a0b4.pdf",
+     "checked_at": "2026-11-27T14:34:24+09:00",
+     "excerpt": "Sales totals are hammer price plus buyer’s premium",
+     "sha256": "e0ed42d8d125dc534fb24c0cc03b3b33f3030d8df0e14c7914f46ed8d29d9d2e"
+    }
+   ],
+   "notes": "Ledger-only benchmark candidate; do not insert a second harvested result. The raw public catalog specifies SaleNumber 21508, LotNumber 36, LotSuffix A; the catalog display and existing normalized row both spell the lot '36 A'. Retain that spacing under the current conservative semantic matcher. Web auction ID 29836 is not the sale-number convention used here. Evidence sha256 hashes the UTF-8 excerpt, not a whole page. Documented historical result only; current all-time record and exhaustive coverage are not asserted."
+  },
+  {
+   "house": "Sotheby's New York",
+   "sale_id": "N09761",
+   "lot_number": "24",
+   "sale_name": "Contemporary Art Evening Auction",
+   "location": "New York, United States",
+   "sale_date": "2017-05-18",
+   "artist_raw": "Jean-Michel Basquiat",
+   "artist_key": "jean-michel basquiat",
+   "title": "Untitled",
+   "medium": "acrylic, spray paint and oilstick on canvas",
+   "currency": "USD",
+   "price_native": 110487500,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 110487500,
+   "record_scope": "documented_historical_result",
+   "record_id": "basquiat-sothebys-n09761-24",
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2017/contemporary-art-evening-auction-n09761/lot.24.html",
+   "verified_at": "2026-11-27T14:58:30+09:00",
+   "evidence": [
+    {
+     "url": "https://www.sothebys.com/en/slideshows/top-10-auction-results-of-2017",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Jean-Michel Basquiat, Untitled, 1982. Sold for $110,487,500 in New York.",
+     "sha256": "02836d524a84de90b61240aae97666c96295b7640dd11cf2f49dee95f4ba09e1"
+    },
+    {
+     "url": "https://www.sothebys.com/en/auctions/ecatalogue/2017/contemporary-art-evening-auction-n09761/lot.24.html",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Lot 24",
+     "sha256": "0b6f602603383b2868c25bfff26255969e4dd6511ad261ebcda756886e291fb6"
+    },
+    {
+     "url": "https://www.sothebys.com/en/auctions/2017/contemporary-art-evening-auction-n09761.html",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "18 May 2017 • New York",
+     "sha256": "2d09e1405b416a3cdfaff50ef97387ef4eb2a3ec46b3a56ff35aa4ac4000deb5"
+    },
+    {
+     "url": "https://www.sothebys.com/en/auctions/2017/contemporary-art-evening-auction-n09761.html",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Estimate: 250,000 – 350,000 USD",
+     "sha256": "6aea1a64e504a5be3cd640e2ebb5238c5a42bc58b90adb5bee19be9c2d63ddb1"
+    },
+    {
+     "url": "https://www.sothebys.com/en/articles/beyond-the-110-million-basquiat-yusaku-maezawa-redefines-the-megacollector",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "(The final price includes the buyer’s premium.)",
+     "sha256": "efb72227fc4fbd27f2f1788afb589bacc706640e01721cd288d6e4997543b46e"
+    }
+   ],
+   "notes": "Exact amount comes from the public results slideshow, which links directly to lot 24. No login-only result was accessed. The premium statement appears in the account of this painting's winning $98 million bid. Do not register that hammer bid as a separate auction event. USD is cross-checked against explicit USD denomination in the same sale catalogue, not inferred solely from the dollar symbol. The 2017 record description is historical, not a claim about today's artist record. Parent should reconcile artist_key with its existing artist mapping. sha256 hashes the UTF-8 excerpt, not a whole page. Parent mode=ro review supersedes broad date-only absence claims: other Phillips Basquiat lots exist on 2017-05-18; this specific Sotheby’s event/URL/native amount is absent. No legacy artist-key rewrite is implied."
+  },
+  {
+   "house": "Sotheby's New York",
+   "sale_id": "N10067",
+   "lot_number": "8",
+   "sale_name": "Impressionist & Modern Art Evening Sale",
+   "location": "New York, United States",
+   "sale_date": "2019-05-14",
+   "artist_raw": "Claude Monet",
+   "artist_key": "claude monet",
+   "title": "Meules",
+   "medium": "oil on canvas",
+   "currency": "USD",
+   "price_native": 110747000,
+   "price_basis": "hammer_plus_premium",
+   "reported_usd": 110747000,
+   "record_scope": "documented_historical_result",
+   "record_id": "monet-sothebys-n10067-8",
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/impressionist-modern-art-evening-n10067/lot.8.html",
+   "verified_at": "2026-11-27T14:58:30+09:00",
+   "evidence": [
+    {
+     "url": "https://www.sothebys.com/en/articles/monets-meules-sells-for-astonishing-110-7-million-a-new-artist-record",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "sold Tuesday at Sotheby's Impressionist & Modern Art Evening Sale for an astonishing $110,747,000.",
+     "sha256": "4b6b34f6fc79a79f8fcbcedd30d82deace96f88fec2477abdceaba080df7c8b2"
+    },
+    {
+     "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/impressionist-modern-art-evening-n10067/lot.8.html",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Lot 8",
+     "sha256": "05c9ce684baaa20ed922bf6fb46149d43f5f41c6f57e31cce24ec47eed75aca0"
+    },
+    {
+     "url": "https://www.sothebys.com/en/auctions/2019/impressionist-modern-art-evening-n10067.html",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "14 May 2019 • New York",
+     "sha256": "f0baaa82c4533d678dc9d7b0708167c2800979ec0abbd09d81f830bbde847fd0"
+    },
+    {
+     "url": "https://www.sothebys.com/en/auctions/2019/impressionist-modern-art-evening-n10067.html",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Estimate: 400,000 – 600,000 USD",
+     "sha256": "cf1ef7870cbfa8117eada1f9bf3e39f77209fe6d5ac66caeb88bb21cc155a407"
+    },
+    {
+     "url": "https://www.sothebys.com/en/press/sothebys-2019-auctions-achieve-4-8-billion-worldwide",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Claude Monet’s Meules Achieves $110.7 Million",
+     "sha256": "9c694736426dfb1252f2619ff3ceca841cf9c12b65696d67fbca34bc97b08398"
+    },
+    {
+     "url": "https://www.sothebys.com/en/press/sothebys-2019-auctions-achieve-4-8-billion-worldwide",
+     "checked_at": "2026-11-27T14:58:30+09:00",
+     "excerpt": "Prices achieved include the hammer price plus buyer’s premium and are net of any fees paid to the purchaser where the purchaser provided an irrevocable bid.",
+     "sha256": "f15634953260841c00352e22b6b424079a6aab16e7e595d3804099c9df9c2522"
+    }
+   ],
+   "notes": "Exact price is established by the May 14 public result article. Premium basis is corroborated by the December 19, 2019 official release that explicitly names the same Meules result. USD is cross-checked against explicit USD denomination in the same sale catalogue, not inferred solely from the dollar symbol. Catalogue says painted in 1890, although signed and dated 91; neither is the sale year. The artist/Impressionist record statements describe the 2019 event. No current or exhaustive record claim is made. sha256 hashes the UTF-8 excerpt, not a whole page. Parent mode=ro review supersedes broad date-only absence claims: other Phillips Basquiat lots exist on 2017-05-18; this specific Sotheby’s event/URL/native amount is absent. No legacy artist-key rewrite is implied."
+  }
+ ]
+}

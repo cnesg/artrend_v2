@@ -25,6 +25,9 @@ EDITIONS = ("KR", "JP", "AMERICAS", "EUROPE", "OTHER")
 EDITION_KO = {"KR": "한국", "JP": "일본", "AMERICAS": "미주", "EUROPE": "유럽", "OTHER": "기타", None: "미지정"}
 # Article sources are mapped to an edition by the source's declared region scope; GLOBAL criticism is shown on
 # every edition page as its own block, never attributed to a region.
+ASIA_PLACE = re.compile(r"Shanghai|Beijing|Hong Kong|Taipei|Singapore|Bangkok|Jakarta|Manila|Mumbai|Delhi|Dubai|Abu Dhabi|"
+                        r"Doha|Riyadh|China|Chinese|Taiwan|India|Indonesia|Thailand|Vietnam|Philippines|Gulf|Saudi|Qatar|UAE|"
+                        r"Australia|Sydney|Melbourne|Asia\b|Asian")
 ARTICLE_SCOPE_EDITION = {"KR": "KR", "JP": "JP", "AMERICAS": "AMERICAS", "EUROPE": "EUROPE", "ASIA": "OTHER"}
 PERSON_TYPES = {"person", "artist", "group"}
 ORG_FOLDER = {"gallery": "갤러리", "institution": "기관", "museum": "기관", "foundation": "재단", "fair": "아트페어",
@@ -38,6 +41,7 @@ ROOKIE_TYPES = {"award", "open_call_selection", "residency"}
 USER_OWNED = (".obsidian", "99_내메모")
 # Never surfaced as reading material: undated legacy gallery news (permission-restricted feeds are excluded by state).
 READING_EXCLUDED_SOURCES = {"legacy_gallery_news_202608"}
+NOT_ART_TITLE = re.compile(r"재건축|아파트 분양|시공사 선정|공사비 \d|원데이 방송|압류재산|체납자 압류")
 # The original v2v news DB (Naver/Google News metadata up to 2026-10-19) mixes regions; its language decides the block.
 LEGACY_NEWS_SOURCE = "legacy_v2v_artnews"
 LEGACY_NEWS_LANG_SCOPE = {"ko": "KR", "ja": "JP"}
@@ -796,7 +800,12 @@ class VaultBuilder:
             other = "EUROPE" if scope == "AMERICAS" else "AMERICAS"
             for a in self.reading("GLOBAL", start, end):
                 text = f"{a['title'] or ''} {a.get('excerpt') or ''}"
-                if EDITION_HINT[scope].search(text) and not EDITION_HINT[other].search(text):
+                here, there = bool(EDITION_HINT[scope].search(text)), bool(EDITION_HINT[other].search(text))
+                asia = bool(EDITION_HINT["KR"].search(text) or EDITION_HINT["JP"].search(text) or ASIA_PLACE.search(text))
+                # The art market is one market: a sale, fair or dealer story that names no city (or both sides)
+                # belongs to both international editions instead of neither. A story set in Asia stays out.
+                if (here and not there) or (here == there and not (asia and not here)
+                                            and news_digest.topic_of(a)[0] == "market"):
                     rows.append(a)
         return news_digest.build_stories(rows, self.is_specialist, matcher, report_day.isoformat())
 
@@ -1130,6 +1139,8 @@ class VaultBuilder:
                 continue
             if (a["type_basis"] or "").endswith(":snippet"):  # Naver hit whose art words are only in the snippet
                 continue
+            if NOT_ART_TITLE.search(a["title"] or ""):  # an art word inside a non-art name ('화랑아파트 재건축')
+                continue
             if a["source_id"] == LEGACY_NEWS_SOURCE:
                 article_scope = LEGACY_NEWS_LANG_SCOPE.get(a["lang"], "GLOBAL")
             elif a["region_scope"] == "GLOBAL":
@@ -1318,6 +1329,8 @@ def build_vault(out: Path, asof: dt.date, days: int = 7, db_path: Path = DB_PATH
         shutil.rmtree(out)
     staging.rename(out)
     install_css(out)
+    from . import vault_web  # the last web export, so the rebuilt vault never lacks the reader pages
+    stats.update(vault_web.write(vault=out))
     return stats
 
 

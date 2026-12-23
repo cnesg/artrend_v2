@@ -42,6 +42,34 @@ def connect(path: Path = DB_PATH) -> sqlite3.Connection:
 
 def init_schema(con: sqlite3.Connection) -> None:
     con.executescript(SCHEMA_FILE.read_text(encoding="utf-8"))
+    # Source-specific factual details and a resumable frontier; identities and
+    # normalized collection fields remain in entities/works, not in this table.
+    con.executescript("""
+        CREATE TABLE IF NOT EXISTS source_records (
+            source_id TEXT NOT NULL REFERENCES sources(source_id),
+            record_key TEXT NOT NULL,
+            kind TEXT NOT NULL,
+            source_url TEXT NOT NULL,
+            entity_id TEXT REFERENCES entities(entity_id),
+            work_id TEXT REFERENCES works(work_id),
+            details_json TEXT NOT NULL DEFAULT '{}',
+            priority INTEGER NOT NULL DEFAULT 50,
+            first_seen_at TEXT NOT NULL,
+            last_seen_at TEXT NOT NULL,
+            checked_at TEXT,
+            last_attempt_at TEXT,
+            next_check_at TEXT,
+            status TEXT NOT NULL DEFAULT 'pending',
+            attempts INTEGER NOT NULL DEFAULT 0,
+            http_status INTEGER,
+            text_sha256 TEXT,
+            evidence_id TEXT REFERENCES evidence(evidence_id),
+            last_error TEXT,
+            PRIMARY KEY (source_id, record_key)
+        );
+        CREATE INDEX IF NOT EXISTS source_records_due
+            ON source_records(source_id, kind, next_check_at, priority);
+    """)
     con.execute("INSERT INTO meta(key,value) VALUES('schema_version',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", (SCHEMA_VERSION,))
     con.executemany(
         "INSERT INTO region_map(country_code,country_name,m49_region,edition_region,version) VALUES(?,?,?,?,?) "

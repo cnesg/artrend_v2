@@ -52,6 +52,18 @@ TOPICS = (
     ("exhibition", "전시·프로그램", re.compile(r"미술관|갤러리|아트센터|museum|musée|museo|gallery|galerie|galería|美術館|ギャラリー|博物館", re.I)),
 )
 OTHER_TOPIC = ("other", "그 밖의 소식")
+# Stage, concert and festival news that shares words ('아트센터', 'arts') with the art pages; it stays out of art rankings
+# unless the title also names something on a wall ('공연장 개관' out, '공연장 로비 전시' in).
+STAGE = re.compile(r"공연|연극|뮤지컬|오페라|발레|콘서트|음악회|오케스트라|교향악|국악|창극|무용|클래식|버스킹|영화제|"
+                   r"concert|opera|ballet|musical|orchestra|symphony|theatre|theater|film festival|"
+                   r"コンサート|演奏会|オペラ|バレエ|ミュージカル|演劇", re.I)
+VISUAL = re.compile(r"미술|전시|작가|화가|조각|회화|사진전|갤러리|비엔날레|작품|"
+                    r"art(?!s? cent)|exhibition|museum|gallery|painting|sculpt|artist|美術|展|作家|画家", re.I)
+
+
+def stage_only(title: Optional[str]) -> bool:
+    t = title or ""
+    return bool(STAGE.search(t)) and not VISUAL.search(STAGE.sub(" ", t))
 # Display order on the daily page.
 TOPICS_ORDERED = tuple((k, l) for k, l, _ in (TOPICS[4], TOPICS[1], TOPICS[0], TOPICS[2], TOPICS[3])) + (OTHER_TOPIC,)
 CRITICISM_TYPES = {"criticism", "review", "interview"}
@@ -101,7 +113,180 @@ def cluster(articles: Sequence[dict], threshold_latin: float = 0.34, threshold_c
             stories.append([a]); member_grams.append([g])
         for x in g:
             index[(lang, x)].add(ci)
-    return stories
+    return merge_entities(merge_named(stories))
+
+
+# International press retells one story in its own words ("Kandinsky Painting Sells for $85.8 M. at Christie's" /
+# "Christie's sets Kandinsky record with $85.8 million sale"): word overlap is low, but the names and the figure are
+# the same. Proper names (capitalised words) and money figures are the anchors; two stories within four days that share
+# two anchors, at least one of them rare in the window, are one story. Korean/Japanese titles keep the
+# title-similarity rule above (their press-release headlines already match).
+_CAP = re.compile(r"(?<![\w'’])([A-ZÀ-Þ][\w'’\-]+(?:\s+(?:(?:de|van|von|da|di|del|la|le|af|der|den)\s+)?[A-ZÀ-Þ][\w'’\-]+)*)")
+_PARTICLE = {"de", "van", "von", "da", "di", "del", "la", "le", "af", "der", "den"}
+_FIG = re.compile(r"([$£€¥]|US\$|HK\$)\s?(\d+(?:[.,]\d+)?)\s*(m|mn|million|millions|milioni|millones|milhões|millionen|mio|b|bn|billion|k)?\b|"
+                  r"(\d+(?:[.,]\d+)?)\s*(million|millions|milioni|millones|milhões|millionen|billion|mn|bn|m)\s*(dollars|pounds|euros|di dollari|de dólares|\$|£|€)?", re.I)
+_CAP_STOP = {"the", "a", "an", "in", "on", "at", "for", "of", "and", "with", "how", "why", "what", "who", "new", "this", "after",
+             "art", "artist", "artists", "museum", "gallery", "show", "exhibition", "review", "news", "first", "best", "top",
+             "le", "la", "les", "un", "une", "des", "der", "die", "das", "el", "los", "il", "lo", "una", "ein", "eine", "een", "het",
+             "week", "today", "inside", "meet", "here", "where", "when", "watch", "read", "see", "sale", "sales", "auction",
+             "record", "fair", "prize", "award", "november", "october", "december", "london", "paris", "new york", "york",
+             # houses and their sale weeks run every auction story: only the lot, the artist or the figure tells them apart
+             "sotheby", "sothebys", "christie", "christies", "phillips", "bonhams", "marquee", "evening", "week"}
+
+
+def _norm_word(w: str) -> str:
+    import unicodedata
+    w = re.sub(r"['’]s$", "", w)  # before ASCII folding drops the curly apostrophe
+    w = unicodedata.normalize("NFKD", w).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"['\-]", "", w)
+
+
+def anchors(title: str, common: frozenset = frozenset()) -> set:
+    """Proper names (as whole names: 'yayoi kusama') and money figures of a Latin-script headline. Words that are
+    ordinary vocabulary elsewhere ('Painting', 'Sells' in Title Case) split a capitalised run instead of joining it."""
+    t = title or ""
+    out = set()
+    for m in _CAP.finditer(t):
+        run = []
+        words = [w for w in m.group(1).split() if w.lower() not in _PARTICLE]
+        for n, w in enumerate(words + [""]):
+            k = _norm_word(w) if w else ""
+            ok = k and len(k) >= 2 and k not in _CAP_STOP and k not in common and not k.isdigit()
+            if ok:
+                run.append(k)
+            if ok and not re.search(r"['’]s$", w):
+                continue  # a possessive ('Christie’s') ends a name
+            for x in run:
+                if len(x) >= 4:
+                    out.add(x)
+            # 'Withdraws Frida Kahlo' (a Title Case verb glued to the name): every adjacent pair, so 'frida kahlo' is kept
+            out.update(f"{x} {y}" for x, y in zip(run, run[1:]))
+            run = []
+    for m in _FIG.finditer(t):
+        num = (m.group(2) or m.group(4) or "").replace(",", ".")
+        unit = (m.group(3) or m.group(5) or "").lower()[:1]
+        if num:
+            out.add(f"${num}{unit}")
+            # '$15m' in one headline is '$15.1 million' in another: the whole part, as its own anchor
+            out.add(f"${num.split('.')[0]}~{unit}")
+    return out
+
+
+def merge_entities(stories: List[List[dict]], days: int = 4) -> List[List[dict]]:
+    import datetime as _dt
+    # Title Case headlines capitalise every word: a word some other headline writes in lower case is not a name
+    common = {"million", "billion", "records", "record", "painting", "paintings", "sells", "sold", "selling", "sets", "caps"}
+    for st in stories:
+        for a in st:
+            for w in re.findall(r"(?<=\s)([a-zà-ÿ][\w'’\-]+)", a.get("title") or ""):
+                common.add(_norm_word(w))
+    keyed = []
+    for i, st in enumerate(stories):
+        ks = set()
+        for a in st:
+            if (a.get("lang") or "") in LATIN_LANGS or not re.search(r"[가-힣぀-ヿ一-鿿]", a.get("title") or ""):
+                ks |= anchors(a.get("title") or "", frozenset(common))
+        dates = [(a.get("published_at") or "")[:10] for a in st if a.get("published_at")]
+        keyed.append((i, ks, min(dates) if dates else "", max(dates) if dates else ""))
+    df = collections.Counter(k for _, ks, _, _ in keyed for k in ks)
+    rare = {k for k, n in df.items() if n <= 8}
+    by_anchor: Dict[str, List[int]] = collections.defaultdict(list)
+    for i, ks, _, _ in keyed:
+        for k in ks & rare:
+            by_anchor[k].append(i)
+    parent = list(range(len(stories)))
+
+    def root(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def near(x, y, days=days):
+        try:
+            a0, a1 = _dt.date.fromisoformat(x[2]), _dt.date.fromisoformat(x[3])
+            b0, b1 = _dt.date.fromisoformat(y[2]), _dt.date.fromisoformat(y[3])
+        except ValueError:
+            return False
+        return (b0 - a1).days <= days and (a0 - b1).days <= days
+
+    for k, idx in by_anchor.items():
+        for x in range(len(idx)):
+            for y in range(x + 1, len(idx)):
+                i, j = idx[x], idx[y]
+                if root(i) == root(j):
+                    continue
+                shared = keyed[i][1] & keyed[j][1]
+                # the exact and the rounded figure are one figure
+                shared = {x for x in shared if not (x.endswith(("~m", "~b", "~k", "~")) and any(y.startswith("$") and "~" not in y for y in shared))}
+                pairs = {x for x in shared if " " in x}
+                # 'frida', 'kahlo' and 'frida kahlo' are one name, not three
+                entities = pairs | {x for x in shared if " " not in x and not any(x in p.split() for p in pairs)}
+                same_name_same_day = any(df[x] <= 4 for x in pairs) and near(keyed[i], keyed[j], 1)
+                if (len(entities) >= 2 and near(keyed[i], keyed[j])) or same_name_same_day:
+                    parent[root(j)] = root(i)
+    groups: Dict[int, List[dict]] = collections.defaultdict(list)
+    for i, st in enumerate(stories):
+        groups[root(i)].extend(st)
+    return list(groups.values())
+
+
+# One event told with different headlines ("서울옥션, 1000점 '옥션쇼' 연다" / "김환기 미공개 점화…서울옥션 '2026 옥션쇼'")
+# shares its own name in quotes and its organiser's name: those headlines are one story, not twenty small ones.
+QUOTED = re.compile(r"[‘'\"“《「『<〈]([^‘’'\"“”《》「」『』<>〈〉]{2,24})[’'\"”》」』>〉]")
+GENERIC_NAME = re.compile(r"^(?:전시|개인전|기획전|특별전|초대전|단체전|展|수상|대상|선정|공모|축제|개막|성료|작품|작가|신작|기획|"
+                          r"exhibition|solo|show|award|prize)$", re.I)
+ANCHOR = re.compile(r"[가-힣]{3,}|[A-Za-z]{5,}")
+ANCHOR_STOP = {"미술관", "갤러리", "전시회", "개인전", "기획전", "특별전", "작가들", "관람객", "선보인다", "개최한다", "열린다",
+               "까지", "부터", "exhibition", "gallery", "museum"}
+
+
+def _name_key(s: str) -> str:
+    k = re.sub(r"\b(?:19|20)\d\d\b|\s+", "", s).lower().strip(".,·…-")
+    if GENERIC_NAME.match(k) or len(k) < 3 or (not re.search(r"[가-힣぀-ヿ一-鿿]", k) and len(k) < 5):
+        return ""
+    return k
+
+
+def merge_named(stories: List[List[dict]]) -> List[List[dict]]:
+    quoted = collections.Counter()
+    for st in stories:
+        for a in st:
+            for q in {_name_key(m) for m in QUOTED.findall(a.get("title") or "")} - {""}:
+                quoted[q] += 1
+    names = [k for k, n in quoted.items() if n >= 2]  # a name only one headline uses is not a shared event yet
+    if not names:
+        return stories
+    parent = list(range(len(stories)))
+
+    def root(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    owner: Dict[tuple, int] = {}
+    for i, st in enumerate(stories):
+        for a in st:
+            t = a.get("title") or ""
+            flat = re.sub(r"\s+", "", t).lower()
+            anchors = {re.sub(r"(?<=[가-힣]{3})(?:에서|으로|의|은|는|이|가|을|를|에|와|과|로)$", "", w.lower())
+                       for w in ANCHOR.findall(t)} - ANCHOR_STOP
+            for k in names:
+                if k not in flat:
+                    continue
+                for w in anchors:
+                    if k in w.lower():
+                        continue
+                    key = (k, w)
+                    if key in owner:
+                        parent[root(i)] = root(owner[key])
+                    else:
+                        owner[key] = i
+    groups: Dict[int, List[dict]] = collections.defaultdict(list)
+    for i, st in enumerate(stories):
+        groups[root(i)].extend(st)
+    return list(groups.values())
 
 
 def outlet_of(a: dict) -> str:

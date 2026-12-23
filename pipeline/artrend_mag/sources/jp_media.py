@@ -13,7 +13,7 @@ import urllib.parse
 from .. import db
 from ._common import clean_text, soup
 
-PARSER_VERSION = "jp_media-1"
+PARSER_VERSION = "jp_media-2"
 BT = "https://bijutsutecho.com"
 
 SOURCES = [
@@ -60,7 +60,8 @@ SOURCES = [
          operational_state="blocked_access", robots_status="not_checked(403)", st_live_response="http_403"),
 ]
 
-_SECTIONS = {"review": "review", "insight": "criticism", "interview": "interview"}
+# /magazine/news (exhibition reports, announcements) is the busiest section: added 2026-11-24
+_SECTIONS = {"news": "news", "review": "review", "insight": "criticism", "interview": "interview"}
 
 
 def collect(ctx):
@@ -104,6 +105,6 @@ def _bt(ctx):
             if ctx.mode != "initial" or not items or (oldest and oldest < cutoff) or page >= 15:
                 break
             page += 1
-    ctx.note("Bijutsu Techo: no feed; metadata from /magazine/{review,insight,interview} listing pages "
+    ctx.note("Bijutsu Techo: no feed; metadata from /magazine/{news,review,insight,interview} listing pages "
              "(paginated ?page=N back to 2025-04 in initial mode, page 1 in incremental); no article bodies fetched; "
              "author not shown on listings")

@@ -1,0 +1,1063 @@
+[
+ {
+  "edition": "KR",
+  "date": "2026-12-23",
+  "file": "KR.mp4",
+  "title": "이번 주 전시 키워드 — 사진",
+  "subject": "keyword:사진",
+  "format": "keyword",
+  "kind": "roundup",
+  "seconds": 33.5,
+  "script": [
+   "이번 주 전시장의 키워드, 사진.",
+   "기록 매체로서의 사진이 다시 질문받는다. 이번 주 전시 4곳과 보도 10건이 같은 주제를 다뤘습니다.",
+   "서울시립미술관, 눈을 감으면. 4월 4일까지 이어집니다.",
+   "제주 산지천갤러리, 2026 산지천갤러리 하반기 기획전 피벗 제주. 3월 14일까지 이어집니다.",
+   "서울시립미술관, 눈을 감으면. 4월 4일까지 이어집니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 전시 키워드 — 사진\n\n· 같은 주제를 꺼낸 곳 | 전시 4 · 보도 10 14곳\n· 《눈을 감으면》 | 장소 서울시립미술관 | 기간 2026.12.18 – 2027.4.4\n· 《2026 산지천갤러리 하반기 기획전 피벗 제주》 | 장소 산지천갤러리 · 제주 | 기간 2026.12.17 – 2027.3.14\n· 《눈을 감으면》 | 장소 서울시립미술관 | 기간 2026.12.18 – 2027.4.4\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n이미지: 서울시립미술관 공식 페이지\n이미지: 산지천갤러리 공식 페이지\n이미지: 산지천갤러리 공식 페이지, 서울시립미술관 공식 페이지\n\n#서울시립미술관 #눈을감으면 #산지천갤러리 #2026산지천갤러리하반기기획전피벗제주사진으로살아가기 #Seoul",
+  "hashtags": [
+   "서울시립미술관",
+   "눈을감으면",
+   "산지천갤러리",
+   "2026산지천갤러리하반기기획전피벗제주사진으로살아가기",
+   "Seoul"
+  ],
+  "beats": [
+   {
+    "layout": "hook",
+    "title": "사진",
+    "say": "이번 주 전시장의 키워드, 사진.",
+    "kicker": "KEYWORD · 이번 주 전시 키워드",
+    "sub": [
+     "기록 매체로서의 사진이 다시 질문받는다."
+    ],
+    "rows": [],
+    "credit": "이미지: 서울시립미술관 공식 페이지"
+   },
+   {
+    "layout": "fact",
+    "title": "같은 주제를 꺼낸 곳",
+    "say": "기록 매체로서의 사진이 다시 질문받는다. 이번 주 전시 4곳과 보도 10건이 같은 주제를 다뤘습니다.",
+    "kicker": "SIGNAL",
+    "sub": [
+     "기록 매체로서의 사진이 다시 질문받는다."
+    ],
+    "rows": [],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "《눈을 감으면》",
+    "say": "서울시립미술관, 눈을 감으면. 4월 4일까지 이어집니다.",
+    "kicker": "사진",
+    "sub": [],
+    "rows": [
+     [
+      "장소",
+      "서울시립미술관"
+     ],
+     [
+      "기간",
+      "2026.12.18 – 2027.4.4"
+     ]
+    ],
+    "credit": "이미지: 서울시립미술관 공식 페이지"
+   },
+   {
+    "layout": "list",
+    "title": "《2026 산지천갤러리 하반기 기획전 피벗 제주》",
+    "say": "제주 산지천갤러리, 2026 산지천갤러리 하반기 기획전 피벗 제주. 3월 14일까지 이어집니다.",
+    "kicker": "사진",
+    "sub": [],
+    "rows": [
+     [
+      "장소",
+      "산지천갤러리 · 제주"
+     ],
+     [
+      "기간",
+      "2026.12.17 – 2027.3.14"
+     ]
+    ],
+    "credit": "이미지: 산지천갤러리 공식 페이지"
+   },
+   {
+    "layout": "list",
+    "title": "《눈을 감으면》",
+    "say": "서울시립미술관, 눈을 감으면. 4월 4일까지 이어집니다.",
+    "kicker": "사진",
+    "sub": [],
+    "rows": [
+     [
+      "장소",
+      "서울시립미술관"
+     ],
+     [
+      "기간",
+      "2026.12.18 – 2027.4.4"
+     ]
+    ],
+    "credit": "이미지: 서울시립미술관 공식 페이지"
+   },
+   {
+    "layout": "end",
+    "title": "매일 아침, 지금 뜨는 미술",
+    "say": "아트렌드. 매일 아침, 지금 뜨는 미술.",
+    "kicker": null,
+    "sub": [
+     "@artrend.official",
+     "출처: 각 기관 공식 페이지 · 언론 보도"
+    ],
+    "rows": [],
+    "credit": null
+   }
+  ],
+  "image_credit": "산지천갤러리 공식 페이지, 서울시립미술관 공식 페이지",
+  "sources": [
+   "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=412178&menuNo=200010",
+   "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-23/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-23",
+  "file": "JP.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:일본에서 가장 큰 Doho 개인전이 |국립 서양 미술관의\"매티스 흑인과 백|왜 도쿄 국립 박물관은 고급 스시 레",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 29.0,
+  "script": [
+   "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 일본에서 가장 큰 Doho 개인전이 도쿄 현대 미술관에서 개최된다. 가정과 정체성 탐구.",
+   "두 번째. 국립 서양 미술관의매티스 흑인과 백인 시학. 23년 만의 첫 대규모 전시회.",
+   "세 번째. 왜 도쿄 국립 박물관은 고급 스시 레스토랑입니까?.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 일본에서 가장 큰 Doho 개인전이 도쿄 현대 미술관에서 개최된다. 가정과 정체성 탐구\n· 국립 서양 미술관의\"매티스 흑인과 백인 시학\". 23년 만의 첫 대규모 전시회\n· 왜 도쿄 국립 박물관은 고급 스시 레스토랑입니까?\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#현대미술관 #서양미술관 #도쿄국립박물관 #ホーム #東京都現代美術館",
+  "hashtags": [
+   "현대미술관",
+   "서양미술관",
+   "도쿄국립박물관",
+   "ホーム",
+   "東京都現代美術館"
+  ],
+  "beats": [
+   {
+    "layout": "hook",
+    "title": "이번 주 미술 뉴스 3",
+    "say": "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+    "kicker": "NEWS BRIEF",
+    "sub": [
+     "비평·리뷰 · 전시·프로그램"
+    ],
+    "rows": [],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "일본에서 가장 큰 Doho 개인전이 도쿄 현대 미술관에서 개최된다. 가정과 정체성 탐구",
+    "say": "첫 번째. 일본에서 가장 큰 Doho 개인전이 도쿄 현대 미술관에서 개최된다. 가정과 정체성 탐구.",
+    "kicker": "전시·프로그램",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 23일"
+     ],
+     [
+      "출처",
+      "Bijutsu Techo"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "국립 서양 미술관의\"매티스 흑인과 백인 시학\". 23년 만의 첫 대규모 전시회",
+    "say": "두 번째. 국립 서양 미술관의매티스 흑인과 백인 시학. 23년 만의 첫 대규모 전시회.",
+    "kicker": "전시·프로그램",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "Bijutsu Techo"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "왜 도쿄 국립 박물관은 고급 스시 레스토랑입니까?",
+    "say": "세 번째. 왜 도쿄 국립 박물관은 고급 스시 레스토랑입니까?.",
+    "kicker": "비평·리뷰",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "Bijutsu Techo"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "end",
+    "title": "매일 아침, 지금 뜨는 미술",
+    "say": "아트렌드. 매일 아침, 지금 뜨는 미술.",
+    "kicker": null,
+    "sub": [
+     "@artrend.official",
+     "출처: 각 기관 공식 페이지 · 언론 보도"
+    ],
+    "rows": [],
+    "credit": null
+   }
+  ],
+  "image_credit": null,
+  "sources": [
+   "https://bijutsutecho.com/magazine/news/exhibition/33508",
+   "https://bijutsutecho.com/magazine/news/exhibition/33507",
+   "https://bijutsutecho.com/magazine/insight/33495"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-23/JP.mp4"
+ },
+ {
+  "edition": "AMERICAS",
+  "date": "2026-12-23",
+  "file": "AMERICAS.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:John F. Kennedy의 사랑하|얼음을 비판하는 예술의 검열은 202|2027년 에 구경 할 관찰자 의 큐",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 28.1,
+  "script": [
+   "미주 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다.",
+   "두 번째. 얼음을 비판하는 예술의 검열은 2026의 미국에서 문제가되는 추세를 반영했다.",
+   "세 번째. 2027년 에 구경 할 관찰자 의 큐레이터 들.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다\n· 얼음을 비판하는 예술의 검열은 2026의 미국에서 문제가되는 추세를 반영했다\n· 2027년 에 구경 할 관찰자 의 큐레이터 들\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#Kennedy",
+  "hashtags": [
+   "Kennedy"
+  ],
+  "beats": [
+   {
+    "layout": "hook",
+    "title": "이번 주 미술 뉴스 3",
+    "say": "미주 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+    "kicker": "NEWS BRIEF",
+    "sub": [
+     "비평·리뷰 · 시장·경매·아트페어"
+    ],
+    "rows": [],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다",
+    "say": "첫 번째. John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다.",
+    "kicker": "시장·경매·아트페어",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "Galerie Magazine"
+     ],
+     [
+      "보도",
+      "출처 2곳"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "얼음을 비판하는 예술의 검열은 2026의 미국에서 문제가되는 추세를 반영했다",
+    "say": "두 번째. 얼음을 비판하는 예술의 검열은 2026의 미국에서 문제가되는 추세를 반영했다.",
+    "kicker": "비평·리뷰",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "The Art Newspaper"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "2027년 에 구경 할 관찰자 의 큐레이터 들",
+    "say": "세 번째. 2027년 에 구경 할 관찰자 의 큐레이터 들.",
+    "kicker": "시장·경매·아트페어",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "Observer Arts"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "end",
+    "title": "매일 아침, 지금 뜨는 미술",
+    "say": "아트렌드. 매일 아침, 지금 뜨는 미술.",
+    "kicker": null,
+    "sub": [
+     "@artrend.official",
+     "출처: 각 기관 공식 페이지 · 언론 보도"
+    ],
+    "rows": [],
+    "credit": null
+   }
+  ],
+  "image_credit": null,
+  "sources": [
+   "https://galeriemagazine.com/john-f-kennedys-beloved-hermes-briefcase-expected-to-fetch-2-million-at-auction/",
+   "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
+   "https://observer.com/list/10-influential-curators-shaping-art-world-2027/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-23/AMERICAS.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-23",
+  "file": "EUROPE.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:John F. Kennedy의 사랑하|비엔나의 Albertina는 4세기의|2027년 에 구경 할 관찰자 의 큐",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 27.3,
+  "script": [
+   "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다.",
+   "두 번째. 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다.",
+   "세 번째. 2027년 에 구경 할 관찰자 의 큐레이터 들.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다\n· 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다\n· 2027년 에 구경 할 관찰자 의 큐레이터 들\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#Kennedy #Albertina",
+  "hashtags": [
+   "Kennedy",
+   "Albertina"
+  ],
+  "beats": [
+   {
+    "layout": "hook",
+    "title": "이번 주 미술 뉴스 3",
+    "say": "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+    "kicker": "NEWS BRIEF",
+    "sub": [
+     "수상·인물 · 시장·경매·아트페어"
+    ],
+    "rows": [],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다",
+    "say": "첫 번째. John F. Kennedy의 사랑하는 Hermès 서류 가방은 경매에서 200만 달러에 판매 될 것으로 예상된다.",
+    "kicker": "시장·경매·아트페어",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "Galerie Magazine"
+     ],
+     [
+      "보도",
+      "출처 2곳"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다",
+    "say": "두 번째. 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다.",
+    "kicker": "수상·인물",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 20일"
+     ],
+     [
+      "출처",
+      "Exibart"
+     ],
+     [
+      "보도",
+      "출처 2곳"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "list",
+    "title": "2027년 에 구경 할 관찰자 의 큐레이터 들",
+    "say": "세 번째. 2027년 에 구경 할 관찰자 의 큐레이터 들.",
+    "kicker": "시장·경매·아트페어",
+    "sub": [],
+    "rows": [
+     [
+      "날짜",
+      "12월 22일"
+     ],
+     [
+      "출처",
+      "Observer Arts"
+     ]
+    ],
+    "credit": null
+   },
+   {
+    "layout": "end",
+    "title": "매일 아침, 지금 뜨는 미술",
+    "say": "아트렌드. 매일 아침, 지금 뜨는 미술.",
+    "kicker": null,
+    "sub": [
+     "@artrend.official",
+     "출처: 각 기관 공식 페이지 · 언론 보도"
+    ],
+    "rows": [],
+    "credit": null
+   }
+  ],
+  "image_credit": null,
+  "sources": [
+   "https://galeriemagazine.com/john-f-kennedys-beloved-hermes-briefcase-expected-to-fetch-2-million-at-auction/",
+   "https://www.exibart.com/mostre/lalbertina-di-vienna-dedica-una-grande-mostra-a-quattro-secoli-di-artiste-della-propria-collezione/",
+   "https://observer.com/list/10-influential-curators-shaping-art-world-2027/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-23/EUROPE.mp4"
+ },
+ {
+  "edition": "KR",
+  "date": "2026-12-22",
+  "file": "KR.mp4",
+  "title": "지금 먼저 가볼 전시 3",
+  "subject": "early:송수련컬렉션 기증기획전 관조―추상|파리의 이방인|마리 앙투아네트 스타일",
+  "format": "early",
+  "kind": "roundup",
+  "seconds": 38.0,
+  "script": [
+   "국내에서 붐비기 전에 먼저 가 볼 전시 세 곳을 골랐습니다.",
+   "첫 번째. 서울시립미술관, 송수련컬렉션 기증기획전 관조―추상. 3월 21일까지 이어집니다. 이번 주 언론이 잇따라 다뤘다",
+   "두 번째. 서울 국립현대미술관 덕수궁관, 파리의 이방인. 5월 9일까지 이어집니다. 이번 주 언론이 잇따라 다뤘다",
+   "세 번째. 서울 국립중앙박물관, 마리 앙투아네트 스타일. 3월 31일까지 이어집니다. 이번 주 언론이 잇따라 다뤘다",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "지금 먼저 가볼 전시 3\n\n· 《송수련컬렉션 기증기획전 관조―추상》 | 장소 서울시립미술관 | 기간 2026.12.17 – 2027.3.21\n· 《파리의 이방인》 | 장소 국립현대미술관 덕수궁관 · 서울 | 기간 2026.12.17 – 2027.5.9\n· 《마리 앙투아네트 스타일》 | 장소 국립중앙박물관 · 서울 | 기간 2026.12.18 – 2027.3.31\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #한국미술",
+  "image_credit": "국립중앙박물관 공식 페이지, 국립현대미술관 덕수궁관 공식 페이지, 서울시립미술관 공식 페이지",
+  "sources": [
+   "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=365419&menuNo=200010",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=409448&menuNo=200010"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-22/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-22",
+  "file": "JP.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:교토에서 열리는 특별전 「오카노 스쿨|왜 도쿄 국립 박물관은 고급 스시 레|미국판 “2026년 베수토 데지타루아",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 30.1,
+  "script": [
+   "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 교토에서 열리는 특별전 「오카노 스쿨」. 400년의 전체 이야기에 접근 하는 첫 번째 반 세기의 큰 회고전.",
+   "두 번째. 왜 도쿄 국립 박물관은 고급 스시 레스토랑입니까?.",
+   "세 번째. 미국판 2026년 베수토 데지타루아토 10판 — 예술가, 큐레이터 및 비평가.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 교토에서 열리는 특별전 「오카노 스쿨」. 400년의 전체 이야기에 접근 하는 첫 번째 반 세기의 큰 회고전\n· 왜 도쿄 국립 박물관은 고급 스시 레스토랑입니까?\n· 미국판 “2026년 베수토 데지타루아토 10판” — 예술가, 큐레이터 및 비평가\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #일본미술",
+  "image_credit": null,
+  "sources": [
+   "https://bijutsutecho.com/magazine/news/exhibition/33437",
+   "https://bijutsutecho.com/magazine/insight/33495",
+   "https://artnewsjapan.com/article/96547"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-22/JP.mp4"
+ },
+ {
+  "edition": "AMERICAS",
+  "date": "2026-12-22",
+  "file": "AMERICAS.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:5 백명의 뉴요커가 Unrealize|구겐하임 미술관, 아부다비 개장 후 |몬스터 판매! 2026년 재산으로 판",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 26.7,
+  "script": [
+   "미주 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 5 백명의 뉴요커가 Unrealized Roy Lichtenstein 벽화를 완성했다.",
+   "두 번째. 구겐하임 미술관, 아부다비 개장 후 뉴욕 직원 14% 감축.",
+   "세 번째. 몬스터 판매! 2026년 재산으로 판매된 10개의 수집품.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 5 백명의 뉴요커가 Unrealized Roy Lichtenstein 벽화를 완성했다\n· 구겐하임 미술관, 아부다비 개장 후 뉴욕 직원 14% 감축\n· 몬스터 판매! 2026년 재산으로 판매된 10개의 수집품\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #미주미술",
+  "image_credit": null,
+  "sources": [
+   "https://observer.com/2026/12/new-york-city-art-exhibitions-like-new-roy-lichtenstein-bellagio-mural-moynihan-train-hall-whitney/",
+   "https://news.artnet.com/art-world/guggenheim-museum-layoffs-2851395",
+   "https://news.artnet.com/art-world/collectibles-that-sold-big-2026-2829302"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-22/AMERICAS.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-22",
+  "file": "EUROPE.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:비엔나의 Albertina는 4세기의|새로운 국립 갤러리: 방문자의 세 번|몬스터 판매! 2026년 재산으로 판",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 25.9,
+  "script": [
+   "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다.",
+   "두 번째. 새로운 국립 갤러리: 방문자의 세 번째로 강한 년.",
+   "세 번째. 몬스터 판매! 2026년 재산으로 판매된 10개의 수집품.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다\n· 새로운 국립 갤러리: 방문자의 세 번째로 강한 년\n· 몬스터 판매! 2026년 재산으로 판매된 10개의 수집품\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #유럽미술",
+  "image_credit": null,
+  "sources": [
+   "https://www.exibart.com/mostre/lalbertina-di-vienna-dedica-una-grande-mostra-a-quattro-secoli-di-artiste-della-propria-collezione/",
+   "https://www.monopol-magazin.de/neue-nationalgalerie-drittstaerkstes-besucherjahr",
+   "https://news.artnet.com/art-world/collectibles-that-sold-big-2026-2829302"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-22/EUROPE.mp4"
+ },
+ {
+  "edition": "KR",
+  "date": "2026-12-21",
+  "file": "KR.mp4",
+  "title": "백남준 — 소식과 확인된 기록",
+  "subject": "백남준",
+  "format": "artist",
+  "kind": "artist",
+  "seconds": 40.1,
+  "script": [
+   "오늘의 작가, 백남준. 날짜가 있는 소식부터 살펴봅니다.",
+   "백남준아트센터의 안내에 별, 괘卦 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 7월 16일부터 2027년 2월 14일까지입니다.",
+   "2026년 12월 19일, imnews.imbc.com에 실린 기사·공지입니다. 제목은 「이게 백남준 작품? '핫플레이스' 한복판 방치된 해변 미술관」입니다.",
+   "2026년 전시 기록입니다. 자료의 제목은 서울라이트 DDP 2026 가을입니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "백남준 — 소식과 확인된 기록\n\n· 백남준아트센터의 안내에 별, 괘卦 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 7월 16일부터 2027년 2월 14일까지입니다.\n· 2026년 12월 19일, imnews.imbc.com에 실린 기사·공지입니다. 제목은 「이게 백남준 작품? '핫플레이스' 한복판 방치된 해변 미술관」입니다.\n· 2026년 전시 기록입니다. 자료의 제목은 서울라이트 DDP 2026 가을입니다.\n\n정보: 전시 안내 · 기사·공지 원문 · 활동 기록\n\n#ARTREND #아트렌드 #백남준 #미술 #전시 #전시추천 #한국미술",
+  "image_credit": "백남준아트센터 공식 페이지",
+  "sources": [
+   "https://njp.ggcf.kr/exhibitions/244",
+   "https://imnews.imbc.com/replay/2026/nwdesk/article/10001811_37004.html",
+   "https://njp.ggcf.kr/exhibitions/246"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-21/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-21",
+  "file": "JP.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:컬렉션 전시 시리즈\"NAKKA Sel|예술에서 우루리케 오팅가의 기아 Sh|미술관 폐관 안내, 11월 30일부터",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 27.9,
+  "script": [
+   "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 컬렉션 전시 시리즈NAKKA Select가 오사카에서 시작된다. 시마 미술관. 일년에 두 번 개최.",
+   "두 번째. 예술에서 우루리케 오팅가의 기아 Shinema — 예술 및 영화 교환.",
+   "세 번째. 미술관 폐관 안내, 11월 30일부터.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 컬렉션 전시 시리즈\"NAKKA Select\"가 오사카에서 시작된다. 시마 미술관. 일년에 두 번 개최\n· 예술에서 우루리케 오팅가의 기아 Shinema — 예술 및 영화 교환\n· 미술관 폐관 안내, 11월 30일부터\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #일본미술",
+  "image_credit": null,
+  "sources": [
+   "https://bijutsutecho.com/magazine/news/exhibition/33478",
+   "https://bijutsutecho.com/magazine/insight/33481",
+   "https://www.kyohaku.go.jp/eng/announcements/post_261104.html"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-21/JP.mp4"
+ },
+ {
+  "edition": "AMERICAS",
+  "date": "2026-12-21",
+  "file": "AMERICAS.mp4",
+  "title": "Building Outlaws — 소식과 확인된 기록",
+  "subject": "Building Outlaws",
+  "format": "artist",
+  "kind": "artist",
+  "seconds": 25.6,
+  "script": [
+   "오늘의 작가, Building Outlaws. 날짜가 있는 소식부터 살펴봅니다.",
+   "San Francisco Museum of Modern Art의 안내에 Building Outlaws: How to Retreat, Rebuild, and Reconnect 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 12월 19일부터 2028년 1월 23일까지입니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "Building Outlaws — 소식과 확인된 기록\n\n· San Francisco Museum of Modern Art의 안내에 Building Outlaws: How to Retreat, Rebuild, and Reconnect 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 12월 19일부터 2028년 1월 23일까지입니다.\n\n정보: 전시 안내\n\n#ARTREND #아트렌드 #BuildingOutlaws #미술 #전시 #전시추천 #미주미술",
+  "image_credit": "San Francisco Museum of Modern Art 공식 페이지",
+  "sources": [
+   "https://www.sfmoma.org/exhibition/building-outlaws-how-to-retreat-rebuild-and-reconnect/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-21/AMERICAS.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-21",
+  "file": "EUROPE.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:비엔나의 Albertina는 4세기의|새로운 국립 갤러리: 방문자의 세 번|플랑드르에는 바다, 패션 및 현대 미",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 26.3,
+  "script": [
+   "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다.",
+   "두 번째. 새로운 국립 갤러리: 방문자의 세 번째로 강한 년.",
+   "세 번째. 플랑드르에는 바다, 패션 및 현대 미술의 관계를 알려주는 전시회가 있다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 비엔나의 Albertina는 4세기의 예술가들에게 훌륭한 전시회를 헌정한다\n· 새로운 국립 갤러리: 방문자의 세 번째로 강한 년\n· 플랑드르에는 바다, 패션 및 현대 미술의 관계를 알려주는 전시회가 있다\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #유럽미술",
+  "image_credit": null,
+  "sources": [
+   "https://www.exibart.com/mostre/lalbertina-di-vienna-dedica-una-grande-mostra-a-quattro-secoli-di-artiste-della-propria-collezione/",
+   "https://www.monopol-magazin.de/neue-nationalgalerie-drittstaerkstes-besucherjahr",
+   "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/mostra-mare-moda-arte-brusk-bruges-high-tide/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-21/EUROPE.mp4"
+ },
+ {
+  "edition": "KR",
+  "date": "2026-12-20",
+  "file": "KR.mp4",
+  "title": "놓치면 아쉬운 마감 임박 전시 3",
+  "subject": "closing:기억에서 평화의 행동으로|WINTER SALON|[충북갤러리 서울] 최규락 개인전 <합리적 급진주의자>",
+  "format": "closing",
+  "kind": "roundup",
+  "seconds": 34.0,
+  "script": [
+   "국내에서 곧 끝나는 전시 세 곳을 골랐습니다.",
+   "첫 번째. 제주4.3평화공원 제주4.3평화기념관, 기억에서 평화의 행동으로. 12월 21일까지, 1일 남았습니다.",
+   "두 번째. 서울 올미아트스페이스. 12월 21일까지, 1일 남았습니다.",
+   "세 번째. 서울 인사아트센터 충북갤러리, 최규락 개인전 <합리적 급진주의자>. 12월 21일까지, 1일 남았습니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "놓치면 아쉬운 마감 임박 전시 3\n\n· 《기억에서 평화의 행동으로》 | 장소 제주4.3평화공원 제주4.3평화기념관 | 기간 2026.11.20 – 12.21\n· 《WINTER SALON》 | 장소 올미아트스페이스 · 서울 | 기간 2026.12.2 – 12.21\n· 《최규락 개인전 <합리적 급진주의자>》 | 장소 인사아트센터 충북갤러리 · 서울 | 기간 2026.12.9 – 12.21\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #한국미술",
+  "image_credit": "올미아트스페이스 공식 페이지, 인사아트센터 충북갤러리 공식 페이지, 제주4.3평화공원 제주4.3평화기념관 공식 페이지",
+  "sources": [
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=409534&menuNo=200010",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=409897&menuNo=200010",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=413106&menuNo=200010"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-20/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-20",
+  "file": "JP.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:컬렉션 전시 시리즈\"NAKKA Sel|[Recr ment informati|토무 삭쿠스 — 당신은 나이키와 협력",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 31.7,
+  "script": [
+   "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 컬렉션 전시 시리즈NAKKA Select가 오사카에서 시작된다. 시마 미술관. 일년에 두 번 개최.",
+   "두 번째. [Recr ment information] 도쿄 사진 미술관 임시 직원 (파트 타임 구인) 2월 [1/8 (금) 특.",
+   "세 번째. 토무 삭쿠스 — 당신은 나이키와 협력 티셔츠에 삽화를 사용합니까?.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 컬렉션 전시 시리즈\"NAKKA Select\"가 오사카에서 시작된다. 시마 미술관. 일년에 두 번 개최\n· [Recr ment information] 도쿄 사진 미술관 임시 직원 (파트 타임 구인) 2월 [1/8 (금) 특\n· 토무 삭쿠스 — 당신은 나이키와 협력 티셔츠에 삽화를 사용합니까?\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #일본미술",
+  "image_credit": null,
+  "sources": [
+   "https://bijutsutecho.com/magazine/news/exhibition/33478",
+   "https://topmuseum.jp/news/13934/",
+   "https://artnewsjapan.com/article/97007"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-20/JP.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-20",
+  "file": "EUROPE.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:새로운 국립 갤러리: 방문자의 세 번|Tommaso Trini: 밀라노는 |로리스 체치니(Loris Cecchi",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 29.1,
+  "script": [
+   "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 새로운 국립 갤러리: 방문자의 세 번째로 강한 년.",
+   "두 번째. Tommaso Trini: 밀라노는 예술을 세계를 읽을 수 있는 도구로 만든 비평가에게 전시회를 헌정한다.",
+   "세 번째. 로리스 체치니(Loris Cecchini)와 그의 동료들의 작품 컬렉션은 20년 동안 축적되었다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 새로운 국립 갤러리: 방문자의 세 번째로 강한 년\n· Tommaso Trini: 밀라노는 예술을 세계를 읽을 수 있는 도구로 만든 비평가에게 전시회를 헌정한다\n· 로리스 체치니(Loris Cecchini)와 그의 동료들의 작품 컬렉션은 20년 동안 축적되었다\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #유럽미술",
+  "image_credit": null,
+  "sources": [
+   "https://www.monopol-magazin.de/neue-nationalgalerie-drittstaerkstes-besucherjahr",
+   "https://www.exibart.com/mostre/tommaso-trini-milano-dedica-una-mostra-al-critico-che-ha-fatto-dellarte-uno-strumento-per-leggere-il-mondo/",
+   "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/scambiosguardo-loris-cecchini-museo-inverno-siena-mostra-collezione/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-20/EUROPE.mp4"
+ },
+ {
+  "edition": "KR",
+  "date": "2026-12-19",
+  "file": "KR.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:아모레퍼시픽미술관, 2027년 조선 |전남광주시의회, '대만관 논란' 광주|우리은행 미술대회 '우리 아트콘' 2",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 28.5,
+  "script": [
+   "국내 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 아모레퍼시픽미술관, 2027년 조선 화원부터 제니 홀저까지 전시 공개.",
+   "두 번째. 전남광주시의회, '대만관 논란' 광주비엔날레 대표 사퇴 촉구.",
+   "세 번째. 우리은행 미술대회 '우리 아트콘' 214명 수상, 62점 전시 예정.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 아모레퍼시픽미술관, 2027년 조선 화원부터 제니 홀저까지 전시 공개\n· 전남광주시의회, '대만관 논란' 광주비엔날레 대표 사퇴 촉구\n· 우리은행 미술대회 '우리 아트콘' 214명 수상, 62점 전시 예정\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #한국미술",
+  "image_credit": null,
+  "sources": [
+   "http://www.hansbiz.co.kr/news/articleView.html?idxno=896117",
+   "https://mpmbc.co.kr/NewsArticle/1550630",
+   "https://www.businessplus.kr/news/articleView.html?idxno=121733"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-19/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-19",
+  "file": "JP.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:컬렉션 전시 시리즈\"NAKKA Sel|크리스마스 트리는 어떻게 얻습니까? |토무 삭쿠스 — 당신은 나이키와 협력",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 30.6,
+  "script": [
+   "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 컬렉션 전시 시리즈NAKKA Select가 오사카에서 시작된다. 시마 미술관. 일년에 두 번 개최.",
+   "두 번째. 크리스마스 트리는 어떻게 얻습니까? 세계에서 5가지 예술 작품.",
+   "세 번째. 토무 삭쿠스 — 당신은 나이키와 협력 티셔츠에 삽화를 사용합니까?.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 컬렉션 전시 시리즈\"NAKKA Select\"가 오사카에서 시작된다. 시마 미술관. 일년에 두 번 개최\n· 크리스마스 트리는 어떻게 얻습니까? 세계에서 5가지 예술 작품\n· 토무 삭쿠스 — 당신은 나이키와 협력 티셔츠에 삽화를 사용합니까?\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #일본미술",
+  "image_credit": null,
+  "sources": [
+   "https://bijutsutecho.com/magazine/news/exhibition/33478",
+   "https://artnewsjapan.com/article/95787",
+   "https://artnewsjapan.com/article/97007"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-19/JP.mp4"
+ },
+ {
+  "edition": "AMERICAS",
+  "date": "2026-12-19",
+  "file": "AMERICAS.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:5 백명의 뉴요커가 Unrealize|구겐하임 미술관, 아부다비 개장 후 |화이트 핫 4 웨이브 페미니즘: 누드",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 27.8,
+  "script": [
+   "미주 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 5 백명의 뉴요커가 Unrealized Roy Lichtenstein 벽화를 완성했다.",
+   "두 번째. 구겐하임 미술관, 아부다비 개장 후 뉴욕 직원 14% 감축.",
+   "세 번째. 화이트 핫 4 웨이브 페미니즘: 누드에 대한 여성 시선이 화요일 Tribeca에서 열린다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 5 백명의 뉴요커가 Unrealized Roy Lichtenstein 벽화를 완성했다\n· 구겐하임 미술관, 아부다비 개장 후 뉴욕 직원 14% 감축\n· 화이트 핫 4 웨이브 페미니즘: 누드에 대한 여성 시선이 화요일 Tribeca에서 열린다\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #미주미술",
+  "image_credit": null,
+  "sources": [
+   "https://observer.com/2026/12/new-york-city-art-exhibitions-like-new-roy-lichtenstein-bellagio-mural-moynihan-train-hall-whitney/",
+   "https://news.artnet.com/art-world/guggenheim-museum-layoffs-2851395",
+   "https://whitehotmagazine.com/articles/nude-opens-tuesday-in-tribeca/3405"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-19/AMERICAS.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-19",
+  "file": "EUROPE.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:새로운 국립 갤러리: 방문자의 세 번|루브르 박물관에 노출된 Zurbará|왜 기록적인 경매 결과가 기술 돈 파",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 26.3,
+  "script": [
+   "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 새로운 국립 갤러리: 방문자의 세 번째로 강한 년.",
+   "두 번째. 루브르 박물관에 노출된 Zurbarán의Petit Mouton은 모든 감정적 인 힘을 보여준다.",
+   "세 번째. 왜 기록적인 경매 결과가 기술 돈 파동과 비교하여 창백한 지.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 새로운 국립 갤러리: 방문자의 세 번째로 강한 년\n· 루브르 박물관에 노출된 Zurbarán의\"Petit Mouton\"은 모든 감정적 인 힘을 보여준다\n· 왜 기록적인 경매 결과가 기술 돈 파동과 비교하여 창백한 지\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #유럽미술",
+  "image_credit": null,
+  "sources": [
+   "https://www.monopol-magazin.de/neue-nationalgalerie-drittstaerkstes-besucherjahr",
+   "https://www.beauxarts.com/grand-format/expose-au-louvre-le-petit-mouton-de-zurbaran-revele-toute-sa-puissance-emotionnelle/",
+   "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-19/EUROPE.mp4"
+ },
+ {
+  "edition": "KR",
+  "date": "2026-12-18",
+  "file": "KR.mp4",
+  "title": "송수련 — 소식과 확인된 기록",
+  "subject": "송수련",
+  "format": "artist",
+  "kind": "artist",
+  "seconds": 36.4,
+  "script": [
+   "오늘의 작가, 송수련. 날짜가 있는 소식부터 살펴봅니다.",
+   "서울시립미술관의 안내에 송수련컬렉션 기증기획전 관조―추상 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 12월 17일부터 2027년 3월 21일까지입니다.",
+   "2026년 12월 17일, breaknews.com에 실린 기사·공지입니다. 제목은 「서울시립미술관, 송수련 기증기획전 '관조—추상', 내년 3월21일까지」입니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "송수련 — 소식과 확인된 기록\n\n· 서울시립미술관의 안내에 송수련컬렉션 기증기획전 관조―추상 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 12월 17일부터 2027년 3월 21일까지입니다.\n· 2026년 12월 17일, breaknews.com에 실린 기사·공지입니다. 제목은 「서울시립미술관, 송수련 기증기획전 '관조—추상', 내년 3월21일까지」입니다.\n\n정보: 전시 안내 · 기사·공지 원문\n\n#ARTREND #아트렌드 #송수련 #미술 #전시 #전시추천 #한국미술",
+  "image_credit": "서울시립미술관 공식 페이지",
+  "sources": [
+   "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+   "http://www.breaknews.com/1261408"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-18/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-18",
+  "file": "JP.mp4",
+  "title": "놓치면 아쉬운 마감 임박 전시 3",
+  "subject": "closing:Adam Pendleton “Notice Everyt…|Nobuko Tsuchiya \"Ace of Heart…|奥田雄太「Colour of Days」",
+  "format": "closing",
+  "kind": "roundup",
+  "seconds": 27.8,
+  "script": [
+   "일본에서 곧 끝나는 전시 세 곳을 골랐습니다.",
+   "첫 번째. 교토 Taka Ishii Gallery. 12월 19일까지, 1일 남았습니다.",
+   "두 번째. 도쿄 SCAI THE BATHHOUSE. 12월 19일까지, 1일 남았습니다.",
+   "세 번째. 도쿄 MIZUMA ART GALLERY, 컬러 오브 데이즈. 12월 19일까지, 1일 남았습니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "놓치면 아쉬운 마감 임박 전시 3\n\n· 《Adam Pendleton “Notice Everything》 | 장소 Taka Ishii Gallery · 교토 | 기간 2026.11.5 – 12.19\n· 《Nobuko Tsuchiya \"Ace of Hearts》 | 장소 SCAI THE BATHHOUSE · 도쿄 | 기간 2026.11.4 – 12.19\n· 《컬러 오브 데이즈》 | 장소 MIZUMA ART GALLERY · 도쿄 | 기간 2026.11.18 – 12.19\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #일본미술",
+  "image_credit": "MIZUMA ART GALLERY 공식 페이지, SCAI THE BATHHOUSE 공식 페이지, Taka Ishii Gallery 공식 페이지",
+  "sources": [
+   "https://www.takaishiigallery.com/en/archives/44038/",
+   "https://www.scaithebathhouse.com/data/exhibitions/../../en/exhibitions/2026/11/nobuko_tsuchiyaace_of_hearts/",
+   "https://mizuma-art.co.jp/exhibitions/2611_okuda_yuta/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-18/JP.mp4"
+ },
+ {
+  "edition": "AMERICAS",
+  "date": "2026-12-18",
+  "file": "AMERICAS.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:시계 판매에서 7억 1,100만 달러|초현실적이지만 달콤한: 프리즈 설립자|과달 루페 마라 빌라 (Guadalu",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 31.7,
+  "script": [
+   "미주 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 시계 판매에서 7억 1,100만 달러는 필립스의 $ 13억 년을 정박했다.",
+   "두 번째. 초현실적이지만 달콤한: 프리즈 설립자가 예술을 사랑하는 Chocoholics를 위한 브랜드를 출시한다.",
+   "세 번째. 과달 루페 마라 빌라 (Guadalupe Maravilla)는 뉴욕 대성당을 치유를 위한 빛나는 성역으로 변모시킨다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 시계 판매에서 7억 1,100만 달러는 필립스의 $ 13억 년을 정박했다\n· 초현실적이지만 달콤한: 프리즈 설립자가 예술을 사랑하는 Chocoholics를 위한 브랜드를 출시한다\n· 과달 루페 마라 빌라 (Guadalupe Maravilla)는 뉴욕 대성당을 치유를 위한 빛나는 성역으로 변모시킨다\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #미주미술",
+  "image_credit": null,
+  "sources": [
+   "https://observer.com/2026/12/phillips-2026-record-sales-watches-design-jewelry-new-collectors/",
+   "https://www.theartnewspaper.com/2026/12/17/frieze-founder-launches-brand-for-art-loving-chocoholics-meret",
+   "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-18/AMERICAS.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-18",
+  "file": "EUROPE.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:루브르 박물관에 노출된 Zurbará|시계 판매에서 7억 1,100만 달러|초현실적이지만 달콤한: 프리즈 설립자",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 30.6,
+  "script": [
+   "유럽 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 루브르 박물관에 노출된 Zurbarán의Petit Mouton은 모든 감정적 인 힘을 보여준다.",
+   "두 번째. 시계 판매에서 7억 1,100만 달러는 필립스의 $ 13억 년을 정박했다.",
+   "세 번째. 초현실적이지만 달콤한: 프리즈 설립자가 예술을 사랑하는 Chocoholics를 위한 브랜드를 출시한다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 루브르 박물관에 노출된 Zurbarán의\"Petit Mouton\"은 모든 감정적 인 힘을 보여준다\n· 시계 판매에서 7억 1,100만 달러는 필립스의 $ 13억 년을 정박했다\n· 초현실적이지만 달콤한: 프리즈 설립자가 예술을 사랑하는 Chocoholics를 위한 브랜드를 출시한다\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #유럽미술",
+  "image_credit": null,
+  "sources": [
+   "https://www.beauxarts.com/grand-format/expose-au-louvre-le-petit-mouton-de-zurbaran-revele-toute-sa-puissance-emotionnelle/",
+   "https://observer.com/2026/12/phillips-2026-record-sales-watches-design-jewelry-new-collectors/",
+   "https://www.theartnewspaper.com/2026/12/17/frieze-founder-launches-brand-for-art-loving-chocoholics-meret"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-18/EUROPE.mp4"
+ },
+ {
+  "edition": "KR",
+  "date": "2026-12-17",
+  "file": "KR.mp4",
+  "title": "곧 문을 여는 전시 3",
+  "subject": "upcoming:눈을 감으면|마리 앙투아네트 스타일|완전한 아우라 Looking Your Aura Sea…",
+  "format": "upcoming",
+  "kind": "roundup",
+  "seconds": 29.7,
+  "script": [
+   "국내에서 곧 문을 여는 전시 세 곳을 골랐습니다.",
+   "첫 번째. 서울시립미술관, 눈을 감으면. 12월 18일에 개막합니다.",
+   "두 번째. 서울 국립중앙박물관, 마리 앙투아네트 스타일. 12월 18일에 개막합니다.",
+   "세 번째. 서울 나루아트센터 갤러리, 완전한 아우라 Looking Your Aura Season3. 12월 19일에 개막합니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "곧 문을 여는 전시 3\n\n· 《눈을 감으면》 | 장소 서울시립미술관 | 기간 2026.12.18 – 2027.4.4\n· 《마리 앙투아네트 스타일》 | 장소 국립중앙박물관 · 서울 | 기간 2026.12.18 – 2027.3.31\n· 《완전한 아우라 Looking Your Aura Season3》 | 장소 나루아트센터 갤러리 · 서울 | 기간 2026.12.19 – 12.24\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #한국미술",
+  "image_credit": "국립중앙박물관 공식 페이지, 나루아트센터 갤러리 공식 페이지, 서울시립미술관 공식 페이지",
+  "sources": [
+   "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=409448&menuNo=200010",
+   "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=412756&menuNo=200010"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-17/KR.mp4"
+ },
+ {
+  "edition": "JP",
+  "date": "2026-12-17",
+  "file": "JP.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:약 4000년 전 이집트의 푸른 카바|소더비의 디자인 부서, 연간 가장 높|자신의\"공간\"을 그리는 아베 유키코의",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 29.3,
+  "script": [
+   "일본 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 약 4000년 전 이집트의 푸른 카바 동상. 최대 40억 엔의 경매 가격으로 판매 예정.",
+   "두 번째. 소더비의 디자인 부서, 연간 가장 높은 경매 총 금액에서 판매 — 층을 확장하는 것을 목표로 하는 전략.",
+   "세 번째. 자신의공간을 그리는 아베 유키코의 10 미터.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 약 4000년 전 이집트의 푸른 카바 동상. 최대 40억 엔의 경매 가격으로 판매 예정\n· 소더비의 디자인 부서, 연간 가장 높은 경매 총 금액에서 판매 — 층을 확장하는 것을 목표로 하는 전략\n· 자신의\"공간\"을 그리는 아베 유키코의 10 미터\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #일본미술",
+  "image_credit": null,
+  "sources": [
+   "https://artnewsjapan.com/article/96741",
+   "https://artnewsjapan.com/article/96734",
+   "https://critique.aicajapan.com/22271"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-17/JP.mp4"
+ },
+ {
+  "edition": "AMERICAS",
+  "date": "2026-12-17",
+  "file": "AMERICAS.mp4",
+  "title": "이번 주 미술 뉴스 3",
+  "subject": "news:소더비의 게시물은 2026 판매에서 |ICA / 보스턴은 2027 제임스와|시계 경매의 기록적인 해에서 5 테이",
+  "format": "news",
+  "kind": "roundup",
+  "seconds": 24.9,
+  "script": [
+   "미주 미술계, 이번 주 뉴스 세 가지만 짚어 봅니다.",
+   "첫 번째. 소더비의 게시물은 2026 판매에서 97억 달러를 기록했다.",
+   "두 번째. ICA / 보스턴은 2027 제임스와 오드리 포스터 상을받는 발표.",
+   "세 번째. 시계 경매의 기록적인 해에서 5 테이크 아웃.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "이번 주 미술 뉴스 3\n\n· 소더비의 게시물은 2026 판매에서 97억 달러를 기록했다\n· ICA / 보스턴은 2027 제임스와 오드리 포스터 상을받는 발표\n· 시계 경매의 기록적인 해에서 5 테이크 아웃\n\n정보: 각 미술관·갤러리 공식 페이지, 공개 컬렉션 기록, 언론 보도\n\n#ARTREND #아트렌드 #미술 #전시 #전시추천 #미주미술",
+  "image_credit": null,
+  "sources": [
+   "https://news.artnet.com/market/sothebys-2026-sales-results-2850301",
+   "https://www.icaboston.org/articles/ica-boston-announces-recipients-of-the-2027-james-and-audrey-foster-prize/",
+   "https://observer.com/2026/12/five-takeaways-record-breaking-2026-watch-auctions-phillips-sothebys-christies/"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-17/AMERICAS.mp4"
+ },
+ {
+  "edition": "EUROPE",
+  "date": "2026-12-17",
+  "file": "EUROPE.mp4",
+  "title": "Anish Kapoor — 소식과 확인된 기록",
+  "subject": "Anish Kapoor",
+  "format": "artist",
+  "kind": "artist",
+  "seconds": 60.5,
+  "script": [
+   "오늘의 작가, Anish Kapoor. 날짜가 있는 소식부터 살펴봅니다.",
+   "Lisson Gallery의 안내에 Lisson Artists in Venice 2026 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 5월 9일부터 2026년 11월 22일까지입니다.",
+   "2026년 12월 15일, El Cultural에 실린 기사·공지입니다. 제목은 「Un 'Simon Boccanegra' imponente, con escenografía del artista Anish Kapoor, llega al Teatro Real」입니다.",
+   "1954년생입니다. 공개 자료의 국적 표기는 영국입니다.",
+   "수집 자료에는 뉴욕 현대미술관(MoMA) 소장 작품 43점, 메트로폴리탄미술관 소장 작품 2점이 기록돼 있습니다. 미술관의 전체 소장량을 집계한 수치는 아닙니다.",
+   "2026년 전시 기록입니다. 자료의 제목은 The Serlachius Museum, Finland입니다.",
+   "아트렌드. 매일 아침, 지금 뜨는 미술."
+  ],
+  "caption": "Anish Kapoor — 소식과 확인된 기록\n\n· Lisson Gallery의 안내에 Lisson Artists in Venice 2026 참여 작가로 이름이 올라 있습니다. 전시 일정은 2026년 5월 9일부터 2026년 11월 22일까지입니다.\n· 2026년 12월 15일, El Cultural에 실린 기사·공지입니다. 제목은 「Un 'Simon Boccanegra' imponente, con escenografía del artista Anish Kapoor, llega al Teatro Real」입니다.\n· 1954년생입니다. 공개 자료의 국적 표기는 영국입니다.\n· 수집 자료에는 뉴욕 현대미술관(MoMA) 소장 작품 43점, 메트로폴리탄미술관 소장 작품 2점이 기록돼 있습니다. 미술관의 전체 소장량을 집계한 수치는 아닙니다.\n· 2026년 전시 기록입니다. 자료의 제목은 The Serlachius Museum, Finland입니다.\n\n정보: 전시 안내 · 기사·공지 원문 · 기본 정보 · 공개 소장 자료 · 활동 기록\n\n#ARTREND #아트렌드 #AnishKapoor #미술 #전시 #전시추천 #유럽미술",
+  "image_credit": "Lisson Gallery 공식 페이지",
+  "sources": [
+   "https://lisson.com/exhibitions/lisson-artists-in-venice-2026",
+   "https://www.elespanol.com/el-cultural/escenarios/opera/20261215/simon-boccanegra-imponente-escenografia-artista-anish-kapoor-llega-teatro-real/1003744493138_0.html",
+   "https://www.moma.org/collection/works/195992",
+   "http://www.metmuseum.org/art/collection/search/490881",
+   "https://lisson.com/exhibitions/anish-kapoor-at-the-serlachius-museum-finland"
+  ],
+  "publishable": false,
+  "src": "/shorts/2026-12-17/EUROPE.mp4"
+ }
+]

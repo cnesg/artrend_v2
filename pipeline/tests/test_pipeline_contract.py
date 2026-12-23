@@ -1,5 +1,6 @@
 import argparse
 import os
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -134,3 +135,49 @@ class DiscoveryIsolationTests(unittest.TestCase):
         self.assertIn('eflux_criticism', registry)
         runner.discover()
         self.assertEqual(runner.IMPORT_ERRORS, {})
+
+
+class AuctionAutomationContracts(unittest.TestCase):
+    def test_failed_auction_steps_remain_visible_in_daily_log(self):
+        source = Path(__file__).resolve().parents[1] / "work/auto/local_daily.sh"
+        if not source.is_file():
+            self.skipTest("Local scheduler script is not included in the web runtime bundle")
+        temporary_root = source.parents[1] / "tmp"
+        temporary_root.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=temporary_root) as folder:
+            root = Path(folder)
+            (root / "work/auto").mkdir(parents=True)
+            (root / ".venv/bin").mkdir(parents=True)
+            for batch in ("b1", "b2", "b3", "b4"):
+                (root / "work/auto" / (batch + ".txt")).write_text("")
+            fake_python = root / ".venv/bin/python"
+            fake_python.write_text("""#!/bin/sh
+echo "$*" >> "$FAKE_CALLS"
+case "$*" in
+  *artrend_mag.auction_harvest*) exit 7 ;;
+  *artrend_mag.auction_coverage*) exit 2 ;;
+  *artrend_mag.auction_ontology_import*) exit 3 ;;
+  *artrend_mag.auction_ontology_enrichments*) exit 4 ;;
+  *artrend_mag.auction_ontology_bindings*) exit 5 ;;
+  *"artrend_mag.cli web"*) exit 1 ;;
+esac
+exit 0
+""")
+            fake_python.chmod(0o755)
+            lines = source.read_text().splitlines()
+            root_line = next(i for i, line in enumerate(lines) if line.startswith("ROOT="))
+            lines[root_line] = f'ROOT="{root}"'
+            script = root / "daily.sh"
+            script.write_text("\n".join(lines) + "\n")
+            subprocess.run(["bash", str(script)], cwd=root,
+                           env=dict(os.environ, STEPS="all", FAKE_CALLS=str(root / "calls")),
+                           check=True, capture_output=True, text=True, timeout=15)
+            logs = list((root / "work/logs").glob("auto_daily_*.log"))
+            self.assertEqual(len(logs), 1)
+            text = logs[0].read_text()
+            for marker in ("auction harvest: FAILED", "auction coverage: REVIEW REQUIRED",
+                           "auction ontology supplements: FAILED", "auction ontology enrichments: FAILED",
+                           "auction ontology bindings: REVIEW REQUIRED"):
+                self.assertIn(marker, text)
+            self.assertIn("web: FAILED", text)
+            self.assertFalse((root / "work/auto/.running").exists())

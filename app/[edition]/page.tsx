@@ -10,7 +10,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ edition: string }> }) {
   const e = editionBySlug((await params).edition);
-  return { title: e ? `ARTREND ${e.ko} — Trend Insight` : "ARTREND" };
+  return { title: e ? `ARTREND ${e.ko} — 이번 주 핵심` : "ARTREND" };
 }
 
 export default async function EditionHome({ params }: { params: Promise<{ edition: string }> }) {

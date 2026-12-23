@@ -125,20 +125,20 @@ class Early:
         star = max(name_press.items(), key=lambda x: x[1], default=(None, 0))
         if star[0] and star[1] >= 3:
             pts += min(star[1], 10) * 0.4
-            reasons.append(f"{star[0]} — 최근 석 달 {star[1]}개 매체에 오른 이름")
+            reasons.append(f"{star[0]}, 최근 석 달 동안 {star[1]}개 매체에 나온 작가")
         text = ev["title"] + " " + " ".join(a["text"] for a in hits[:6])
         if FIRST.search(text):
             pts += 2
-            reasons.append("'첫'·'최초' — 처음 보는 기회")
+            reasons.append("처음 소개되는 전시")
         scale = EVENT_SCALE.search(ev["title"]) or ev["event_type"] in ("biennial", "fair")
         if scale:
             pts += 2.5
-            reasons.append("비엔날레·페어급 대형 행사")
+            reasons.append("비엔날레나 아트페어 같은 큰 행사")
         elif BIG_VENUE.search(venue):
             pts += 1.2
         if venue in self.headline_orgs:
             pts += 1.5
-            reasons.append("오늘 헤드라인에 오른 기관")
+            reasons.append("오늘 주요 소식에 나온 기관")
         if "무료" in (ev.get("description_excerpt") or "") or "무료" in ev["title"]:
             pts += 0.3
         status = None
@@ -147,14 +147,14 @@ class Early:
             status = f"개막 D-{n}"
             if n <= EARLY_DAYS:
                 pts += 1.5
-                reasons.append(f"{s.month}월 {s.day}일 개막 — 첫 주에 가면 붐비기 전")
+                reasons.append(f"{s.month}월 {s.day}일 개막, 첫 주에 가면 덜 붐빈다")
         else:
             n = (self.d - s).days
             status = "오늘 개막" if n == 0 else f"개막 {n + 1}일째"
             if e and (e - self.d).days <= LAST_CHANCE:
                 pts += 1.5
                 status = f"종료 D-{(e - self.d).days}"
-                reasons.append(f"{e.month}월 {e.day}일 종료 — 마지막 기회")
+                reasons.append(f"{e.month}월 {e.day}일 종료, 놓치면 보기 어렵다")
         if pts < 2.5 or not reasons:
             return None
         museum = self.tr is not None and self.tr.kind(ev) == "museum"
@@ -162,7 +162,7 @@ class Early:
         if not now and not scale and not (star[1] >= 3) and not (museum and fresh and names):
             return None  # nothing but a date: not a trend yet
         if museum and fresh and names and not now:
-            reasons.append("미술관이 막 연 작가전 — 보도가 붙기 전")
+            reasons.append("미술관이 막 연 작가전, 아직 기사가 나오기 전")
         level = "뜨는 중" if len(now) >= 3 else ("주목" if pts >= 5 else "체크")
         return dict(title=ev["title"], venue=venue, city=ev.get("city"), start=ev.get("start_date"), end=ev.get("end_date"),
                     status=status, level=level, score=round(pts, 2), reasons=reasons[:3], url=ev.get("url"),

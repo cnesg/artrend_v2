@@ -1,0 +1,1984 @@
+{
+ "_about": "Institutions whose own news every non-KR edition must carry: per region ten museums, ten galleries and ten venues (kunsthalle, foundation, biennial/triennial, art centre). Chosen by visibility in the art press and in the auction/fair calendar, not by ARTREND judgement of quality. `hints` are listing pages to try before the home-page discovery; `site` is the official home page. `public` lists the national and public (state, prefectural, municipal) art museums of each region.",
+ "JP": {
+  "museum": [
+   [
+    "東京国立近代美術館 (MOMAT)",
+    "https://www.momat.go.jp",
+    [
+     "https://www.momat.go.jp/news",
+     "https://www.momat.go.jp/feed"
+    ]
+   ],
+   [
+    "国立新美術館 (NACT)",
+    "https://www.nact.jp",
+    [
+     "https://www.nact.jp/news/",
+     "https://www.nact.jp/pr/"
+    ]
+   ],
+   [
+    "森美術館 (Mori Art Museum)",
+    "https://www.mori.art.museum",
+    [
+     "https://www.mori.art.museum/jp/news/",
+     "https://www.mori.art.museum/en/news/"
+    ]
+   ],
+   [
+    "東京都現代美術館 (MOT)",
+    "https://www.mot-art-museum.jp",
+    [
+     "https://www.mot-art-museum.jp/news/",
+     "https://www.mot-art-museum.jp/press/"
+    ]
+   ],
+   [
+    "金沢21世紀美術館",
+    "https://www.kanazawa21.jp",
+    [
+     "https://www.kanazawa21.jp/data_list.php?g=11",
+     "https://www.kanazawa21.jp/data_list.php?g=61"
+    ]
+   ],
+   [
+    "国立西洋美術館 (NMWA)",
+    "https://www.nmwa.go.jp",
+    []
+   ],
+   [
+    "東京国立博物館",
+    "https://www.tnm.jp",
+    [
+     "https://www.tnm.jp/modules/r_free_page/index.php?id=170",
+     "https://www.tnm.jp/modules/r_news/index.php"
+    ]
+   ],
+   [
+    "国立国際美術館 (NMAO)",
+    "https://www.nmao.go.jp",
+    []
+   ],
+   [
+    "アーティゾン美術館",
+    "https://www.artizon.museum",
+    [
+     "https://www.artizon.museum/news/"
+    ]
+   ],
+   [
+    "大阪中之島美術館",
+    "https://nakka-art.jp",
+    [
+     "https://nakka-art.jp/news/"
+    ]
+   ],
+   [
+    "東京都写真美術館",
+    "https://topmuseum.jp",
+    [
+     "https://topmuseum.jp/contents/news/index.html"
+    ]
+   ],
+   [
+    "横浜美術館",
+    "https://yokohama.art.museum",
+    []
+   ],
+   [
+    "草間彌生美術館 (Yayoi Kusama Museum)",
+    "https://yayoikusamamuseum.jp",
+    [
+     "https://yayoikusamamuseum.jp/news/"
+    ]
+   ],
+   [
+    "ポーラ美術館 (Pola Museum of Art)",
+    "https://www.polamuseum.or.jp",
+    [
+     "https://www.polamuseum.or.jp/news/"
+    ]
+   ],
+   [
+    "原美術館ARC",
+    "https://www.haramuseum.or.jp",
+    []
+   ],
+   [
+    "水戸芸術館 現代美術ギャラリー",
+    "https://www.arttowermito.or.jp",
+    []
+   ],
+   [
+    "東京都庭園美術館",
+    "https://www.teien-art-museum.ne.jp",
+    []
+   ],
+   [
+    "三菱一号館美術館",
+    "https://mimt.jp",
+    []
+   ],
+   [
+    "千葉市美術館",
+    "https://www.ccma-net.jp",
+    []
+   ],
+   [
+    "青森県立美術館",
+    "https://www.aomori-museum.jp",
+    []
+   ],
+   [
+    "弘前れんが倉庫美術館",
+    "https://www.hirosaki-moca.jp",
+    []
+   ],
+   [
+    "富山県美術館",
+    "https://tad-toyama.jp",
+    []
+   ],
+   [
+    "丸亀市猪熊弦一郎現代美術館 (MIMOCA)",
+    "https://www.mimoca.jp",
+    []
+   ],
+   [
+    "角川武蔵野ミュージアム",
+    "https://kadcul.com",
+    []
+   ],
+   [
+    "大原美術館",
+    "https://www.ohara.or.jp",
+    []
+   ],
+   [
+    "熊本市現代美術館",
+    "https://www.camk.jp",
+    []
+   ],
+   [
+    "せんだいメディアテーク",
+    "https://www.smt.jp",
+    []
+   ],
+   [
+    "山口情報芸術センター (YCAM)",
+    "https://www.ycam.jp",
+    []
+   ],
+   [
+    "京都国立博物館",
+    "https://www.kyohaku.go.jp",
+    []
+   ]
+  ],
+  "gallery": [
+   [
+    "SCAI THE BATHHOUSE",
+    "https://www.scaithebathhouse.com",
+    []
+   ],
+   [
+    "Taka Ishii Gallery",
+    "https://www.takaishiigallery.com",
+    []
+   ],
+   [
+    "Tomio Koyama Gallery",
+    "https://tomiokoyamagallery.com",
+    []
+   ],
+   [
+    "Ota Fine Arts",
+    "https://www.otafinearts.com",
+    []
+   ],
+   [
+    "MIZUMA ART GALLERY",
+    "https://mizuma-art.co.jp",
+    []
+   ],
+   [
+    "KOTARO NUKAGA",
+    "https://kotaronukaga.com",
+    []
+   ],
+   [
+    "NANZUKA",
+    "https://nanzuka.com",
+    [
+     "https://nanzuka.com/en/news",
+     "https://nanzuka.com/ja/news"
+    ]
+   ],
+   [
+    "Blum Tokyo",
+    "https://www.blum-gallery.com",
+    [
+     "https://www.blum-gallery.com/news"
+    ]
+   ],
+   [
+    "Kaikai Kiki Gallery",
+    "https://gallery-kaikaikiki.com",
+    [
+     "https://gallery-kaikaikiki.com/category/news/",
+     "https://gallery-kaikaikiki.com/feed/"
+    ]
+   ],
+   [
+    "Gallery Koyanagi",
+    "https://www.gallerykoyanagi.com",
+    [
+     "https://www.gallerykoyanagi.com/en/news/"
+    ]
+   ],
+   [
+    "ShugoArts",
+    "https://shugoarts.com",
+    []
+   ],
+   [
+    "Misako & Rosen",
+    "https://misakoandrosen.jp",
+    [
+     "https://misakoandrosen.jp/news/"
+    ]
+   ],
+   [
+    "KOSAKU KANECHIKA",
+    "https://kosakukanechika.com",
+    []
+   ],
+   [
+    "TARO NASU",
+    "https://www.taronasugallery.com",
+    []
+   ],
+   [
+    "Yutaka Kikutake Gallery",
+    "https://www.yutakakikutakegallery.com",
+    []
+   ],
+   [
+    "nca | nichido contemporary art",
+    "https://www.nca-g.com",
+    []
+   ],
+   [
+    "MAHO KUBOTA GALLERY",
+    "https://www.mahokubota.com",
+    []
+   ],
+   [
+    "WAITINGROOM",
+    "https://waitingroom.jp",
+    []
+   ],
+   [
+    "MAKI Gallery",
+    "https://www.makigallery.com",
+    []
+   ],
+   [
+    "Yumiko Chiba Associates",
+    "https://www.ycassociates.co.jp",
+    []
+   ],
+   [
+    "Tokyo Gallery + BTAP",
+    "https://www.tokyo-gallery.com",
+    []
+   ],
+   [
+    "無人島プロダクション",
+    "http://www.mujin-to.com",
+    []
+   ],
+   [
+    "KAYOKOYUKI",
+    "https://kayokoyuki.com",
+    []
+   ]
+  ],
+  "venue": [
+   [
+    "ワタリウム美術館",
+    "http://www.watarium.co.jp",
+    [
+     "http://www.watarium.co.jp/jp/news/"
+    ]
+   ],
+   [
+    "東京オペラシティ アートギャラリー",
+    "https://www.operacity.jp/ag",
+    [
+     "https://www.operacity.jp/ag/news/"
+    ]
+   ],
+   [
+    "21_21 DESIGN SIGHT",
+    "https://www.2121designsight.jp",
+    [
+     "https://www.2121designsight.jp/news/"
+    ]
+   ],
+   [
+    "NTT ICC",
+    "https://www.ntticc.or.jp",
+    [
+     "https://www.ntticc.or.jp/ja/feature/",
+     "https://www.ntticc.or.jp/ja/news/"
+    ]
+   ],
+   [
+    "ベネッセアートサイト直島",
+    "https://benesse-artsite.jp",
+    []
+   ],
+   [
+    "瀬戸内国際芸術祭",
+    "https://setouchi-artfest.jp",
+    [
+     "https://setouchi-artfest.jp/news/"
+    ]
+   ],
+   [
+    "国際芸術祭あいち",
+    "https://aichitriennale.jp",
+    [
+     "https://aichitriennale.jp/news/index.html"
+    ]
+   ],
+   [
+    "横浜トリエンナーレ",
+    "https://www.yokohamatriennale.jp",
+    []
+   ],
+   [
+    "十和田市現代美術館",
+    "https://towadaartcenter.com",
+    [
+     "https://towadaartcenter.com/news/"
+    ]
+   ],
+   [
+    "トーキョーアーツアンドスペース",
+    "https://www.tokyoartsandspace.jp",
+    []
+   ],
+   [
+    "岡本太郎記念現代芸術振興財団 (TARO賞)",
+    "https://www.taro-okamoto.or.jp",
+    []
+   ],
+   [
+    "Tokyo Contemporary Art Award",
+    "https://www.tokyocontemporaryartaward.jp",
+    []
+   ],
+   [
+    "上野の森美術館 (VOCA展)",
+    "https://www.ueno-mori.org",
+    []
+   ],
+   [
+    "Art Week Tokyo",
+    "https://www.artweektokyo.com",
+    []
+   ],
+   [
+    "アートフェア東京",
+    "https://artfairtokyo.com",
+    []
+   ],
+   [
+    "大地の芸術祭 越後妻有アートトリエンナーレ",
+    "https://www.echigo-tsumari.jp",
+    []
+   ],
+   [
+    "札幌国際芸術祭",
+    "https://www.siaf.jp",
+    []
+   ],
+   [
+    "奥能登国際芸術祭",
+    "https://oku-noto.jp",
+    []
+   ]
+  ],
+  "public": [
+   [
+    "愛知県美術館",
+    "https://www-art.aac.pref.aichi.jp",
+    []
+   ],
+   [
+    "兵庫県立美術館",
+    "https://www.artm.pref.hyogo.jp",
+    []
+   ],
+   [
+    "広島市現代美術館",
+    "https://www.hiroshima-moca.jp",
+    []
+   ],
+   [
+    "豊田市美術館",
+    "https://www.museum.toyota.aichi.jp",
+    []
+   ],
+   [
+    "京都市京セラ美術館",
+    "https://kyotocity-kyocera.museum",
+    []
+   ],
+   [
+    "東京都美術館",
+    "https://www.tobikan.jp",
+    []
+   ],
+   [
+    "国立工芸館",
+    "https://www.momat.go.jp/craft-museum",
+    []
+   ],
+   [
+    "京都国立近代美術館",
+    "https://www.momak.go.jp",
+    []
+   ]
+  ]
+ },
+ "AMERICAS": {
+  "museum": [
+   [
+    "The Museum of Modern Art (MoMA)",
+    "https://www.moma.org",
+    [
+     "https://press.moma.org/",
+     "https://press.moma.org/feed/",
+     "https://www.moma.org/magazine/"
+    ]
+   ],
+   [
+    "The Metropolitan Museum of Art",
+    "https://www.metmuseum.org",
+    [
+     "https://www.metmuseum.org/press-releases",
+     "https://www.metmuseum.org/press"
+    ]
+   ],
+   [
+    "Solomon R. Guggenheim Museum",
+    "https://www.guggenheim.org",
+    [
+     "https://www.guggenheim.org/feed",
+     "https://www.guggenheim.org/press-releases",
+     "https://www.guggenheim.org/news"
+    ]
+   ],
+   [
+    "Whitney Museum of American Art",
+    "https://whitney.org",
+    []
+   ],
+   [
+    "Los Angeles County Museum of Art (LACMA)",
+    "https://www.lacma.org",
+    [
+     "https://www.lacma.org/press",
+     "https://unframed.lacma.org/feed"
+    ]
+   ],
+   [
+    "Art Institute of Chicago",
+    "https://www.artic.edu",
+    [
+     "https://www.artic.edu/press/press-releases",
+     "https://www.artic.edu/articles"
+    ]
+   ],
+   [
+    "San Francisco Museum of Modern Art",
+    "https://www.sfmoma.org",
+    []
+   ],
+   [
+    "National Gallery of Art",
+    "https://www.nga.gov",
+    [
+     "https://www.nga.gov/press.html",
+     "https://www.nga.gov/press/exhibitions.html"
+    ]
+   ],
+   [
+    "The Getty",
+    "https://www.getty.edu",
+    [
+     "https://www.getty.edu/news/feed/",
+     "https://www.getty.edu/news/"
+    ]
+   ],
+   [
+    "New Museum",
+    "https://www.newmuseum.org",
+    [
+     "https://www.newmuseum.org/press",
+     "https://www.newmuseum.org/blog"
+    ]
+   ],
+   [
+    "Hammer Museum",
+    "https://hammer.ucla.edu",
+    [
+     "https://hammer.ucla.edu/press-room"
+    ]
+   ],
+   [
+    "Brooklyn Museum",
+    "https://www.brooklynmuseum.org",
+    [
+     "https://www.brooklynmuseum.org/press",
+     "https://www.brooklynmuseum.org/community/blogosphere/feed/"
+    ]
+   ],
+   [
+    "MASP",
+    "https://masp.org.br",
+    [
+     "https://masp.org.br/imprensa",
+     "https://masp.org.br/noticias"
+    ]
+   ]
+  ],
+  "gallery": [
+   [
+    "Gagosian",
+    "https://gagosian.com",
+    [
+     "https://gagosian.com/news/",
+     "https://gagosian.com/quarterly/"
+    ]
+   ],
+   [
+    "Hauser & Wirth",
+    "https://www.hauserwirth.com",
+    [
+     "https://www.hauserwirth.com/news/",
+     "https://www.hauserwirth.com/ursula/"
+    ]
+   ],
+   [
+    "David Zwirner",
+    "https://www.davidzwirner.com",
+    []
+   ],
+   [
+    "Pace Gallery",
+    "https://www.pacegallery.com",
+    [
+     "https://www.pacegallery.com/press/",
+     "https://www.pacegallery.com/news/"
+    ]
+   ],
+   [
+    "Gladstone Gallery",
+    "https://www.gladstonegallery.com",
+    [
+     "https://www.gladstonegallery.com/news",
+     "https://www.gladstonegallery.com/press"
+    ]
+   ],
+   [
+    "Marian Goodman Gallery",
+    "https://www.mariangoodman.com",
+    []
+   ],
+   [
+    "Jack Shainman Gallery",
+    "https://jackshainman.com",
+    [
+     "https://jackshainman.com/news"
+    ]
+   ],
+   [
+    "Paula Cooper Gallery",
+    "https://www.paulacoopergallery.com",
+    [
+     "https://www.paulacoopergallery.com/news"
+    ]
+   ],
+   [
+    "Lehmann Maupin",
+    "https://www.lehmannmaupin.com",
+    [
+     "https://www.lehmannmaupin.com/news"
+    ]
+   ],
+   [
+    "David Kordansky Gallery",
+    "https://www.davidkordanskygallery.com",
+    [
+     "https://www.davidkordanskygallery.com/news"
+    ]
+   ],
+   [
+    "Regen Projects",
+    "https://www.regenprojects.com",
+    [
+     "https://www.regenprojects.com/news"
+    ]
+   ],
+   [
+    "kurimanzutto",
+    "https://www.kurimanzutto.com",
+    []
+   ]
+  ],
+  "venue": [
+   [
+    "Dia Art Foundation",
+    "https://www.diaart.org",
+    [
+     "https://www.diaart.org/about/press",
+     "https://www.diaart.org/about/news"
+    ]
+   ],
+   [
+    "The Studio Museum in Harlem",
+    "https://www.studiomuseum.org",
+    [
+     "https://www.studiomuseum.org/press"
+    ]
+   ],
+   [
+    "The Broad",
+    "https://www.thebroad.org",
+    [
+     "https://www.thebroad.org/press"
+    ]
+   ],
+   [
+    "MoMA PS1",
+    "https://www.moma.org/ps1",
+    []
+   ],
+   [
+    "Walker Art Center",
+    "https://www.walkerart.org",
+    [
+     "https://www.walkerart.org/press-releases/",
+     "https://www.walkerart.org/magazine/feed"
+    ]
+   ],
+   [
+    "ICA Boston",
+    "https://www.icaboston.org",
+    [
+     "https://www.icaboston.org/press",
+     "https://www.icaboston.org/news"
+    ]
+   ],
+   [
+    "Museum of Contemporary Art Chicago",
+    "https://mcachicago.org",
+    [
+     "https://mcachicago.org/about/press",
+     "https://mcachicago.org/publications/chicago-works"
+    ]
+   ],
+   [
+    "The Kitchen",
+    "https://thekitchen.org",
+    [
+     "https://thekitchen.org/news"
+    ]
+   ],
+   [
+    "Carnegie International",
+    "https://carnegieinternational.org",
+    []
+   ],
+   [
+    "Fundação Bienal de São Paulo",
+    "https://www.bienal.org.br",
+    []
+   ],
+   [
+    "Inhotim",
+    "https://www.inhotim.org.br",
+    [
+     "https://www.inhotim.org.br/noticias/",
+     "https://www.inhotim.org.br/feed/"
+    ]
+   ]
+  ],
+  "public": [
+   [
+    "Hirshhorn Museum",
+    "https://hirshhorn.si.edu",
+    [
+     "https://hirshhorn.si.edu/explore/",
+     "https://hirshhorn.si.edu/press/"
+    ]
+   ],
+   [
+    "National Portrait Gallery (Smithsonian)",
+    "https://npg.si.edu",
+    [
+     "https://npg.si.edu/press-releases"
+    ]
+   ],
+   [
+    "Smithsonian American Art Museum",
+    "https://americanart.si.edu",
+    []
+   ],
+   [
+    "Museo Nacional de Bellas Artes (Argentina)",
+    "https://www.bellasartes.gob.ar",
+    [
+     "https://www.bellasartes.gob.ar/noticias/"
+    ]
+   ],
+   [
+    "Museo Tamayo",
+    "https://www.museotamayo.org",
+    []
+   ],
+   [
+    "Pinacoteca de São Paulo",
+    "https://pinacoteca.org.br",
+    [
+     "https://pinacoteca.org.br/noticias/"
+    ]
+   ],
+   [
+    "National Gallery of Canada",
+    "https://www.gallery.ca",
+    []
+   ],
+   [
+    "Philadelphia Museum of Art",
+    "https://philamuseum.org",
+    [
+     "https://philamuseum.org/press"
+    ]
+   ]
+  ]
+ },
+ "EUROPE": {
+  "museum": [
+   [
+    "Tate",
+    "https://www.tate.org.uk",
+    []
+   ],
+   [
+    "Centre Pompidou",
+    "https://www.centrepompidou.fr",
+    []
+   ],
+   [
+    "Musée du Louvre",
+    "https://www.louvre.fr",
+    [
+     "https://presse.louvre.fr/",
+     "https://www.louvre.fr/actualites"
+    ]
+   ],
+   [
+    "Musée d'Orsay",
+    "https://www.musee-orsay.fr",
+    [
+     "https://presse.musee-orsay.fr/"
+    ]
+   ],
+   [
+    "Museo Nacional del Prado",
+    "https://www.museodelprado.es",
+    [
+     "https://www.museodelprado.es/actualidad/noticias"
+    ]
+   ],
+   [
+    "Museo Reina Sofía",
+    "https://www.museoreinasofia.es",
+    [
+     "https://www.museoreinasofia.es/prensa",
+     "https://www.museoreinasofia.es/noticias"
+    ]
+   ],
+   [
+    "Rijksmuseum",
+    "https://www.rijksmuseum.nl",
+    [
+     "https://www.rijksmuseum.nl/en/press",
+     "https://www.rijksmuseum.nl/en/press/press-releases"
+    ]
+   ],
+   [
+    "Stedelijk Museum Amsterdam",
+    "https://www.stedelijk.nl",
+    [
+     "https://www.stedelijk.nl/en/news-press/press-office",
+     "https://www.stedelijk.nl/en/news"
+    ]
+   ],
+   [
+    "The National Gallery",
+    "https://www.nationalgallery.org.uk",
+    [
+     "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases"
+    ]
+   ],
+   [
+    "Staatliche Museen zu Berlin",
+    "https://www.smb.museum",
+    []
+   ],
+   [
+    "Kunsthaus Zürich",
+    "https://www.kunsthaus.ch",
+    [
+     "https://www.kunsthaus.ch/en/news/",
+     "https://www.kunsthaus.ch/en/press/"
+    ]
+   ],
+   [
+    "MAXXI",
+    "https://www.maxxi.art",
+    [
+     "https://www.maxxi.art/e-news/",
+     "https://www.maxxi.art/area-stampa/"
+    ]
+   ],
+   [
+    "Moderna Museet",
+    "https://www.modernamuseet.se",
+    [
+     "https://www.modernamuseet.se/en/press/"
+    ]
+   ]
+  ],
+  "gallery": [
+   [
+    "White Cube",
+    "https://www.whitecube.com",
+    []
+   ],
+   [
+    "Lisson Gallery",
+    "https://www.lissongallery.com",
+    []
+   ],
+   [
+    "Thaddaeus Ropac",
+    "https://ropac.net",
+    []
+   ],
+   [
+    "Sprüth Magers",
+    "https://spruethmagers.com",
+    []
+   ],
+   [
+    "Sadie Coles HQ",
+    "https://www.sadiecoles.com",
+    []
+   ],
+   [
+    "Victoria Miro",
+    "https://www.victoria-miro.com",
+    [
+     "https://www.victoria-miro.com/news"
+    ]
+   ],
+   [
+    "Esther Schipper",
+    "https://www.estherschipper.com",
+    [
+     "https://www.estherschipper.com/news/"
+    ]
+   ],
+   [
+    "Galerie Chantal Crousel",
+    "https://www.crousel.com",
+    []
+   ],
+   [
+    "Kamel Mennour",
+    "https://kamelmennour.com",
+    [
+     "https://kamelmennour.com/news"
+    ]
+   ],
+   [
+    "Perrotin",
+    "https://www.perrotin.com",
+    [
+     "https://www.perrotin.com/news",
+     "https://www.perrotin.com/press"
+    ]
+   ],
+   [
+    "Galleria Continua",
+    "https://www.galleriacontinua.com",
+    [
+     "https://www.galleriacontinua.com/news"
+    ]
+   ],
+   [
+    "Massimo De Carlo",
+    "https://www.massimodecarlo.com",
+    [
+     "https://www.massimodecarlo.com/news"
+    ]
+   ],
+   [
+    "Galerie Max Hetzler",
+    "https://www.maxhetzler.com",
+    [
+     "https://www.maxhetzler.com/news"
+    ]
+   ]
+  ],
+  "venue": [
+   [
+    "Serpentine",
+    "https://www.serpentinegalleries.org",
+    []
+   ],
+   [
+    "Whitechapel Gallery",
+    "https://www.whitechapelgallery.org",
+    []
+   ],
+   [
+    "Fondation Louis Vuitton",
+    "https://www.fondationlouisvuitton.fr",
+    [
+     "https://www.fondationlouisvuitton.fr/en/news",
+     "https://www.fondationlouisvuitton.fr/fr/presse"
+    ]
+   ],
+   [
+    "Bourse de Commerce — Pinault Collection",
+    "https://www.pinaultcollection.com",
+    [
+     "https://www.pinaultcollection.com/fr/boursedecommerce/articles",
+     "https://www.pinaultcollection.com/en/boursedecommerce/articles"
+    ]
+   ],
+   [
+    "Palais de Tokyo",
+    "https://palaisdetokyo.com",
+    [
+     "https://palaisdetokyo.com/en/press/",
+     "https://palaisdetokyo.com/presse/"
+    ]
+   ],
+   [
+    "Fondation Beyeler",
+    "https://www.fondationbeyeler.ch",
+    [
+     "https://www.fondationbeyeler.ch/en/media",
+     "https://www.fondationbeyeler.ch/en/news"
+    ]
+   ],
+   [
+    "Fondazione Prada",
+    "https://www.fondazioneprada.org",
+    [
+     "https://www.fondazioneprada.org/press/",
+     "https://www.fondazioneprada.org/news/"
+    ]
+   ],
+   [
+    "Hayward Gallery",
+    "https://www.southbankcentre.co.uk",
+    [
+     "https://www.southbankcentre.co.uk/whats-on/art-exhibitions",
+     "https://www.southbankcentre.co.uk/blog"
+    ]
+   ],
+   [
+    "Kunsthalle Wien",
+    "https://kunsthallewien.at",
+    [
+     "https://kunsthallewien.at/presse"
+    ]
+   ],
+   [
+    "Louisiana Museum of Modern Art",
+    "https://louisiana.dk",
+    [
+     "https://louisiana.dk/en/press/",
+     "https://louisiana.dk/en/news/"
+    ]
+   ],
+   [
+    "La Biennale di Venezia",
+    "https://www.labiennale.org",
+    []
+   ],
+   [
+    "documenta",
+    "https://documenta.de",
+    [
+     "https://documenta.de/en/news",
+     "https://documenta.de/en/presse"
+    ]
+   ]
+  ],
+  "public": [
+   [
+    "Victoria and Albert Museum",
+    "https://www.vam.ac.uk",
+    [
+     "https://www.vam.ac.uk/press"
+    ]
+   ],
+   [
+    "British Museum",
+    "https://www.britishmuseum.org",
+    [
+     "https://www.britishmuseum.org/about-us/press"
+    ]
+   ],
+   [
+    "Hamburger Kunsthalle",
+    "https://www.hamburger-kunsthalle.de",
+    []
+   ],
+   [
+    "Pinakotheken München",
+    "https://www.pinakothek.de",
+    []
+   ],
+   [
+    "Museum Ludwig",
+    "https://www.museum-ludwig.de",
+    []
+   ],
+   [
+    "Gallerie degli Uffizi",
+    "https://www.uffizi.it",
+    [
+     "https://www.uffizi.it/news"
+    ]
+   ],
+   [
+    "Kunsthistorisches Museum Wien",
+    "https://www.khm.at",
+    []
+   ],
+   [
+    "mumok",
+    "https://www.mumok.at",
+    []
+   ],
+   [
+    "Musée d'Art Moderne de Paris",
+    "https://www.mam.paris.fr",
+    []
+   ],
+   [
+    "Nasjonalmuseet",
+    "https://www.nasjonalmuseet.no",
+    []
+   ],
+   [
+    "SMK – Statens Museum for Kunst",
+    "https://www.smk.dk",
+    []
+   ],
+   [
+    "IMMA",
+    "https://imma.ie",
+    []
+   ],
+   [
+    "Belvedere",
+    "https://www.belvedere.at",
+    []
+   ],
+   [
+    "Kunstmuseum Basel",
+    "https://kunstmuseumbasel.ch",
+    []
+   ],
+   [
+    "Museo del Novecento / Triennale Milano",
+    "https://triennale.org",
+    []
+   ]
+  ]
+ },
+ "_match": {
+  "東京国立近代美術館 (MOMAT)": [
+   "東京国立近代美術館",
+   "National Museum of Modern Art, Tokyo",
+   "MOMAT",
+   "도쿄국립근대미술관"
+  ],
+  "国立新美術館 (NACT)": [
+   "国立新美術館",
+   "National Art Center, Tokyo",
+   "National Art Center Tokyo",
+   "국립신미술관"
+  ],
+  "森美術館 (Mori Art Museum)": [
+   "森美術館",
+   "Mori Art Museum",
+   "모리 미술관",
+   "모리미술관"
+  ],
+  "東京都現代美術館 (MOT)": [
+   "東京都現代美術館",
+   "Museum of Contemporary Art Tokyo",
+   "도쿄도현대미술관"
+  ],
+  "金沢21世紀美術館": [
+   "金沢21世紀美術館",
+   "21st Century Museum of Contemporary Art",
+   "가나자와 21세기"
+  ],
+  "国立西洋美術館 (NMWA)": [
+   "国立西洋美術館",
+   "National Museum of Western Art",
+   "국립서양미술관"
+  ],
+  "東京国立博物館": [
+   "東京国立博物館",
+   "Tokyo National Museum",
+   "도쿄국립박물관"
+  ],
+  "国立国際美術館 (NMAO)": [
+   "国立国際美術館",
+   "National Museum of Art, Osaka",
+   "국립국제미술관"
+  ],
+  "アーティゾン美術館": [
+   "アーティゾン美術館",
+   "Artizon Museum",
+   "아티존"
+  ],
+  "大阪中之島美術館": [
+   "大阪中之島美術館",
+   "Nakanoshima Museum",
+   "나카노시마"
+  ],
+  "東京都写真美術館": [
+   "東京都写真美術館",
+   "Tokyo Photographic Art Museum",
+   "도쿄도사진미술관"
+  ],
+  "横浜美術館": [
+   "横浜美術館",
+   "Yokohama Museum of Art",
+   "요코하마미술관",
+   "요코하마 미술관"
+  ],
+  "SCAI THE BATHHOUSE": [
+   "SCAI THE BATHHOUSE",
+   "スカイザバスハウス"
+  ],
+  "Taka Ishii Gallery": [
+   "Taka Ishii",
+   "タカ・イシイ"
+  ],
+  "Tomio Koyama Gallery": [
+   "Tomio Koyama",
+   "小山登美夫"
+  ],
+  "Ota Fine Arts": [
+   "Ota Fine Arts",
+   "オオタファインアーツ"
+  ],
+  "MIZUMA ART GALLERY": [
+   "Mizuma Art",
+   "ミヅマアートギャラリー"
+  ],
+  "KOTARO NUKAGA": [
+   "Kotaro Nukaga",
+   "KOTARO NUKAGA"
+  ],
+  "NANZUKA": [
+   "NANZUKA"
+  ],
+  "Blum Tokyo": [
+   "Blum Tokyo",
+   "Blum & Poe",
+   "BLUM"
+  ],
+  "Kaikai Kiki Gallery": [
+   "Kaikai Kiki",
+   "カイカイキキ"
+  ],
+  "Gallery Koyanagi": [
+   "Gallery Koyanagi",
+   "ギャラリー小柳"
+  ],
+  "ShugoArts": [
+   "ShugoArts",
+   "シュウゴアーツ"
+  ],
+  "Misako & Rosen": [
+   "Misako & Rosen",
+   "ミサコ アンド ローゼン"
+  ],
+  "ワタリウム美術館": [
+   "ワタリウム",
+   "Watari-um",
+   "Watarium"
+  ],
+  "東京オペラシティ アートギャラリー": [
+   "東京オペラシティ アートギャラリー",
+   "Tokyo Opera City Art Gallery"
+  ],
+  "21_21 DESIGN SIGHT": [
+   "21_21 DESIGN SIGHT"
+  ],
+  "NTT ICC": [
+   "NTTインターコミュニケーション",
+   "NTT ICC",
+   "InterCommunication Center"
+  ],
+  "ベネッセアートサイト直島": [
+   "直島",
+   "Naoshima",
+   "Benesse Art Site",
+   "나오시마"
+  ],
+  "瀬戸内国際芸術祭": [
+   "瀬戸内国際芸術祭",
+   "Setouchi Triennale",
+   "세토우치"
+  ],
+  "国際芸術祭あいち": [
+   "国際芸術祭あいち",
+   "あいち2025",
+   "あいち2028",
+   "Aichi Triennale",
+   "Aichi 2025"
+  ],
+  "横浜トリエンナーレ": [
+   "横浜トリエンナーレ",
+   "Yokohama Triennale",
+   "요코하마 트리엔날레"
+  ],
+  "十和田市現代美術館": [
+   "十和田市現代美術館",
+   "Towada Art Center"
+  ],
+  "トーキョーアーツアンドスペース": [
+   "トーキョーアーツアンドスペース",
+   "Tokyo Arts and Space"
+  ],
+  "The Museum of Modern Art (MoMA)": [
+   "MoMA",
+   "Museum of Modern Art",
+   "뉴욕현대미술관",
+   "모마"
+  ],
+  "The Metropolitan Museum of Art": [
+   "Metropolitan Museum",
+   "the Met's",
+   "the Met ",
+   "Met Museum",
+   "메트로폴리탄"
+  ],
+  "Solomon R. Guggenheim Museum": [
+   "Guggenheim",
+   "구겐하임"
+  ],
+  "Whitney Museum of American Art": [
+   "Whitney",
+   "휘트니"
+  ],
+  "Los Angeles County Museum of Art (LACMA)": [
+   "LACMA",
+   "Los Angeles County Museum",
+   "라크마"
+  ],
+  "Art Institute of Chicago": [
+   "Art Institute of Chicago",
+   "시카고 미술관",
+   "시카고미술관"
+  ],
+  "San Francisco Museum of Modern Art": [
+   "SFMOMA",
+   "San Francisco Museum of Modern Art",
+   "샌프란시스코현대미술관"
+  ],
+  "National Gallery of Art": [
+   "National Gallery of Art",
+   "워싱턴 국립미술관"
+  ],
+  "The Getty": [
+   "Getty Museum",
+   "the Getty",
+   "Getty Center",
+   "Getty Foundation",
+   "Getty Research",
+   "게티"
+  ],
+  "New Museum": [
+   "New Museum",
+   "뉴뮤지엄"
+  ],
+  "Hammer Museum": [
+   "Hammer Museum",
+   "해머 미술관"
+  ],
+  "Brooklyn Museum": [
+   "Brooklyn Museum",
+   "브루클린 미술관"
+  ],
+  "MASP": [
+   "MASP",
+   "Museu de Arte de São Paulo"
+  ],
+  "Gagosian": [
+   "Gagosian",
+   "가고시안"
+  ],
+  "Hauser & Wirth": [
+   "Hauser & Wirth",
+   "Hauser and Wirth",
+   "하우저앤워스",
+   "하우저 앤 워스"
+  ],
+  "David Zwirner": [
+   "David Zwirner",
+   "Zwirner",
+   "데이비드 즈워너"
+  ],
+  "Pace Gallery": [
+   "Pace Gallery",
+   "Pace gallery",
+   "페이스갤러리",
+   "페이스 갤러리"
+  ],
+  "Gladstone Gallery": [
+   "Gladstone",
+   "글래드스톤"
+  ],
+  "Marian Goodman Gallery": [
+   "Marian Goodman",
+   "마리안 굿맨"
+  ],
+  "Jack Shainman Gallery": [
+   "Jack Shainman"
+  ],
+  "Paula Cooper Gallery": [
+   "Paula Cooper"
+  ],
+  "Lehmann Maupin": [
+   "Lehmann Maupin",
+   "리만머핀",
+   "리만 머핀"
+  ],
+  "David Kordansky Gallery": [
+   "Kordansky"
+  ],
+  "Regen Projects": [
+   "Regen Projects"
+  ],
+  "kurimanzutto": [
+   "kurimanzutto"
+  ],
+  "Dia Art Foundation": [
+   "Dia Art Foundation",
+   "Dia Beacon",
+   "Dia:Beacon",
+   "Dia Chelsea"
+  ],
+  "The Studio Museum in Harlem": [
+   "Studio Museum"
+  ],
+  "The Broad": [
+   "The Broad",
+   "Broad museum"
+  ],
+  "MoMA PS1": [
+   "MoMA PS1",
+   "PS1"
+  ],
+  "Walker Art Center": [
+   "Walker Art Center"
+  ],
+  "ICA Boston": [
+   "ICA Boston",
+   "Institute of Contemporary Art, Boston",
+   "Institute of Contemporary Art Boston"
+  ],
+  "Museum of Contemporary Art Chicago": [
+   "MCA Chicago",
+   "Museum of Contemporary Art Chicago"
+  ],
+  "The Kitchen": [
+   "The Kitchen"
+  ],
+  "Carnegie International": [
+   "Carnegie International",
+   "Carnegie Museum"
+  ],
+  "Fundação Bienal de São Paulo": [
+   "Bienal de São Paulo",
+   "São Paulo Biennial",
+   "Sao Paulo Biennial",
+   "상파울루 비엔날레"
+  ],
+  "Inhotim": [
+   "Inhotim"
+  ],
+  "Tate": [
+   "Tate Modern",
+   "Tate Britain",
+   "Tate",
+   "테이트"
+  ],
+  "Centre Pompidou": [
+   "Pompidou",
+   "퐁피두"
+  ],
+  "Musée du Louvre": [
+   "Louvre",
+   "루브르"
+  ],
+  "Musée d'Orsay": [
+   "Orsay",
+   "오르세"
+  ],
+  "Museo Nacional del Prado": [
+   "Prado",
+   "프라도"
+  ],
+  "Museo Reina Sofía": [
+   "Reina Sofía",
+   "Reina Sofia",
+   "레이나 소피아"
+  ],
+  "Rijksmuseum": [
+   "Rijksmuseum",
+   "레이크스"
+  ],
+  "Stedelijk Museum Amsterdam": [
+   "Stedelijk",
+   "스테델레이크"
+  ],
+  "The National Gallery": [
+   "National Gallery, London",
+   "London's National Gallery",
+   "National Gallery in London",
+   "런던 내셔널 갤러리",
+   "내셔널갤러리"
+  ],
+  "Staatliche Museen zu Berlin": [
+   "Staatliche Museen zu Berlin",
+   "Hamburger Bahnhof",
+   "Neue Nationalgalerie",
+   "Gemäldegalerie",
+   "Pergamon"
+  ],
+  "Kunsthaus Zürich": [
+   "Kunsthaus Zürich",
+   "Kunsthaus Zurich"
+  ],
+  "MAXXI": [
+   "MAXXI"
+  ],
+  "Moderna Museet": [
+   "Moderna Museet"
+  ],
+  "White Cube": [
+   "White Cube",
+   "화이트 큐브",
+   "화이트큐브"
+  ],
+  "Lisson Gallery": [
+   "Lisson",
+   "리슨 갤러리"
+  ],
+  "Thaddaeus Ropac": [
+   "Ropac",
+   "타데우스 로팍"
+  ],
+  "Sprüth Magers": [
+   "Sprüth Magers",
+   "Spruth Magers",
+   "스프루스 마거스"
+  ],
+  "Sadie Coles HQ": [
+   "Sadie Coles"
+  ],
+  "Victoria Miro": [
+   "Victoria Miro",
+   "빅토리아 미로"
+  ],
+  "Esther Schipper": [
+   "Esther Schipper",
+   "에스더 쉬퍼"
+  ],
+  "Galerie Chantal Crousel": [
+   "Chantal Crousel"
+  ],
+  "Kamel Mennour": [
+   "Kamel Mennour",
+   "Mennour"
+  ],
+  "Perrotin": [
+   "Perrotin",
+   "페로탕"
+  ],
+  "Galleria Continua": [
+   "Galleria Continua",
+   "GALLERIA CONTINUA",
+   "갤러리아 콘티누아"
+  ],
+  "Massimo De Carlo": [
+   "Massimo De Carlo"
+  ],
+  "Galerie Max Hetzler": [
+   "Max Hetzler"
+  ],
+  "Serpentine": [
+   "Serpentine",
+   "서펜타인"
+  ],
+  "Whitechapel Gallery": [
+   "Whitechapel"
+  ],
+  "Fondation Louis Vuitton": [
+   "Fondation Louis Vuitton",
+   "Louis Vuitton Foundation",
+   "루이비통 재단",
+   "루이 비통 재단"
+  ],
+  "Bourse de Commerce — Pinault Collection": [
+   "Bourse de Commerce",
+   "Pinault Collection",
+   "Collection Pinault",
+   "피노 컬렉션",
+   "부르스 드 코메르스"
+  ],
+  "Palais de Tokyo": [
+   "Palais de Tokyo",
+   "팔레 드 도쿄"
+  ],
+  "Fondation Beyeler": [
+   "Beyeler",
+   "바이엘러"
+  ],
+  "Fondazione Prada": [
+   "Fondazione Prada",
+   "Prada Foundation",
+   "프라다 재단"
+  ],
+  "Hayward Gallery": [
+   "Hayward Gallery"
+  ],
+  "Kunsthalle Wien": [
+   "Kunsthalle Wien"
+  ],
+  "Louisiana Museum of Modern Art": [
+   "Louisiana Museum",
+   "루이지애나 미술관"
+  ],
+  "La Biennale di Venezia": [
+   "Venice Biennale",
+   "Biennale di Venezia",
+   "Biennale Arte",
+   "베니스 비엔날레",
+   "베네치아 비엔날레"
+  ],
+  "documenta": [
+   "documenta",
+   "도쿠멘타",
+   "카셀 도큐멘타"
+  ],
+  "국립현대미술관": [
+   "국립현대미술관",
+   "MMCA",
+   "국현"
+  ],
+  "국립중앙박물관": [
+   "국립중앙박물관"
+  ],
+  "국립아시아문화전당": [
+   "국립아시아문화전당",
+   "ACC"
+  ],
+  "서울시립미술관": [
+   "서울시립미술관",
+   "SeMA",
+   "북서울미술관",
+   "남서울미술관",
+   "서서울미술관",
+   "서울시립 사진미술관",
+   "서울시립사진미술관"
+  ],
+  "부산시립미술관": [
+   "부산시립미술관",
+   "이우환공간"
+  ],
+  "부산현대미술관": [
+   "부산현대미술관"
+  ],
+  "대구미술관": [
+   "대구미술관"
+  ],
+  "대전시립미술관": [
+   "대전시립미술관",
+   "이응노미술관"
+  ],
+  "광주시립미술관": [
+   "광주시립미술관"
+  ],
+  "울산시립미술관": [
+   "울산시립미술관"
+  ],
+  "경기도미술관": [
+   "경기도미술관"
+  ],
+  "백남준아트센터": [
+   "백남준아트센터"
+  ],
+  "경남도립미술관": [
+   "경남도립미술관"
+  ],
+  "전북도립미술관": [
+   "전북도립미술관",
+   "전북특별자치도립미술관"
+  ],
+  "전남도립미술관": [
+   "전남도립미술관"
+  ],
+  "제주도립미술관": [
+   "제주도립미술관",
+   "제주현대미술관",
+   "김창열미술관"
+  ],
+  "청주시립미술관": [
+   "청주시립미술관"
+  ],
+  "수원시립미술관": [
+   "수원시립미술관"
+  ],
+  "고양시립아람미술관": [
+   "고양시립아람미술관",
+   "아람미술관"
+  ],
+  "포항시립미술관": [
+   "포항시립미술관"
+  ],
+  "클레이아크김해미술관": [
+   "클레이아크김해미술관",
+   "클레이아크"
+  ],
+  "양평군립미술관": [
+   "양평군립미술관"
+  ],
+  "아르코미술관": [
+   "아르코미술관"
+  ],
+  "서울공예박물관": [
+   "서울공예박물관"
+  ],
+  "광주비엔날레": [
+   "광주비엔날레"
+  ],
+  "부산비엔날레": [
+   "부산비엔날레"
+  ],
+  "인천아트플랫폼": [
+   "인천아트플랫폼"
+  ],
+  "강릉시립미술관": [
+   "강릉시립미술관"
+  ],
+  "창원시립마산문신미술관": [
+   "문신미술관"
+  ],
+  "의정부미술도서관": [
+   "의정부미술도서관"
+  ],
+  "愛知県美術館": [
+   "愛知県美術館",
+   "Aichi Prefectural Museum of Art"
+  ],
+  "兵庫県立美術館": [
+   "兵庫県立美術館",
+   "Hyogo Prefectural Museum of Art"
+  ],
+  "広島市現代美術館": [
+   "広島市現代美術館",
+   "Hiroshima City Museum of Contemporary Art"
+  ],
+  "豊田市美術館": [
+   "豊田市美術館",
+   "Toyota Municipal Museum"
+  ],
+  "京都市京セラ美術館": [
+   "京都市京セラ美術館",
+   "京セラ美術館",
+   "Kyoto City KYOCERA Museum"
+  ],
+  "東京都美術館": [
+   "東京都美術館",
+   "Tokyo Metropolitan Art Museum"
+  ],
+  "国立工芸館": [
+   "国立工芸館"
+  ],
+  "京都国立近代美術館": [
+   "京都国立近代美術館",
+   "MoMAK"
+  ],
+  "Hirshhorn Museum": [
+   "Hirshhorn"
+  ],
+  "National Portrait Gallery (Smithsonian)": [
+   "National Portrait Gallery"
+  ],
+  "Smithsonian American Art Museum": [
+   "Smithsonian American Art Museum",
+   "SAAM",
+   "Renwick"
+  ],
+  "Museo Nacional de Bellas Artes (Argentina)": [
+   "Bellas Artes de Buenos Aires",
+   "Museo Nacional de Bellas Artes"
+  ],
+  "Museo Tamayo": [
+   "Museo Tamayo",
+   "Tamayo"
+  ],
+  "Pinacoteca de São Paulo": [
+   "Pinacoteca"
+  ],
+  "National Gallery of Canada": [
+   "National Gallery of Canada"
+  ],
+  "Philadelphia Museum of Art": [
+   "Philadelphia Museum of Art",
+   "Philadelphia Art Museum"
+  ],
+  "Victoria and Albert Museum": [
+   "V&A",
+   "Victoria and Albert"
+  ],
+  "British Museum": [
+   "British Museum",
+   "대영박물관"
+  ],
+  "Hamburger Kunsthalle": [
+   "Hamburger Kunsthalle"
+  ],
+  "Pinakotheken München": [
+   "Pinakothek"
+  ],
+  "Museum Ludwig": [
+   "Museum Ludwig"
+  ],
+  "Gallerie degli Uffizi": [
+   "Uffizi",
+   "우피치"
+  ],
+  "Kunsthistorisches Museum Wien": [
+   "Kunsthistorisches Museum"
+  ],
+  "mumok": [
+   "mumok"
+  ],
+  "Musée d'Art Moderne de Paris": [
+   "Musée d'Art Moderne de Paris",
+   "MAM Paris"
+  ],
+  "Nasjonalmuseet": [
+   "Nasjonalmuseet",
+   "National Museum of Norway"
+  ],
+  "SMK – Statens Museum for Kunst": [
+   "Statens Museum for Kunst",
+   "SMK"
+  ],
+  "IMMA": [
+   "Irish Museum of Modern Art",
+   "IMMA"
+  ],
+  "Belvedere": [
+   "Belvedere"
+  ],
+  "Kunstmuseum Basel": [
+   "Kunstmuseum Basel"
+  ],
+  "Museo del Novecento / Triennale Milano": [
+   "Triennale Milano"
+  ]
+ },
+ "KR": {
+  "public": [
+   [
+    "국립현대미술관",
+    "https://www.mmca.go.kr",
+    [
+     "https://www.mmca.go.kr/pr/newsList.do"
+    ]
+   ],
+   [
+    "국립중앙박물관",
+    "https://www.museum.go.kr",
+    []
+   ],
+   [
+    "국립아시아문화전당",
+    "https://www.acc.go.kr",
+    []
+   ],
+   [
+    "서울시립미술관",
+    "https://sema.seoul.go.kr",
+    []
+   ],
+   [
+    "부산시립미술관",
+    "https://art.busan.go.kr",
+    []
+   ],
+   [
+    "부산현대미술관",
+    "https://www.busan.go.kr/moca",
+    []
+   ],
+   [
+    "대구미술관",
+    "https://daeguartmuseum.or.kr",
+    []
+   ],
+   [
+    "대전시립미술관",
+    "https://www.daejeon.go.kr/dma",
+    []
+   ],
+   [
+    "광주시립미술관",
+    "https://artmuse.gwangju.go.kr",
+    []
+   ],
+   [
+    "울산시립미술관",
+    "https://www.ulsan.go.kr/s/uam",
+    []
+   ],
+   [
+    "경기도미술관",
+    "https://gmoma.ggcf.kr",
+    []
+   ],
+   [
+    "백남준아트센터",
+    "https://njp.ggcf.kr",
+    []
+   ],
+   [
+    "경남도립미술관",
+    "https://www.gyeongnam.go.kr/gam",
+    []
+   ],
+   [
+    "전북도립미술관",
+    "https://www.jma.go.kr",
+    []
+   ],
+   [
+    "전남도립미술관",
+    "https://artmuseum.jeonnam.go.kr",
+    []
+   ],
+   [
+    "제주도립미술관",
+    "https://www.jeju.go.kr/jmoa",
+    []
+   ],
+   [
+    "청주시립미술관",
+    "https://cmoa.cheongju.go.kr",
+    []
+   ],
+   [
+    "수원시립미술관",
+    "https://suwonartmuseum.go.kr",
+    []
+   ],
+   [
+    "고양시립아람미술관",
+    "https://www.artgy.or.kr",
+    []
+   ],
+   [
+    "포항시립미술관",
+    "https://poma.pohang.go.kr",
+    []
+   ],
+   [
+    "클레이아크김해미술관",
+    "https://www.clayarch.org",
+    []
+   ],
+   [
+    "양평군립미술관",
+    "https://www.ymuseum.org",
+    []
+   ],
+   [
+    "아르코미술관",
+    "https://www.arko.or.kr/artcenter",
+    []
+   ],
+   [
+    "서울공예박물관",
+    "https://craftmuseum.seoul.go.kr",
+    []
+   ],
+   [
+    "광주비엔날레",
+    "https://www.gwangjubiennale.org",
+    []
+   ],
+   [
+    "부산비엔날레",
+    "https://www.busanbiennale.org",
+    []
+   ],
+   [
+    "인천아트플랫폼",
+    "https://www.inartplatform.kr",
+    []
+   ],
+   [
+    "강릉시립미술관",
+    "https://www.gn.go.kr/museum",
+    []
+   ],
+   [
+    "창원시립마산문신미술관",
+    "https://www.changwon.go.kr/moonshin",
+    []
+   ],
+   [
+    "의정부미술도서관",
+    "https://www.uilib.go.kr",
+    []
+   ]
+  ]
+ }
+}

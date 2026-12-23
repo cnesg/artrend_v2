@@ -355,7 +355,9 @@ def normalize_auction_database(
             raise ValueError("lots table primary key must be the audited id column")
         fx_rates, fx_info = _registered_ecb_fx_rates(fx_path)
         output_path.parent.mkdir(parents=True, exist_ok=True)
-        target = sqlite3.connect(str(output_path))
+        from .auction_enrichments import revalidate_registered
+        from .auction_harvest import Fx, connect_writer, prepare_schema
+        target = connect_writer(output_path)
         target.execute("PRAGMA foreign_keys=ON")
         target.execute("BEGIN IMMEDIATE")
         target.execute("DROP TABLE IF EXISTS normalized_lots")
@@ -508,6 +510,17 @@ def normalize_auction_database(
             (str(source_path), SOURCE_TABLE, SOURCE_PRIMARY_KEY, source_fingerprint,
              stats["source_rows"], iso_now()),
         )
+        # Provenance ledgers survive. Any drift from registered original facts
+        # aborts the entire rebuild instead of silently retaining a stale overlay.
+        prepare_schema(target)
+        enrichment_fx = None
+        if fx_info["status"] == "loaded" and target.execute("SELECT 1 FROM auction_enrichment_registry LIMIT 1").fetchone():
+            rates = _read_only(fx_path)
+            try:
+                enrichment_fx = Fx(rates)
+            finally:
+                rates.close()
+        enrichment_result = revalidate_registered(target, enrichment_fx)
         target.commit()
     except Exception:
         if target is not None:
@@ -534,6 +547,8 @@ def normalize_auction_database(
         "schema": {
             "normalized_table": "normalized_lots",
             "import_metadata_table": "auction_import",
+            "historical_supplements": "harvested_lots, auction_record_registry and auction_record_evidence are preserved across rebuilds; lots_all is transactionally refreshed and deduplicates exact full-key normalized matches",
+            "currency_enrichments": "immutable auction_enrichment_registry/evidence and derived auction_enrichment_fx survive rebuilds; original facts and source hash are revalidated before commit, without reading production manifests",
             "raw_values": "raw_lots mirrors every source lots column and primary key value",
             "normalized_id": "SHA-256 of stable logical source/table/origin primary key",
             "artist_identity": "artist_raw and original artist_key retained; no name matching or merging",
@@ -541,6 +556,7 @@ def normalize_auction_database(
             "price_comparability": "comparable_within_basis requires sold status, a valid nonfuture sale date, positive price, known explicit basis, and valid USD conversion; comparison_group is separate per basis",
             "fx_conversion": "ECB EUR-base rates from registered reference source ecb_fx; exact rate date or prior weekday within 7 calendar days; same rate date for native currency and USD; active FX database is read-only and honors WAL",
         },
+        "auction_enrichments": enrichment_result,
         "fx": dict(fx_info, max_prior_calendar_days=FX_MAX_PRIOR_DAYS),
         "quality_counts": {
             "source_rows": stats["source_rows"],

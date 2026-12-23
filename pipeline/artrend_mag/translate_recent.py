@@ -21,12 +21,12 @@ rows = con.execute("""
       FROM articles a CROSS JOIN (SELECT 'title' AS field UNION ALL SELECT 'excerpt') f
       LEFT JOIN metadata_translations t ON t.source_table='articles' AND t.source_key=a.article_id AND t.source_field=f.field
      WHERE a.published_at >= ? AND (CASE f.field WHEN 'title' THEN a.title ELSE a.excerpt END) IS NOT NULL
-       AND (t.source_key IS NULL OR (t.source_lang NOT IN ('en','ko') AND t.model_version NOT LIKE ?))
+       AND (t.source_key IS NULL OR (COALESCE(t.source_lang, '') != 'ko' AND (t.model_version NOT LIKE ? OR (t.status = 'pending' AND t.source_lang IS NULL))))
     UNION ALL
     SELECT 'events', e.event_id, 'title', e.title, NULL
       FROM events e LEFT JOIN metadata_translations t ON t.source_table='events' AND t.source_key=e.event_id AND t.source_field='title'
      WHERE COALESCE(e.end_date, e.start_date) >= ? AND e.title IS NOT NULL
-       AND (t.source_key IS NULL OR (t.source_lang NOT IN ('en','ko') AND t.model_version NOT LIKE ?))
+       AND (t.source_key IS NULL OR (COALESCE(t.source_lang, '') != 'ko' AND (t.model_version NOT LIKE ? OR (t.status = 'pending' AND t.source_lang IS NULL))))
 """, (since, "%" + T.PIVOT_PREP_VERSION, since, "%" + T.PIVOT_PREP_VERSION)).fetchall()
 print("candidates", len(rows), flush=True)
 t0, stats, cache = time.time(), {}, {}
